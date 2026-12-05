@@ -396,7 +396,11 @@ main {
 .cta--sticky {
   background: var(--accent);
   color: var(--canvas-raised);
-  padding: 0.65em 1.1em;
+  font-size: 1rem;
+  padding: 0.85em 1.6em;
+}
+.cta--sticky .cta__arrow {
+  font-size: 1.15em;
 }
 
 .cta__arrow {
@@ -622,10 +626,11 @@ main {
   inset: auto 0 0 0;
   z-index: 20;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-2);
-  padding: 0.7rem var(--gutter);
+  justify-content: center;
+  gap: 0.55rem 1.1rem;
+  padding: 0.95rem var(--gutter) 1.05rem;
   background: var(--canvas-raised);
   border-top: 1px solid var(--rule);
   transform: translateY(110%);
@@ -638,8 +643,10 @@ main {
 
 .sticky-cta__text {
   font-family: var(--font-sans);
-  font-size: var(--text-sm);
-  color: var(--ink-muted);
+  font-size: var(--text-base);
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  text-align: center;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -851,10 +858,24 @@ main {
 }
 
 .book-cta {
-  max-width: 52ch;
+  max-width: 58ch;
+  margin: var(--space-4) auto var(--space-5);
   border-top: 1px solid var(--rule);
   padding-top: var(--space-3);
-  margin: var(--space-4) 0 var(--space-5);
+  text-align: center;
+}
+.book-cta .section-title {
+  margin-top: 0;
+}
+.book-cta p {
+  max-width: 46ch;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: var(--text-lg);
+}
+.book-cta .cta {
+  font-size: 1.05rem;
+  padding: 1em 1.9em;
 }
 
 /* ---------- search ---------- */
