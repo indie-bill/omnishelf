@@ -15,7 +15,7 @@ const { src, label = PLAY_LABEL, variant = 'primary', campaign = 'site', i18n } 
 ---
 
 <a
-  class:list={['cta', variant === 'xl' ? ['cta--primary', 'cta--xl'] : `cta--${variant}`]}
+  class:list={['cta', variant === 'xl' ? 'cta--primary cta--xl' : `cta--${variant}`]}
   href={playLink(src, campaign)}
   data-track="download_click"
   data-src={src}
