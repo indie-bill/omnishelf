@@ -1,7 +1,7 @@
 ---
 title: "Proving a screen is readable without looking at it"
 summary: "A hierarchy dump tells you what is on the screen, never what it looks like. When the tooling cannot view a screenshot, the contrast of a label becomes a number you can measure from raw pixels - and the measurement caught a 1.8:1 failure that every earlier check had missed."
-date: "2026-11-15"
+date: "2026-10-26"
 order: 12
 readingMinutes: 6
 ---

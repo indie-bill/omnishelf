@@ -2,7 +2,7 @@
 title: "Listening is not reading, and that is fine"
 description: "What text-to-speech keeps and what it loses: argument structure, names, the ability to stop and think. When to listen, when to read, and how to use both on the same book."
 category: "Reading Life"
-pubDate: "2026-11-22"
+pubDate: "2026-11-25"
 readingMinutes: 6
 related: ["a-shelf-that-ends", "bedside-light-not-brightness"]
 authorNote: "The reader's text-to-speech runs on the device with no network. This note is about when to use it, not how it was built."

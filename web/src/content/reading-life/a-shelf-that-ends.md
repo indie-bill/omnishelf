@@ -2,7 +2,7 @@
 title: "A shelf that ends: choosing books instead of collecting them"
 description: "The wish list is where reading goes to die. A short argument for a shelf with a limit, a queue with a length, and a rule for what happens when a book is not working."
 category: "Reading Life"
-pubDate: "2026-11-22"
+pubDate: "2026-11-18"
 readingMinutes: 5
 related: ["a-stand-solves-page-spring-back"]
 authorNote: "Written after watching a digital shelf grow to four hundred unread books and realising the shelf was the hobby."

@@ -1,7 +1,7 @@
 ---
 title: "One shelf, two ideas of where I stopped"
 summary: "A PDF knows its pages. An EPUB does not know its pages until the screen decides. Storing both kinds of position in one library is the least visible decision in the app, and the one users notice first when it is wrong."
-date: "2026-11-08"
+date: "2026-10-09"
 order: 2
 readingMinutes: 8
 ---

@@ -1,7 +1,7 @@
 ---
 title: "The audio device that did not exist"
 summary: "For weeks every text-to-speech test failed with the same error, and every reading of the error blamed a missing Bluetooth route. The real problem was one boot flag: the emulator had been started with audio disabled, and a device that was never there cannot disconnect."
-date: "2026-11-18"
+date: "2026-10-30"
 order: 15
 readingMinutes: 5
 ---

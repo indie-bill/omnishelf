@@ -2,7 +2,7 @@
 title: "DJVU on Android: the format that scans better than PDF"
 description: "DJVU exists because scanned pages are images, not text, and PDF stores them badly. The format is smaller, faster on old phones, and supported by fewer readers than it deserves."
 category: "Where to Read"
-pubDate: "2026-11-20"
+pubDate: "2026-11-17"
 authorNote: "Kept DJVU support in the fork because scanned academic books still arrive in this format."
 readingMinutes: 7
 related: ["choosing-an-android-ebook-reader"]

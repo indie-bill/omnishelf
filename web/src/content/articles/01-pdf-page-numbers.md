@@ -1,7 +1,7 @@
 ---
 title: "A PDF on a phone does not lose resolution — it loses the page number"
 summary: "Reflow makes a two-column paper readable on a six-inch screen and quietly destroys the only thing a citation depends on: the page. What we do about it, and what we refuse to do."
-date: "2026-11-08"
+date: "2026-10-07"
 order: 1
 readingMinutes: 9
 ---

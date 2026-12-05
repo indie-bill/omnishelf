@@ -2,7 +2,7 @@
 title: "EPUB vs MOBI vs AZW3: which one should you keep"
 description: "Three formats, one is a container of web pages, one is a 1990s Palm document, one is Amazon's version of the first. What each stores, who can open it, and when converting is worth the trouble."
 category: "Where to Read"
-pubDate: "2026-11-22"
+pubDate: "2026-11-24"
 authorNote: "Opens all three daily and has opinions about which one survives a decade."
 readingMinutes: 7
 related: ["kindle-books-on-android", "choosing-an-android-ebook-reader"]

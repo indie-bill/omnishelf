@@ -1,7 +1,7 @@
 ---
 title: "Thirty-four formats is not a feature, it is a promise about failure"
 summary: "A format list is usually read as a score. It is better read as a statement about which parsers will run on your file, which of them are native code, and how the app behaves when the file is malformed."
-date: "2026-11-08"
+date: "2026-10-20"
 order: 8
 readingMinutes: 8
 ---

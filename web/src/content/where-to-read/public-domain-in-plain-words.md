@@ -2,7 +2,7 @@
 title: "What public domain actually means, in plain words"
 description: "Why a book can be free in one country and not another, what an edition adds on top of an author's text, and the three checks that keep a free library legal."
 category: "Where to Read"
-pubDate: "2026-11-22"
+pubDate: "2026-11-30"
 readingMinutes: 7
 related: ["standard-ebooks-versus-gutenberg-epub", "the-library-that-lends-epubs"]
 authorNote: "This is the rule the free shelf on this site is built on. It is also the rule most download sites break."

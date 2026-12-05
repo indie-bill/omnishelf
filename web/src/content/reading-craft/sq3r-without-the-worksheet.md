@@ -2,7 +2,7 @@
 title: "SQ3R without the worksheet"
 description: "Survey, question, read, recite, review — as five habits rather than a form to fill in. What each step is actually for, and the one most people skip that makes the rest work."
 category: "Reading Craft"
-pubDate: "2026-11-22"
+pubDate: "2026-12-02"
 readingMinutes: 7
 related: ["four-passes-through-a-book"]
 authorNote: "The study-method version of SQ3R is a worksheet; the useful version is a set of habits. This is the second one."

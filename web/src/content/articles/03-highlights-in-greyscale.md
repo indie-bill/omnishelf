@@ -1,7 +1,7 @@
 ---
 title: "A highlight that disappears on an e-ink screen"
 summary: "Colour highlighters are chosen on a colour screen and read on a greyscale one. The palette has to survive a luminance conversion, or the annotation becomes a slightly darker paragraph."
-date: "2026-11-08"
+date: "2026-10-12"
 order: 3
 readingMinutes: 8
 ---

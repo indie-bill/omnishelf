@@ -1,7 +1,7 @@
 ---
 title: "What counts as done"
 summary: "A project is done when the remaining work is someone else's: a real device, a real ear, a store account. The ledger that says so - every claim pointing at its measurement - is what makes the word done mean anything."
-date: "2026-11-19"
+date: "2026-11-02"
 order: 16
 readingMinutes: 6
 ---

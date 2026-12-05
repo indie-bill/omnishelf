@@ -5,6 +5,7 @@ import BookCover from '../../components/BookCover.astro';
 import BookCard from '../../components/BookCard.astro';
 import DownloadCta from '../../components/DownloadCta.astro';
 import { playLink } from '../../site';
+import { authorBios } from '../../data/authorBios';
 
 const SITE_ORIGIN = 'https://omnishelf.cc';
 
@@ -23,6 +24,7 @@ const related = all
   .slice(0, 3);
 
 const isPaid = data.status === 'paid-affiliate';
+const bio = authorBios[data.author];
 // A download URL that starts with "/" is a file this site hosts itself.
 const isHosted = data.download.url.startsWith('/');
 const title = `${data.title} by ${data.author} — free EPUB`;
@@ -130,6 +132,14 @@ const jsonLd = {
         <div class="prose book-page__prose">
           <Content />
         </div>
+
+        {bio && (
+          <section class="book-author">
+            <h2 class="section-title">About {data.author}</h2>
+            <p class="meta">{bio.years}</p>
+            <p>{bio.bio}</p>
+          </section>
+        )}
       </div>
     </article>
 
@@ -162,3 +172,17 @@ const jsonLd = {
     </section>
   </div>
 </Base>
+
+<style>
+  .book-author {
+    margin-top: var(--space-4);
+    border-top: 1px solid var(--rule);
+    padding-top: var(--space-3);
+  }
+  .book-author .section-title {
+    margin-top: 0;
+  }
+  .book-author p {
+    max-width: 58ch;
+  }
+</style>

@@ -1,7 +1,7 @@
 ---
 title: "Why automatic hyphenation is off until you ask for it"
 summary: "Justified text in a narrow column needs hyphenation to avoid rivers. Automatic hyphenation needs a language it can trust, and a document does not always have one. The default is ragged right, and here is the reasoning."
-date: "2026-11-08"
+date: "2026-10-14"
 order: 5
 readingMinutes: 7
 ---

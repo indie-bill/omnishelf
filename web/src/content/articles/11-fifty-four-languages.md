@@ -1,7 +1,7 @@
 ---
 title: "Fifty-four languages and the line count that rules them"
 summary: "Adding a language to this app is not adding a directory. It is translating 724 lines and landing every one of them at the same line number as the English, because the build refuses any file that disagrees. The rule looks bureaucratic. It caught things a reviewer would have missed."
-date: "2026-11-14"
+date: "2026-10-23"
 order: 11
 readingMinutes: 6
 ---

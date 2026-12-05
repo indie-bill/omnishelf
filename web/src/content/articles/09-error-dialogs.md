@@ -1,7 +1,7 @@
 ---
 title: "What a reader should say when the file will not open"
 summary: "An inherited error dialog offered to hand the book to a different app — one sold by the upstream author. It looked helpful. It was a sales funnel wearing an error message."
-date: "2026-11-08"
+date: "2026-10-21"
 order: 9
 readingMinutes: 7
 ---

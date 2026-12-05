@@ -1,7 +1,7 @@
 ---
 title: "The left-edge tap zone that a one-handed reader cannot reach"
 summary: "Page-turn zones are designed on a tablet and used on a phone. At 360dp wide, a 20% edge strip is eleven millimetres of glass under the base of your thumb — which is why the default changed."
-date: "2026-11-08"
+date: "2026-10-13"
 order: 4
 readingMinutes: 7
 ---

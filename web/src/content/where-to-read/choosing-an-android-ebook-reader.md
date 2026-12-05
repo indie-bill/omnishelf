@@ -2,7 +2,7 @@
 title: "Choosing an Android ebook reader: four apps, one honest table"
 description: "Moon+ Reader, KOReader, Librera and OmniShelf solve different problems. A comparison written by someone who builds one of them, with the rows that do not flatter the author's own app."
 category: "Where to Read"
-pubDate: "2026-11-18"
+pubDate: "2026-11-11"
 authorNote: "Builds OmniShelf, and lists its weaknesses in the table below because a comparison that hides them is an advertisement."
 readingMinutes: 9
 related: ["cbz-cbr-comics-on-android", "djvu-on-android"]

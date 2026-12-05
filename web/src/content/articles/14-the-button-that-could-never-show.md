@@ -1,7 +1,7 @@
 ---
 title: "The button that could never show"
 summary: "A row promising to turn off ads in exchange for a video survived the fork for months, invisible because the flag that feeds it always says no. Hidden is not gone: dead monetisation is a promise waiting to contradict itself, and removing it is part of keeping the promise."
-date: "2026-11-17"
+date: "2026-10-28"
 order: 14
 readingMinutes: 6
 ---

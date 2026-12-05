@@ -1,7 +1,7 @@
 ---
 title: "Listening with the screen off is a policy problem before it is a voice problem"
 summary: "Text-to-speech on Android 14 stopped being a matter of calling a synthesiser. It became a foreground-service declaration, a required demonstration video, and a decision about what happens when the user locks the phone."
-date: "2026-11-08"
+date: "2026-10-15"
 order: 6
 readingMinutes: 8
 ---

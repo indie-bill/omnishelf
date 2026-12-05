@@ -1,7 +1,7 @@
 ---
 title: "The shelf that insisted on being full"
 summary: "A fresh install, an empty Downloads folder, and the library still showed one book. The empty state everyone designs for is unreachable when the app quietly plants a sample on the shelf — and the fix was not a better empty screen, it was removing the book nobody asked for."
-date: "2026-11-14"
+date: "2026-10-22"
 order: 10
 readingMinutes: 6
 ---

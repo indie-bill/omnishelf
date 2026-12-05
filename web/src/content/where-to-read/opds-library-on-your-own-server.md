@@ -2,7 +2,7 @@
 title: "How to set up an OPDS library on your own server"
 description: "OPDS is a catalogue format, not a store: a plain feed of books that any compatible reader can browse. Here is a working setup with Calibre-Web, what the reader sees, and the security details that matter."
 category: "Where to Read"
-pubDate: "2026-11-23"
+pubDate: "2026-12-04"
 authorNote: "Runs one on a home server and reads from it on the commute."
 readingMinutes: 9
 related: ["epub-mobi-azw3-which-to-keep", "choosing-an-android-ebook-reader"]

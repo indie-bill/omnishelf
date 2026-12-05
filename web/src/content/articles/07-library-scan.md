@@ -1,7 +1,7 @@
 ---
 title: "What 'find my books' actually requires from Android"
 summary: "A reader has to index files it did not create, in folders it did not choose, across storage it does not own. The storage APIs were designed for the opposite case, and the gap between them is where the broad-file-access permission lives."
-date: "2026-11-08"
+date: "2026-10-19"
 order: 7
 readingMinutes: 9
 ---

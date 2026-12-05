@@ -2,7 +2,7 @@
 title: "Four passes through a book, and when to stop after two"
 description: "Inspection, analytic and synoptic reading, plus the pass nobody names: the second one you make after a month. How to decide which pass a book deserves before you commit to the slow one."
 category: "Reading Craft"
-pubDate: "2026-11-22"
+pubDate: "2026-11-23"
 readingMinutes: 8
 related: ["inspection-reading-without-a-table-of-contents", "marginalia-budget"]
 authorNote: "Written while adding the table-of-contents shortcut to the reader, which made the first pass cheap enough to actually do."

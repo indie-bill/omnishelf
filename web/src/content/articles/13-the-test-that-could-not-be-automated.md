@@ -1,7 +1,7 @@
 ---
 title: "The test that could not be automated"
 summary: "Four stages, each needing a beat the device could not guarantee, and a permission prompt that hijacked every tap. The bookmark flow works - it is verified by hand. What failed was the attempt to make the machine say so, and the honest move was to let the gate stay smaller."
-date: "2026-11-16"
+date: "2026-10-27"
 order: 13
 readingMinutes: 6
 ---

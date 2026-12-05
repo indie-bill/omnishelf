@@ -2,7 +2,7 @@
 title: "CBZ and CBR on Android: what the format is and which readers open it"
 description: "A CBZ is a ZIP file of images with a misleading name. That explains both why comic readers on phones look strange and why some apps refuse to open a file that is, technically, a valid archive."
 category: "Where to Read"
-pubDate: "2026-11-19"
+pubDate: "2026-11-13"
 authorNote: "Added comic archive support so that image-only CBZ files open without converting them first."
 readingMinutes: 7
 related: ["choosing-an-android-ebook-reader"]

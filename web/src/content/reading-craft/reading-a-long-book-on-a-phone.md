@@ -2,7 +2,7 @@
 title: "Reading a long book on a phone without losing the page"
 description: "Six settings that decide whether a phone is a good place to read a novel: line length, font, margins, page mode, tap zones and what happens when you put it down."
 category: "Reading Craft"
-pubDate: "2026-11-22"
+pubDate: "2026-11-26"
 readingMinutes: 6
 related: ["four-passes-through-a-book", "marginalia-budget"]
 authorNote: "Every setting below exists because a page was uncomfortable in a specific way; the reader's defaults are the result of fixing those."

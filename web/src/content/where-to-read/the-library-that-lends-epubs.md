@@ -2,7 +2,7 @@
 title: "The library that lends EPUBs: Libby and OverDrive on a phone"
 description: "How public library lending works with a reader app: a library card, an EPUB with a return date, and no purchase at all. What DRM does and does not allow."
 category: "Where to Read"
-pubDate: "2026-11-22"
+pubDate: "2026-12-01"
 readingMinutes: 6
 related: ["public-domain-in-plain-words", "kindle-books-on-android"]
 authorNote: "Written after testing the holding period, the return and the DRM question on a phone rather than in a browser."

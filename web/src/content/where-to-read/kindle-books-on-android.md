@@ -2,7 +2,7 @@
 title: "Reading Kindle books on Android without the Kindle app: what is actually possible"
 description: "Most Kindle files are locked to Amazon's reader by design. Here is what the lock does and does not prevent, and the three legitimate ways to read those books on the phone you already own."
 category: "Where to Read"
-pubDate: "2026-11-21"
+pubDate: "2026-11-20"
 authorNote: "Answers this question often, and always has to start by explaining that a lock is not a file format problem."
 readingMinutes: 8
 related: ["epub-mobi-azw3-which-to-keep", "choosing-an-android-ebook-reader"]

@@ -2,7 +2,7 @@
 title: "A highlight that survives the book"
 description: "Three kinds of mark — the quote, the question and the objection — and why a reader needs all three. Also: why a page full of highlights is usually a page you will never return to."
 category: "Reading Craft"
-pubDate: "2026-11-22"
+pubDate: "2026-11-16"
 readingMinutes: 8
 related: ["marginalia-budget", "four-passes-through-a-book"]
 authorNote: "The reader has four highlight colours and one note field. This note explains what each is for, and why four is the right number."

@@ -2,7 +2,7 @@
 title: "Two books at once, and how to keep them apart"
 description: "Reading a novel and a non-fiction book in parallel is not multitasking if they occupy different hours. A simple pairing rule, and why three books is one too many."
 category: "Reading Life"
-pubDate: "2026-11-22"
+pubDate: "2026-12-03"
 readingMinutes: 5
 related: ["a-shelf-that-ends", "listening-is-not-reading"]
 authorNote: "The reader keeps two books open in separate tabs; the rule below is what those tabs are for."
