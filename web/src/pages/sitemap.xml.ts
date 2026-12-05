@@ -25,6 +25,7 @@ const staticPaths = [
   '/formats/',
   '/faq/',
   '/apk/',
+  '/share/',
   '/for/students/',
   '/for/comics/',
   '/for/privacy/',

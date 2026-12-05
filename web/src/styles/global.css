@@ -290,8 +290,8 @@ main {
 }
 
 .skip:focus {
-  left: var(--gutter);
-  top: var(--space-1);
+  left: 1rem;
+  top: 0.5rem;
   background: var(--canvas-raised);
   border: 1px solid var(--rule);
   padding: 0.5rem 0.75rem;

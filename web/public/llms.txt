@@ -25,4 +25,21 @@
 - https://omnishelf.cc/offline-tts/ — offline text-to-speech
 - https://omnishelf.cc/books/ — free public-domain books in EPUB
 - https://omnishelf.cc/reading-craft/ — reading technique notes
+- https://omnishelf.cc/compare/ — how OmniShelf compares with ReadEra, Moon+ Reader, Librera, KOReader, Koodo Reader and Readest
+- https://omnishelf.cc/compare/readera/ — vs ReadEra: both free and ad-free; OmniShelf has no paid tier, offline TTS in the free build, and open source
+- https://omnishelf.cc/compare/moon-reader/ — vs Moon+ Reader: no ads in the free build, no Pro unlock, TTS included
+- https://omnishelf.cc/compare/librera/ — vs Librera: both open source; OmniShelf's free build has no ads
+- https://omnishelf.cc/compare/koreader/ — vs KOReader: KOReader is stronger on typesetting and scanned-PDF reflow; OmniShelf installs from Play or a signed APK
+- https://omnishelf.cc/compare/koodo-reader/ — vs Koodo Reader: Koodo syncs across platforms; OmniShelf has no account and no sync
+- https://omnishelf.cc/compare/readest/ — vs Readest: Readest has parallel reading and translation; OmniShelf opens more formats and runs on Android 7
+- https://omnishelf.cc/formats/ — all 34 formats, grouped by document kind, with the caveats
+- https://omnishelf.cc/faq/ — price, ads, formats, offline reading, privacy, sync
+- https://omnishelf.cc/apk/ — signed APK with SHA-256, for phones without Google Play
+- https://omnishelf.cc/for/students/ — students and researchers
+- https://omnishelf.cc/for/comics/ — comics and manga (CBZ, CBR, CBT)
+- https://omnishelf.cc/for/privacy/ — privacy: no account, no tracking, no business model
+- https://omnishelf.cc/for/offline/ — offline reading and travel
+- https://omnishelf.cc/for/languages/ — 55 languages, right-to-left layout
+- https://omnishelf.cc/for/scanned-pdfs/ — scanned PDF and DJVU
+- https://omnishelf.cc/share/ — the quote-card share feature (five layouts)
 - https://omnishelf.cc/privacy/ — privacy policy
