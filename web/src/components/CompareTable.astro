@@ -1,0 +1,100 @@
+---
+interface Row {
+  label: string;
+  omni: string;
+  other: string;
+  /** Marks a row where the competitor is ahead, so the table stays honest. */
+  edge?: 'omni' | 'other' | 'tie';
+}
+
+interface Props {
+  otherName: string;
+  rows: Row[];
+  caption?: string;
+}
+
+const { otherName, rows, caption } = Astro.props;
+---
+
+<div class="cmp-wrap">
+  <table class="cmp">
+    {caption && <caption>{caption}</caption>}
+    <thead>
+      <tr>
+        <th scope="col"> </th>
+        <th scope="col">OmniShelf</th>
+        <th scope="col">{otherName}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map((row) => (
+          <tr class:list={[row.edge && `is-${row.edge}`]}>
+            <th scope="row">{row.label}</th>
+            <td>{row.omni}</td>
+            <td>{row.other}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .cmp-wrap {
+    overflow-x: auto;
+    margin: 0 0 var(--space-4);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+  .cmp {
+    width: 100%;
+    min-width: 34rem;
+    border-collapse: collapse;
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    line-height: 1.45;
+  }
+  .cmp caption {
+    text-align: left;
+    padding: var(--space-2) 0;
+    color: var(--ink-muted);
+    font-size: var(--text-sm);
+  }
+  .cmp th,
+  .cmp td {
+    padding: 0.6rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .cmp thead th {
+    font-weight: 500;
+    color: var(--ink-soft);
+    border-bottom: 1px solid var(--rule);
+    white-space: nowrap;
+  }
+  .cmp thead th:nth-child(2) {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .cmp tbody th {
+    font-weight: 400;
+    color: var(--ink-muted);
+    width: 26%;
+    white-space: nowrap;
+  }
+  .cmp tbody td:first-of-type {
+    background: color-mix(in srgb, var(--accent) 6%, transparent);
+  }
+  .cmp tbody tr:last-child th,
+  .cmp tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  @media (max-width: 40rem) {
+    .cmp tbody th {
+      white-space: normal;
+      width: 30%;
+    }
+  }
+</style>
