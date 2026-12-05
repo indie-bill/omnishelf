@@ -75,7 +75,7 @@ jobs:
         run: |
           set -uo pipefail
           AAB=$(find app/build/outputs/bundle -name '*.aab' | head -1)
-          APK=$(find app/build/outputs/apk -name '*arm64*.apk' | head -1)
+          APK=$(find app/build/outputs/apk -name '*.apk' | head -1)
           echo "AAB=$AAB"; echo "APK=$APK"
           jarsigner -verify "$AAB" | grep -q "jar verified" || { echo "::error::AAB not signed"; exit 1; }
           COUNT=$(unzip -l "$AAB" | grep -cE 'META-INF/.*\.(RSA|SF)')
@@ -92,7 +92,7 @@ jobs:
           set -uo pipefail
           mkdir -p out
           cp "$(find app/build/outputs/bundle -name '*.aab' | head -1)" "out/OmniShelf-${TAG}.aab"
-          cp "$(find app/build/outputs/apk -name '*arm64*.apk' | head -1)" "out/OmniShelf-${TAG}-arm64.apk"
+          cp "$(find app/build/outputs/apk -name '*.apk' | head -1)" "out/OmniShelf-${TAG}-arm64.apk"
           ls -lh out
           if ! gh release view "$TAG" > /dev/null 2>&1; then
             gh release create "$TAG" --title "OmniShelf $TAG" --notes "Signed release artifacts." || true
