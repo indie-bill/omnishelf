@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1927. A children's fantasy with a giant and a lost land, read by Tolkien to his children and cited as an influence. It is sweeter than the books it influenced.
+
+Why it is here: Tolkien named it as an influence on The Hobbit, and the debt is visible on every page. It is also simply a good children's book.

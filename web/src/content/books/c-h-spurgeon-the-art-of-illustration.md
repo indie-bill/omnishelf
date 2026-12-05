@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 Spurgeon on how to preach with images, delivered as lectures to divinity students. It is a manual on metaphor by a man who used a great many.
 
 Useful for anyone who has to explain something to a room.
+
+Why it is here: it is a manual on metaphor by a man who used a great many, and the advice transfers to any kind of explanation.

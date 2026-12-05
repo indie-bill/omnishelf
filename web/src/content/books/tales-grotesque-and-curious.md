@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 Akutagawa's stories, including "In a Grove", the source for Rashomon. He rewrote old tales with modern psychology and a cold eye.
+
+Why it is here: "In a Grove" is the source of Rashomon, and reading it after the film shows how much Kurosawa added and how much was already there.

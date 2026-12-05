@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1910. Silvanus Thompson explains derivatives and integrals to a reader who has never seen a limit, using the language of a man who has taught badly for years and decided to do it properly.
 
 It is genuinely useful and unintentionally funny. The chapter on "what is a differential" is clearer than most textbooks, and the asides about mathematicians are worth the price of the book.
+
+Why it is here: it is the book that taught a generation of engineers calculus without a teacher, and the method still works.

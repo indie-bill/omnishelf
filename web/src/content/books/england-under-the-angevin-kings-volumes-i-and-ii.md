@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 Kate Norgate's history of Henry II and his sons, published in 1887. Dense and dated in judgement, but still a serious account of how medieval government actually ran.
+
+Why it is here: Norgate worked without a university post and her account of twelfth-century administration is still cited. Read it for the machinery of government, not the kings.

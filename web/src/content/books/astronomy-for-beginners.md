@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1880s primer, written for people who had never used a telescope. The science is obsolete; the explanations are still clear, and the assumption that the reader is intelligent is refreshing.
+
+Why it is here: the assumption that the reader is intelligent and uninformed is rarer than it should be. The explanations of the seasons and the moon still work.

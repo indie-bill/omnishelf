@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 Fourth-century theology on the creation of human beings, translated by nineteenth-century scholars. Gregory argues that the image of God is not in the body but in the capacity to choose.
 
 It is difficult and worth the difficulty: the argument about freedom and evil is more careful than most modern versions.
+
+Why it is here: the argument about free will and evil is more careful than most modern versions, and it is short enough to follow.

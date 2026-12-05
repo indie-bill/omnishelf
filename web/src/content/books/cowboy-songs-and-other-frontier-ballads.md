@@ -24,3 +24,7 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1910, collected by folklorists with the tunes written down where they could. The songs are about cattle, weather, death and horses.
 
 It is a primary source for a vernacular tradition that was already disappearing when the book was published.
+
+Why it is here: the transcriptions preserve a working tradition, including the verses that were too coarse for the parlour songbooks of the same decade.
+
+Why it is here: it preserves the working versions rather than the parlour ones, which is the whole point of a folklore collection.

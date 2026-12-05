@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 Volume two of a 1917 biography, drawn from Audubon's own journals. The birds are famous; the business of catching and drawing them is the interesting part.
 
 Audubon was a poor businessman and a great observer, and the biography makes both clear.
+
+Why it is here: the business of making the plates, finding subscribers and travelling the coast is the part the paintings do not show.

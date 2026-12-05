@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 Belloc's short essays on French history, built around small objects and private letters. His method is to make a period tangible through one detail.
+
+Why it is here: Belloc's method is to make a period tangible through one object or one letter, and it works better in short pieces than in his long books.

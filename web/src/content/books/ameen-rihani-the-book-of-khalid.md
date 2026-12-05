@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 1911, an Arab-American novel written in English, and one of the first to take immigrant experience seriously. Two young men arrive in New York and one of them writes letters home about what America does to a person.
 
 Rihani's prose is uneven and the book is more interesting as a document than as a story. Its subject, the double life of the immigrant, is still current.
+
+Why it is here: it is one of the first Arab-American novels in English, and the immigrant's double life is its real subject.

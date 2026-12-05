@@ -22,3 +22,7 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1912. A fantasy in the form of a discovered papyrus, about a wanderer and a sea. Rolfe was a scholar and an inventor of his own persona, and the prose is deliberately odd.
+
+Why it is here: Rolfe is a genuine oddity, a scholar who invented a noble ancestry for himself and wrote fantasy in the gaps. The prose is strange in a way that is hard to imitate.
+
+Why it is here: it is the work of a man who could not live in his own time and invented a past to live in, and the invention is more interesting than the plot.

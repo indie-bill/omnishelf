@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 1884, sermons by the American evangelist. Moody wrote down what he said and the result is plain, direct and of its time.
+
+Why it is here: it is the plainest possible statement of nineteenth-century revivalist theology, and a useful sample of a style that shaped American preaching.

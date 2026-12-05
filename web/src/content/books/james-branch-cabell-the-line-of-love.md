@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 1907. Cabell's early romance, the first of the Poictesme books. Ironical, artificial and deliberately out of fashion even then.
+
+Why it is here: it is the first of the Poictesme books, and it shows the ironic romance being assembled before it became a formula.

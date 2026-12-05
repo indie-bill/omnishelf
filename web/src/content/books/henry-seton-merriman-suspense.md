@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 A late Merriman novel about a man returning to a family estate and finding it mortgaged to a stranger. Slow, atmospheric, and typical of his late style.
+
+Why it is here: it is late Merriman, slower and more atmospheric, and it shows what he did when he stopped needing a plot.

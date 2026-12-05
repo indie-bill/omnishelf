@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 An 1802 pamphlet by Lord Timothy Dexter, who made a fortune by accident and wrote his own book without punctuation. He later added pages of commas so readers could place them where they liked.
 
 It is a genuine curiosity: unhinged, self-satisfied and oddly readable. Read it in an afternoon and you will remember a sentence or two for years.
+
+Why it is here: it is one of the strangest books ever printed in America, and it is short enough to read in an hour and quote for years.

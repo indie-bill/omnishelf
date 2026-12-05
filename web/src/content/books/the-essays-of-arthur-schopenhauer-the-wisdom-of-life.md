@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 A selection from the Parerga, on fame, reputation, personality and the uses of solitude. Schopenhauer is a pessimist with a sense of humour about it.
 
 The essay on noise should be read by everyone who lives in a city. The essay on women should be skipped, or read as evidence of how badly a clever man can argue when a prejudice runs into his systems.
+
+Why it is here: the essay on noise and the one on what a man is in himself are the best things he wrote, and both are short.

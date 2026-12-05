@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 1911. A country-house mystery by an American writer who specialised in them. The plot turns on a bag of money and a family's silence.
+
+Why it is here: it is a clean country-house puzzle by a writer who produced them at industrial scale, and it shows the formula without ornament.

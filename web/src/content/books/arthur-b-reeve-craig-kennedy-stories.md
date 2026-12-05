@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 1910s. Reeve's scientific detective, who solves crimes with microscopes and chemistry rather than deduction. The stories are dated and the method is a useful marker of how forensic science entered fiction.
+
+Why it is here: it is a marker of the moment forensic science entered popular fiction, and the technology is half the pleasure.

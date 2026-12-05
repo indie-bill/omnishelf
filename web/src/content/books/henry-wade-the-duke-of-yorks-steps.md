@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 Wade was a lawyer and a bad novelist, and this is a Victorian novel about political ambition in a country house. Dated, but interesting as a period document about how Englishmen wrote about power.
+
+Why it is here: Wade was a magistrate, and the courtroom scenes have a procedural accuracy that most detective novelists of the period lacked.

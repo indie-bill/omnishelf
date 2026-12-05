@@ -22,3 +22,7 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1961. A guide to the capital written as scandal, withdrawn after complaints. It is a document of what could and could not be printed.
+
+Why it is here: as a record of what a newspaper could print in 1961 and what it could not, it is more useful than any history of the period's journalism.
+
+Why it is here: the book was withdrawn after complaints and reprinted for decades anyway. What it says about the capital is less interesting than the fact that it was published at all.

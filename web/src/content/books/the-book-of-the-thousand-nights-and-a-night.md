@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 The framing story is a king who executes his wives and a woman who tells him stories to survive. What follows is three centuries of stories from India, Persia and Arabia, assembled in Cairo.
 
 Read it in a good translation, and not the expurgated Victorian one that shaped most readers' idea of it. The structure is endless on purpose.
+
+Why it is here: read in a full translation, it is a great deal stranger and more varied than the nursery version, and the frame story is the strongest thing in it.

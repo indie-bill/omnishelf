@@ -22,3 +22,7 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1920s mystery about a hand at a window and a family secret. Minor, but efficient, and typical of the era's appetite for sensation.
+
+Why it is here: it is a clean example of the 1920s mystery at its most formulaic, which makes it useful if you want to see the machinery without the artistry.
+
+Why it is here: it is a period piece, and a reminder of how quickly the mystery novel became a manufacturing business.

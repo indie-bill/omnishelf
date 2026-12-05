@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 1897. A decadent novella about a poet and a woman he invents. Saltus wrote for a small audience that enjoyed being shocked.
+
+Why it is here: it is a period curiosity, and a reminder that the 1890s had a decadent movement in America as well as in London.

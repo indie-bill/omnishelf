@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1913. A manual of things to build with a small lathe and a set of tools, written for boys who wanted to make steam engines and electric motors.
 
 It is a social document as much as a manual: the assumptions about fathers, workshops and leisure are as interesting as the projects. The instructions are clear enough to follow.
+
+Why it is here: the projects are real and the assumptions are revealing. A boy in 1913 was expected to own a lathe and to be trusted with a blowtorch.

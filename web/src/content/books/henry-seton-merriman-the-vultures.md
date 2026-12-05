@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 1902. A novel of finance and family, set partly in Paris. Merriman wrote about money more seriously than most of his contemporaries.
+
+Why it is here: Merriman wrote about money more seriously than his contemporaries, and this is his most financial novel.

@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1908. Two children are shipwrecked on an island and grow up there, and the book follows them into adolescence. Stacpoole's problem, which he handles with more care than his reputation suggests, is what happens when there is nobody to tell them what is forbidden.
 
 It was a bestseller and was read for the wrong reasons. As a study of isolation it is more thoughtful than expected.
+
+Why it is here: read as a document of what Edwardian readers wanted, it is more revealing than as a story.

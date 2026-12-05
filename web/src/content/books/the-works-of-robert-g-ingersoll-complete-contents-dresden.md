@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 Lectures by the most popular American freethinker of the nineteenth century. Ingersoll argued against religion in public, for money, to large audiences.
 
 The rhetoric is period and the courage is not.
+
+Why it is here: it is a record of what could be said on a public stage in the 1880s, and of the courage it took to say it.

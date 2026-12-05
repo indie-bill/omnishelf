@@ -28,3 +28,5 @@ that way. Licensed CC BY 4.0 — copy it, quote it, put it on a shelf.
 ## About the book
 
 A short guide to the app, published on this site: what the reader does, how the library works, and what it deliberately does not do.
+
+Why it is here: it is the shortest honest description of what the app does, written to be read before installing rather than after.

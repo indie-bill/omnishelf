@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1846–47, a penny dreadful about a barber who murders customers and sells them in pies. It was serialised, read by thousands, and is the origin of Sweeney Todd.
 
 The prose is crude and the energy is real. Read it as a document of what mass fiction looked like before it was respectable.
+
+Why it is here: it is the origin text for one of the most durable stories in English popular culture, and it is much stranger than the musical.

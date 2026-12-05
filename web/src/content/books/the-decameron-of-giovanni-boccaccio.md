@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 c. 1353. Ten young people leave plague-stricken Florence for a villa and tell a hundred stories over ten days. The frame is horror; the stories are comedy, romance and farce.
 
 Boccaccio invented the modern short story collection here: a fixed structure, enormous range, and no moral at the end of most of them. Read a story a night.
+
+Why it is here: it is the first collection in which the frame is as interesting as the stories, and the plague preface is one of the best pieces of reportage in medieval literature.

@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 c. 397. Augustine tells the story of his life as a series of things he got wrong, ending with his conversion in a garden in Milan. Addressed to God, which allows him to be both confessing and explaining.
 
 The famous scene is the theft of pears he did not want. The book's real subject is memory and time, especially Book XI, which is still the best thing written on the problem of the present.
+
+Why it is here: Book XI on time is the reason philosophers still read it, and the garden scene is the reason everyone else does.

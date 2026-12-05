@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1910. A locked-room mystery by an American lawyer, with wills, seals and a family waiting for money. The legal detail is the attraction.
+
+Why it is here: it shows the American detective novel before hard-boiled writing, when plots turned on documents rather than fists.

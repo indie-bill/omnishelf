@@ -9,6 +9,217 @@ export interface AuthorBio {
   bio: string;
 }
 
+
+/**
+ * Name variants in the library metadata that point at the same person.
+ */
+export const authorAlias: Record<string, string> = {
+  'Miguel de Cervantes Saavedra': 'Cervantes Saavedra',
+  'Anton Pavlovich Chekhov': 'Anton Chekhov',
+  'Fyodor Dostoevsky': 'Fyodor Dostoyevsky',
+  'Guy de Maupassant': 'Guy De Maupassant',
+  'Mary Wollstonecraft Shelley': 'Mary Shelley',
+  'graf Leo Tolstoy': 'Leo Tolstoy',
+  'Thomas Hardy': 'Thomas Hardy',
+  'Herman Melville': 'Herman Melville',
+  'E. M. Berens': {
+    years: 'fl. 1880s',
+    bio: 'A Victorian author of schoolbooks on classical mythology. Almost nothing is recorded of him beyond the books, which were written to be learned by heart.',
+  },
+  'Helga Sandburg': {
+    years: '1918–2014',
+    bio: 'Carl Sandburg’s daughter, a poet and novelist who wrote the introduction and edited her father’s late work. Her own fiction is out of print.',
+  },
+  'Henry Clews': {
+    years: '1834–1923',
+    bio: 'A Birmingham-born banker who moved to New York, survived the panic of 1857, and became a partner in one of the firms that financed the Union. His memoir is gossip with a balance sheet.',
+  },
+  'Amelia E. Barr': {
+    years: '1831–1919',
+    bio: 'An English novelist who moved to Texas, lost her husband and three children to yellow fever, and supported the survivors by writing. She published over seventy books.',
+  },
+  'Alfred Ollivant': {
+    years: '1874–1927',
+    bio: 'An English clergyman’s son who wrote about the Border country and about dogs. His novel Owd Bob was a bestseller and is the reason he is remembered at all.',
+  },
+  'Jack Lait': {
+    years: '1883–1954',
+    bio: 'A New York tabloid editor who wrote the “Confidential” guides with Lee Mortimer. They were read for scandal and withdrawn for libel.',
+  },
+  'Compton MacKenzie': {
+    years: '1883–1972',
+    bio: 'A prolific Scottish novelist, memoirist and broadcaster. He wrote Whisky Galore and a great deal else, and was once described as the most readable man in Britain.',
+  },
+  'Walter Adolphe Roberts': {
+    years: '1886–1962',
+    bio: 'A Jamaican-born poet and journalist who wrote mysteries to pay the bills and poetry for himself.',
+  },
+  'Natalie Sumner Lincoln': {
+    years: '1881–1935',
+    bio: 'An American writer of detective novels set in Washington, where she lived. She published over twenty books and is now remembered mostly by collectors.',
+  },
+  'D. L. Moody': {
+    years: '1837–1899',
+    bio: 'An American evangelist who left a shoe shop for the pulpit and addressed millions in Britain and America. His sermons were transcribed by stenographers and sold as books.',
+  },
+  'Edgar Saltus': {
+    years: '1855–1921',
+    bio: 'An American novelist of the decadent school, admired by a small audience and prosecuted by none. He wrote about money, sex and boredom in a prose he intended to be dangerous.',
+  },
+  'E. A. Wyke-Smith': {
+    years: '1870–1935',
+    bio: 'An English writer and illustrator who produced one children’s fantasy that mattered. Tolkien read it to his children and said it influenced The Hobbit.',
+  },
+  'James Branch Cabell': {
+    years: '1879–1958',
+    bio: 'A Virginian genealogist and novelist whose ironic romances were briefly scandalous and then unfashionable. He wrote a book about his own critical reception, which is the most interesting thing about him.',
+  },
+  'Kate Norgate': {
+    years: '1853–1935',
+    bio: 'An English historian who worked without a university post and wrote the standard Victorian account of the Angevin kings.',
+  },
+  'Donn Byrne': {
+    years: '1889–1928',
+    bio: 'An Irish-American novelist who wrote about rural Ireland and New York, and died at thirty-nine in a car accident.',
+  },
+  'Carolyn Wells': {
+    years: '1862–1942',
+    bio: 'An American librarian, poet and detective novelist who wrote over 170 books, including the Fleming Stone mysteries and a series of parodies of Sherlock Holmes.',
+  },
+  'George Gillespie': {
+    years: '1613–1648',
+    bio: 'A Scottish Presbyterian minister and commissioner at the Westminster Assembly, who died at thirty-five. His collected works are a record of the arguments that shaped Reformed theology.',
+  },
+  'Hereward Carrington': {
+    years: '1880–1958',
+    bio: 'A British psychical researcher who wrote popular books on astronomy and the paranormal, and investigated mediums for the Society for Psychical Research.',
+  },
+  'Herman Whitaker': {
+    years: '1867–1919',
+    bio: 'An American journalist and novelist who wrote about the West and about Mexico, where he reported during the revolution.',
+  },
+  'Sir Edward Tyas Cook': {
+    years: '1857–1919',
+    bio: 'A journalist and editor of the Daily News, who wrote the standard life of Florence Nightingale from her letters.',
+  },
+  'Antonio Pigafetta': {
+    years: 'c. 1491–1534',
+    bio: 'A Venetian scholar who joined Magellan’s voyage as a supernumerary and kept the journal that is our main source for it. Eighteen of the two hundred and seventy men returned.',
+  },
+  'Franklin W. Dixon': {
+    years: '1927–',
+    bio: 'A house pseudonym of the Stratemeyer Syndicate, used by several writers for the Hardy Boys. The name was invented to look like one author and has stayed in print for a century.',
+  },
+  'Henry van Dyke Jr.': {
+    years: '1852–1933',
+    bio: 'An American Presbyterian minister, professor of literature at Princeton, and the author of the story that became a Christmas standard.',
+  },
+  'John Dewey': {
+    years: '1859–1952',
+    bio: 'An American philosopher and educational reformer who argued that thinking is a practical activity and that schools should be organised around it. He wrote for teachers rather than for other philosophers.',
+  },
+  'Louise Manly': {
+    years: '1864–1934',
+    bio: 'A Southern educator and compiler, best known for the reference works she assembled on American literature.',
+  },
+  'Archibald Clavering Gunter': {
+    years: '1847–1907',
+    bio: 'An English-born American stockbroker who wrote a bestselling novel in a fortnight and then founded his own publishing house to sell it.',
+  },
+  'Herbert Gorman': {
+    years: '1893–1954',
+    bio: 'An American novelist and biographer who wrote a life of James Joyce with Joyce’s cooperation and interference.',
+  },
+  'Henry Wade': {
+    years: '1887–1956',
+    bio: 'The pen name of Sir Henry Aubrey-Fletcher, a baronet and magistrate who wrote detective novels with an unusual interest in police procedure.',
+  },
+  'C. H. Spurgeon': {
+    years: '1834–1892',
+    bio: 'The most popular preacher in Victorian London, whose sermons were printed weekly and sold in millions. He lectured his students on illustration because he used so many.',
+  },
+  'Arthur B. Reeve': {
+    years: '1880–1936',
+    bio: 'An American journalist who created Craig Kennedy, the first scientific detective, and filled the stories with the technology of 1910: lie detectors, radios, microscopes.',
+  },
+  'Ida Tarbell': {
+    years: '1857–1944',
+    bio: 'An investigative journalist who grew up in the Pennsylvania oil fields and later dismantled Standard Oil in a series of articles. Her memoir is about the work rather than the fame.',
+  },
+  'Francis Hobart Herrick': {
+    years: '1858–1940',
+    bio: 'An American biologist and biographer of Audubon, who worked from the artist’s own journals and account books.',
+  },
+  'Edgar Wallace': {
+    years: '1875–1932',
+    bio: 'A London crime reporter who wrote over 170 novels, plays and screenplays at enormous speed. He died in Hollywood while drafting King Kong.',
+  },
+  'Arthur Ransome': {
+    years: '1884–1967',
+    bio: 'A journalist who reported from Russia during the revolution and later wrote Swallows and Amazons. He sailed, fished and wrote about both with equal seriousness.',
+  },
+  'Oliver Optic': {
+    years: '1822–1897',
+    bio: 'William Taylor Adams, a Massachusetts schoolmaster who wrote over a hundred books for boys and edited a magazine for them.',
+  },
+  'John Meade Falkner': {
+    years: '1858–1932',
+    bio: 'An English antiquarian and businessman who wrote three novels, one of which is a classic ghost story. He spent his working life in the arms trade and his holidays in cathedrals.',
+  },
+  'Mary White Rowlandson': {
+    years: 'c. 1637–1711',
+    bio: 'A minister’s wife taken captive in 1676 during King Philip’s War and ransomed three months later. Her account was the first American bestseller.',
+  },
+  'Crane Brinton': {
+    years: '1898–1968',
+    bio: 'An American historian at Harvard who compared revolutions as a natural historian compares specimens. The Anatomy of Revolution was written to be argued with.',
+  },
+  'John Donne': {
+    years: '1572–1631',
+    bio: 'A London ironmonger’s son who became a soldier, a secretary, and finally Dean of St Paul’s. He wrote the best love poems and the best religious poems in English, sometimes in the same metre.',
+  },
+  'Thomas Peckett Prest': {
+    years: '1810–1859',
+    bio: 'A hack writer for the penny dreadfuls, who with James Malcolm Rymer produced the serial that became Sweeney Todd. He wrote to order, at speed, for a new readership.',
+  },
+  'J. E. Heeres': {
+    years: '1858–1932',
+    bio: 'A Dutch colonial historian who edited the documents of the early Dutch voyages for a scholarly public.',
+  },
+  'Diogenes Laertius': {
+    years: 'fl. 3rd century',
+    bio: 'An otherwise unknown biographer who compiled the lives of the Greek philosophers from earlier sources, including gossip, letters and invented anecdotes.',
+  },
+  'Jacques Futrelle': {
+    years: '1875–1912',
+    bio: 'An American journalist who invented Professor Augustus S. F. X. Van Dusen, “the Thinking Machine”. He died on the Titanic, having refused a place in a lifeboat.',
+  },
+  'Jonathan Swift': {
+    years: '1667–1745',
+    bio: 'An Anglo-Irish clergyman who wrote the greatest prose satire in English and spent his last years in a silence his friends attributed to illness. He was appointed Dean of St Patrick’s as a punishment and made it a platform.',
+  },
+  'J. Storer Clouston': {
+    years: '1870–1944',
+    bio: 'An Orkney historian and novelist who wrote detective fiction and comic novels, and served as Secretary to the Orkney Islands Council.',
+  },
+  'Philip Sidney': {
+    years: '1554–1586',
+    bio: 'A courtier, diplomat and poet who died at thirty-one of a wound at Zutphen. He wrote the Arcadia for his sister and never saw it printed.',
+  },
+  'Walter Carruthers Sellar': {
+    years: '1898–1951',
+    bio: 'A Scottish schoolmaster who wrote 1066 and All That with a colleague as a private joke about the history teaching they had endured.',
+  },
+  'Oliver Goldsmith': {
+    years: '1728–1774',
+    bio: 'An Irish novelist, poet and playwright who wrote for the booksellers to pay debts, and produced three works that are still read in three different genres.',
+  },
+  'Anthony Trollope': {
+    years: '1815–1882',
+    bio: 'A Post Office surveyor who wrote before breakfast every day and published forty-seven novels. He was accused of being mechanical for having a timetable, which he thought absurd.',
+  },
+};
+
 export const authorBios: Record<string, AuthorBio> = {
   'Agatha Christie': {
     years: '1890–1976',
@@ -305,5 +516,209 @@ export const authorBios: Record<string, AuthorBio> = {
   'Sheridan Le Fanu': {
     years: '1814–1873',
     bio: 'Dublin magazine publisher and ghost-story writer, working in the tradition that produced Dracula. He wrote under several names, owned a newspaper, and was known for never explaining his ghosts.',
+  },
+  'James Joyce': {
+    years: '1882–1941',
+    bio: 'Dublin-born, self-exiled at twenty-two, and supported for years by patrons and by teaching English in Trieste and Zurich. Joyce rewrote the novel twice, once as interior monologue and once as a dream, and spent seventeen years on the second.',
+  },
+  'Wilkie Collins': {
+    years: '1824–1889',
+    bio: 'Trained as a lawyer, friend and collaborator of Dickens, and the inventor of the sensation novel. Collins lived openly with two women, neither of whom he married, and took laudanum for gout until it took his memory.',
+  },
+  'Upton Sinclair': {
+    years: '1878–1968',
+    bio: 'A prolific socialist writer who researched his novels on location and published them himself when publishers refused. He won the Pulitzer at ninety and complained that people had read The Jungle for the food and not the argument.',
+  },
+  'William James': {
+    years: '1842–1910',
+    bio: 'A trained physician who became a psychologist and then a philosopher, and the first person to teach the subject in America. James wrote in a plain, exploratory prose and treated his own depression as data.',
+  },
+  'Adam Smith': {
+    years: '1723–1790',
+    bio: 'A Scottish moral philosopher who lectured on rhetoric and jurisprudence before writing about markets. He published The Wealth of Nations in 1776 and considered the earlier Theory of Moral Sentiments his better book.',
+  },
+  'Ambrose Bierce': {
+    years: '1842–1914',
+    bio: 'A Union soldier at seventeen, a journalist in San Francisco, and a writer of short, exact, brutal stories. He went to Mexico in 1913 to report on the revolution and disappeared.',
+  },
+  'Boethius': {
+    years: 'c. 477–524',
+    bio: 'A Roman senator and consul who was imprisoned and executed for treason by the Ostrogothic king he had served. He wrote the Consolation in prison, in prose and verse, without naming the faith he died for.',
+  },
+  'Carl von Clausewitz': {
+    years: '1780–1831',
+    bio: 'A Prussian officer who fought against Napoleon, then spent twelve years writing a theory of war and died before finishing it. His wife published the manuscript.',
+  },
+  'Charlotte Perkins Gilman': {
+    years: '1860–1935',
+    bio: 'A sociologist, lecturer and writer who was prescribed a rest cure for depression and wrote The Yellow Wallpaper to argue against it. She sent a copy to the doctor who had prescribed it.',
+  },
+  'Edith Nesbit': {
+    years: '1858–1924',
+    bio: 'A socialist and the first writer to put contemporary children into fantasy without condescension. Nesbit supported a large household with her pen and wrote over sixty books, many of them in a hurry.',
+  },
+  'Elizabeth Cleghorn Gaskell': {
+    years: '1810–1865',
+    bio: 'The wife of a Manchester Unitarian minister, writing about industrial poverty from the inside. Her biography of Charlotte Brontë was commissioned by Brontë’s father and caused a scandal by telling the truth.',
+  },
+  'Elizabeth Von Arnim': {
+    years: '1866–1941',
+    bio: 'Born in Sydney, raised in England, married to a German count, and the author of a novel about a month in Italy that sold enormously in 1922. She wrote it after a period she described as the worst of her life.',
+  },
+  'Emily Brontë': {
+    years: '1818–1848',
+    bio: 'Published one novel and a book of poems and died at thirty. She rarely left the parsonage at Haworth, kept her writing private, and was described by her sister as stronger than any of them.',
+  },
+  'Ernst Jünger': {
+    years: '1895–1998',
+    bio: 'A soldier who was wounded seven times, an entomologist, and a writer who outlived the century and most of his readers. His war diary is admired for its prose and argued over for its politics.',
+  },
+  'F. Scott Fitzgerald': {
+    years: '1896–1940',
+    bio: 'Named after a distant cousin of the national anthem’s author, famous at twenty-three, broke by thirty, and dead in Hollywood at forty-four. He wrote about the rich from close up and never pretended it was sympathy.',
+  },
+  'Flavius Josephus': {
+    years: '37–c. 100',
+    bio: 'A Jewish commander in Galilee who surrendered to the Romans, predicted that Vespasian would become emperor, and spent the rest of his life writing history for imperial patrons.',
+  },
+  'Friedrich Engels': {
+    years: '1820–1895',
+    bio: 'A Manchester mill owner’s son who investigated the conditions his own class created, then spent fifty years editing and finishing Marx’s work. He was the better writer of the two.',
+  },
+  'Fyodor Dostoevsky': {
+    years: '1821–1881',
+    bio: 'Arrested at twenty-eight, taken to be shot, reprieved at the last minute, and sent to Siberia for four years. Everything he wrote afterwards argues with that reprieve.',
+  },
+  'Gaston Leroux': {
+    years: '1868–1927',
+    bio: 'A Parisian court reporter and travel writer who turned to detective fiction. He wrote The Phantom of the Opera as a serial and it has outlived everything else he published.',
+  },
+  'Guy de Maupassant': {
+    years: '1850–1893',
+    bio: 'A clerk in the Ministry of Education, trained by Flaubert, and the author of three hundred stories in a decade. He went mad at forty and died in an asylum.',
+  },
+  'Hans Christian Andersen': {
+    years: '1805–1875',
+    bio: 'A shoemaker’s son from Odense who went to Copenhagen to be an actor, failed, and became a writer instead. His fairy tales were written for adults as much as children, and he read them aloud in drawing rooms across Europe.',
+  },
+  'Harriet Jacobs': {
+    years: '1813–1897',
+    bio: 'Escaped slavery and spent seven years hiding in a crawlspace above her grandmother’s shed before reaching the North. She wrote her account herself, after an abolitionist editor pressed her to let him “improve” it.',
+  },
+  'Henry David Thoreau': {
+    years: '1817–1862',
+    bio: 'A pencil-maker, surveyor and friend of Emerson, who spent two years at Walden Pond and two nights in jail for refusing to pay a tax. He published little in his lifetime and left the manuscript of Walden to be revised seven times.',
+  },
+  'Henry Fielding': {
+    years: '1707–1754',
+    bio: 'A playwright whose satirical comedies caused the licensing act, then a barrister and a magistrate, then the author of the novels that made the form respectable. He wrote Tom Jones in eighteen months and died at forty-seven.',
+  },
+  'Henry James': {
+    years: '1843–1916',
+    bio: 'Born in New York, settled in England, and spent his life writing about people who cannot quite say what they mean. He rewrote his early novels for a collected edition and made them harder.',
+  },
+  'Henryk Sienkiewicz': {
+    years: '1846–1916',
+    bio: 'A Polish journalist and novelist who wrote historical fiction to strengthen a nation without a state. He won the Nobel Prize in 1905 and was, in his own country, more than a writer.',
+  },
+  'Italo Svevo': {
+    years: '1861–1928',
+    bio: 'A Trieste businessman named Ettore Schmitz, writing in Italian that was not his first language, and ignored until Joyce — his English student — promoted him. He died after a car accident.',
+  },
+  'Kahlil Gibran': {
+    years: '1883–1931',
+    bio: 'Lebanese-American poet and painter who wrote in both Arabic and English. He was a visual artist first, and the prose poems have the quality of captions for pictures that do not exist.',
+  },
+  'Laurence Sterne': {
+    years: '1713–1768',
+    bio: 'An Anglican vicar in Yorkshire who wrote a novel about nothing and became a celebrity in London. He had tuberculosis while writing and used it as material.',
+  },
+  'Lewis Carroll': {
+    years: '1832–1898',
+    bio: 'Charles Dodgson, a mathematics lecturer at Oxford, wrote the Alice books for the daughters of a colleague and published them under a pen name. He was also a photographer, an inventor of word games, and a man with a complicated reputation.',
+  },
+  'M. G. Lewis': {
+    years: '1775–1818',
+    bio: 'Wrote The Monk at nineteen, was called obscene by his own father, and spent the rest of his life as a landowner and, briefly, a Member of Parliament. He was known as “Monk” Lewis for good reason.',
+  },
+  'Mary Shelley': {
+    years: '1797–1851',
+    bio: 'Daughter of two political writers, wife of a poet, and the author of a novel she began at eighteen during a wet summer in Geneva. After Shelley drowned she edited his poems and supported the household by her pen.',
+  },
+  'Maurice Leblanc': {
+    years: '1864–1941',
+    bio: 'A French writer of detective fiction who invented Arsène Lupin at the request of a magazine editor who wanted a French answer to Sherlock Holmes. He wrote twenty-eight books about him.',
+  },
+  'Plutarch': {
+    years: 'c. 46–119',
+    bio: 'A Greek priest at Delphi who wrote biographies of Roman and Greek statesmen, paired to show character rather than chronology. He was read by Montaigne, Shakespeare and every schoolroom since.',
+  },
+  'Prosper Mérimée': {
+    years: '1803–1870',
+    bio: 'A French inspector of historic monuments who wrote precise, cold short stories on the side. He knew Spain, Corsica and the bullring, and described them without sentiment.',
+  },
+  'R. Austin Freeman': {
+    years: '1862–1943',
+    bio: 'A colonial surgeon who turned to detective fiction and invented the inverted mystery: the reader sees the crime, and the interest is in how the scientist proves it. He was one of the first to make forensic procedure the plot.',
+  },
+  'Richard Wagner': {
+    years: '1813–1883',
+    bio: 'Composer, librettist, polemicist, and a man who spent most of his life in debt or in exile. He built a theatre for his own works and wrote an autobiography that is as unreliable as it is revealing.',
+  },
+  'Robert Green Ingersoll': {
+    years: '1833–1899',
+    bio: 'An American lawyer and orator who lectured against religion to enormous audiences and defended the accused for free. He was the most popular speaker in the country and is now almost unread.',
+  },
+  'Ryūnosuke Akutagawa': {
+    years: '1892–1927',
+    bio: 'A Japanese writer who rewrote classical tales with modern psychology, wrote over a hundred and fifty stories in fifteen years, and killed himself at thirty-five.',
+  },
+  'Suetonius': {
+    years: 'c. 69–122',
+    bio: 'A Roman equestrian who worked in the imperial archives and was dismissed for rudeness to the empress. His biographies are organised by category rather than chronology, which makes them gossip of very high quality.',
+  },
+  'Thomas De Quincey': {
+    years: '1785–1859',
+    bio: 'An English essayist who ran away from school, lived on the streets in London, and then took opium for fifty years. He wrote the first great piece of drug literature and spent the rest of his life revising it.',
+  },
+  'Thomas More': {
+    years: '1478–1535',
+    bio: 'Lawyer, diplomat, and Lord Chancellor, executed for refusing to accept Henry VIII’s supremacy over the Church. He wrote Utopia in Latin for a European audience and meant the joke to be understood.',
+  },
+  'Thornton Wilder': {
+    years: '1897–1975',
+    bio: 'American novelist and playwright who wrote Our Town and The Bridge of San Luis Rey, and spent his career arguing with the conventions of both forms. He was also a teacher and a translator of classical drama.',
+  },
+  'Vatsyayana': {
+    years: 'c. 3rd century',
+    bio: 'Almost nothing is known beyond the attribution. The Kama Sutra is a compilation of earlier material on the household and on pleasure, written for a readership with leisure and servants.',
+  },
+  'Vitruvius Pollio': {
+    years: 'c. 80–15 BC',
+    bio: 'A Roman military engineer who served under Caesar and wrote the only architectural treatise to survive antiquity. He dedicated it to Augustus and complained, in the preface, about being overlooked.',
+  },
+  'Walter Scott': {
+    years: '1771–1832',
+    bio: 'A Scottish lawyer and poet who turned to novels at forty-three and invented the historical novel. He published anonymously for years, ran a printing business into ruin, and wrote to pay off debts he did not legally owe.',
+  },
+  'Washington Irving': {
+    years: '1783–1859',
+    bio: 'The first American writer to make a living from letters, and the first to be read in Europe on equal terms. He wrote the Sketch Book in England, and the Hudson Valley stories came out of homesickness.',
+  },
+  'William Blake': {
+    years: '1757–1827',
+    bio: 'Engraver, poet and visionary who printed his own books and sold almost none of them. He was considered mad in his lifetime and is now the most quoted English poet after Shakespeare.',
+  },
+  'William Makepeace Thackeray': {
+    years: '1811–1863',
+    bio: 'Born in Calcutta, educated at Charterhouse, and ruined by bad investments before he turned to writing. He was Dickens’s great rival and the more sceptical of the two.',
+  },
+  'Xenophon': {
+    years: 'c. 430–354 BC',
+    bio: 'An Athenian cavalry officer who served as a mercenary, led a stranded army out of Persia, and wrote history, biography and practical manuals. He was a student of Socrates and nothing like Plato.',
+  },
+  'The OmniShelf project': {
+    years: '2023–',
+    bio: 'The small group that maintains the reader. No company, no funding model, no roadmap set by a business — which is why the app has no advertising and nothing to sell.',
   },
 };

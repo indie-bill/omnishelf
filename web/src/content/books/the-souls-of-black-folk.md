@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1903. Fourteen essays and a set of spirituals, written by the first African American to take a doctorate at Harvard. Du Bois moves between history, sociology and memoir.
 
 The chapter on Booker T. Washington is the famous one, because it is an argument within a community rather than a protest to outsiders. The phrase about double consciousness was new in 1903 and has never quite been improved.
+
+Why it is here: the chapter on Washington is an argument inside a community, and it is the part most often quoted out of context.

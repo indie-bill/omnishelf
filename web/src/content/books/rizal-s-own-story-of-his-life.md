@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 An autobiographical sketch written for a biographer who kept getting the facts wrong. Short, direct, and useful alongside the novels.
+
+Why it is here: it is the shortest route into Rizal's own voice, without the novels or the legend.

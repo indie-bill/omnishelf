@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 1930. A Hardy Boys mystery set at an airfield. Formula fiction, efficient, and a good sample of what American children were reading between the wars.
+
+Why it is here: it is a clean sample of American formula fiction between the wars, and the pace is instructive.

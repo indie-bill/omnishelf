@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 The 1486 witch-hunting manual, with an introduction by Montague Summers. It is a primary source for the machinery of prosecution: how to identify a witch, how to interrogate one, why conviction was inevitable.
 
 Read it as documentation of an institution, not as lore. The sections on trial procedure are the most disturbing part, because they are procedural.
+
+Why it is here: as a primary source for how an institution builds a case, it is more useful than any summary of the witch trials.

@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 Seventeenth-century Scottish theology, collected and reprinted. Dense, argumentative, and a record of what a Presbyterian minister thought his congregation needed.
+
+Why it is here: it is a primary source for the arguments that shaped Presbyterianism, written by a man who died before he was forty.

@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1902. A New York society novel, popular in its day and forgotten since. Useful as a sample of what sold before the modernists arrived.
+
+Why it is here: it is a sample of what sold in 1902, and a reminder that the books we call canonical were not always the ones people read.

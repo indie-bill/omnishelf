@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 1927. A New England town with a secret, written in the Lovecraft manner by a writer who knew him.
 
 It is derivative and atmospheric, and a good example of how quickly the genre formed.
+
+Why it is here: it is Lovecraft's method applied by a neighbour, which is the fastest way to see how the method works.

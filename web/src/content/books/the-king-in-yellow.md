@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1895. A play that drives its readers mad, and stories told by people who have read it. Chambers was a painter and the book is organised by image rather than plot.
 
 The first four stories are the famous ones. The rest is uneven. What survives is the invention of a certain kind of horror: a text that is dangerous to read, which became a genre of its own.
+
+Why it is here: it invented the idea of a text that is dangerous to read, which is now a genre of its own, and the first four stories still work.

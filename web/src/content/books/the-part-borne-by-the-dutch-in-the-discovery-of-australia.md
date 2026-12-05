@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 A compilation of Dutch logbook extracts and early maps, published in 1899. Ships hit the west coast of Australia in the seventeenth century and could not work out what they had found.
 
 It is a history of confusion, told through documents. The transcripts are the interesting part.
+
+Why it is here: the extracts are the evidence, and the introduction is a useful corrective to the idea that discovery is a moment rather than a confusion.

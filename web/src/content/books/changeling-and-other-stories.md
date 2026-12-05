@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1923, stories by a writer remembered mostly for one novel. Byrne wrote about Irish rural life with more honesty about sex and money than her contemporaries thought proper.
+
+Why it is here: Byrne wrote about Irish rural life with more honesty about sex and money than his contemporaries, and these stories are the best short example.

@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1900. A historical novel about the first English settlers, written for a popular audience and long out of print.
 
 It is a document of how the period imagined its own origins: heroic, Protestant and certain.
+
+Why it is here: it is a sample of how the period imagined its own origins, and the assumptions are more interesting than the plot.

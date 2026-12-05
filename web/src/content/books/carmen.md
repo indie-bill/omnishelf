@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1845. A soldier tells how he was ruined by a woman who would not be owned. Mérimée had travelled in Spain and the book is precise about place and careless about people.
 
 Bizet's opera softened it. The story is colder and the ending is worse.
+
+Why it is here: the story is colder than the opera and better for it. Mérimée's narrator is a scholar, and his detachment is the point.

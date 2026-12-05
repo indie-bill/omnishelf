@@ -5,7 +5,7 @@ import BookCover from '../../components/BookCover.astro';
 import BookCard from '../../components/BookCard.astro';
 import DownloadCta from '../../components/DownloadCta.astro';
 import { playLink } from '../../site';
-import { authorBios } from '../../data/authorBios';
+import { authorBios, authorAlias } from '../../data/authorBios';
 
 const SITE_ORIGIN = 'https://omnishelf.cc';
 
@@ -24,7 +24,8 @@ const related = all
   .slice(0, 3);
 
 const isPaid = data.status === 'paid-affiliate';
-const bio = authorBios[data.author];
+const bioKey = authorBios[data.author] ? data.author : authorAlias[data.author];
+const bio = bioKey ? authorBios[bioKey] : undefined;
 // A download URL that starts with "/" is a file this site hosts itself.
 const isHosted = data.download.url.startsWith('/');
 const title = `${data.title} by ${data.author} — free EPUB`;

@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1926. A Wallace thriller about a missing abbot and a fortune, written at the height of his popularity.
 
 Wallace could build a plot in his sleep and often did. It is efficient, forgettable and a good example of what the lending libraries wanted.
+
+Why it is here: it is a clean sample of Wallace's method, which was to begin with a corpse and never slow down.

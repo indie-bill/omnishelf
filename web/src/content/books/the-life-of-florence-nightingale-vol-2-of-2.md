@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 Volume two of a 1917 biography, covering the Crimea and the reform of army hospitals. The letters are the best part: Nightingale was a formidable administrator and said so.
+
+Why it is here: the letters show an administrator building a system, which is a rarer thing in nineteenth-century biography than a hero.

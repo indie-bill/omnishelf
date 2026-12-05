@@ -22,3 +22,7 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1915. A textbook by two teachers of elocution, with exercises. It is earnest and occasionally funny, and the advice on structure is still sound.
+
+Why it is here: most of the advice is still correct and none of it is fashionable. The chapters on how to open a talk and how to end one are worth the rest of the book.
+
+Why it is here: the exercises are absurd and the principles are sound. Read the chapter on audience attention and ignore the elocution drills.

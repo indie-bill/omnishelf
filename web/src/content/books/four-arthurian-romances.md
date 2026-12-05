@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 Twelfth-century French romances by Chrétien de Troyes, in translation. Lancelot, Yvain, Erec and Enide, and the invention of courtly love as a literary problem.
 
 These are the texts that made Arthur a European subject. The plots are strange and the psychology is unexpectedly modern.
+
+Why it is here: these are the texts that turned a British war leader into a European literary subject, and the courtly love in them is a set of rules rather than a feeling.

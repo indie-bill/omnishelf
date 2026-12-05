@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1611, commissioned to replace the Geneva Bible and read in churches for three centuries. The translation was made by committees and the style was deliberately conservative.
 
 Its influence on English prose is beyond calculation. Read the Book of Job and the Gospel of John for the cadence.
+
+Why it is here: not as scripture but as the largest single influence on English prose. Half the idioms in the language arrive from this translation.

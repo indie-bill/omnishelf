@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 An anthology compiled as a history course: verse about Plymouth, the Revolution, the Civil War, written across two centuries and arranged chronologically.
 
 It is useful as a document of how the nineteenth century taught its own past. As poetry it is uneven; as evidence of what children were told, it is revealing.
+
+Why it is here: it shows what children were taught to feel about their own past, in verse, in a single volume, for a hundred years.

@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 1753. Smollett's third novel, about a swindler who narrates his own cons. Colder than Roderick Random and better constructed.
+
+Why it is here: it is Smollett's coldest book, and the only one where the narrator is the villain and knows it.

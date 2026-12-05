@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 ## About the book
 
 A 1920s adventure mystery set in Mexico, involving a mine and a disappearance. Efficient pulp with better landscape writing than the plot deserves.
+
+Why it is here: the landscape writing is better than the plot, which is the usual ratio in pulp adventure and worth noticing when it happens.

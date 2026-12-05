@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1910. Dewey on reflective thinking: how a question arises, how hypotheses are tested, how a conclusion is reached. Written for teachers and still used.
 
 The chapters on training the mind are the ones that lasted.
+
+Why it is here: the account of how a question forms is the clearest thing written on the subject, and it is short.

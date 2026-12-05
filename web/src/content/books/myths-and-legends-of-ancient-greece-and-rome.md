@@ -22,3 +22,7 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 A 19th-century retelling for schools, clear and orderly. Useful as a first pass before the primary texts.
+
+Why it is here: it is the version most English-speaking children learned, and comparing it with a modern retelling shows how much has been cleaned up.
+
+Why it is here: comparing it with a modern retelling shows exactly what the Victorians removed, which is usually the violence.

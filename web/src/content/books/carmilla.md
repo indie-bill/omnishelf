@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1872, twenty-five years before Dracula. A young woman is visited at night by a female guest who is not what she appears, and the illness that follows is described with clinical care.
 
 Le Fanu's novella is shorter, stranger and more erotic than Stoker's novel. The narrator is a doctor's daughter and the book never lets her understand what is happening to her.
+
+Why it is here: it is shorter, stranger and more unsettling than the novel it influenced, and it never explains what the visitor is.

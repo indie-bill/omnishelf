@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 A documentary history volume covering Magellan's arrival. The translations are old and the apparatus is heavy, but the documents themselves are extraordinary: a voyage that killed almost everyone on it.
+
+Why it is here: the documents are the voyage itself, including the account of what happened to the men who did not return.

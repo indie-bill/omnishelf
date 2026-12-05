@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1946. Paramahansa Yogananda tells the story of his life and his teachers, and includes a number of miracles related with complete confidence.
 
 Read it as a document of twentieth-century spirituality rather than as history. It is also the book that introduced meditation to a large American readership.
+
+Why it is here: as a document of how Eastern practice was presented to a Western audience in 1946, it is more revealing than most histories of the period.

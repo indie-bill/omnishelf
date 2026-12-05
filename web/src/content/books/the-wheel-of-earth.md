@@ -22,3 +22,7 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 Sandburg's only novel, about a stranger in a small town. It reads like his poetry with names attached.
+
+Why it is here: it is the only novel by a poet who wrote some of the best American verse of the century, and it reads exactly like that.
+
+Why it is here: it reads like Sandburg's poetry with names attached, which is either a recommendation or a warning depending on the reader.

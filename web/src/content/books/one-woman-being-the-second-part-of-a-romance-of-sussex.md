@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 A sequel published separately, about a marriage in the Sussex countryside. Minor, and a good example of how serial fiction worked.
+
+Why it is here: it is a case study in how serial fiction was sold in the 1890s, published separately because the first part had done well.

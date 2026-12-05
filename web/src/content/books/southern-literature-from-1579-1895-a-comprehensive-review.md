@@ -22,3 +22,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 ## About the book
 
 An 1895 survey of Southern American writing, compiled as a reference. Useful for finding names that the national canon left out, and revealing about what a Southern professor thought worth including.
+
+Why it is here: it is a map of what a Southern professor in 1895 considered literature, and the omissions are as instructive as the entries.

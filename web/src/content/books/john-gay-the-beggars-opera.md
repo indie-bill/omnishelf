@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Standard 
 1728. A highwayman, a jailer's daughter, and a set of songs, satirising the Italian opera and the government. It was the most successful play of the century and the direct ancestor of The Threepenny Opera.
 
 The dialogue is brisk and the morality is deliberately absent. Peachum's line about the power of the highwayman and the politician is still the best joke in the play.
+
+Why it is here: it is the first popular entertainment to make criminals sympathetic and politicians ridiculous, and it worked immediately.

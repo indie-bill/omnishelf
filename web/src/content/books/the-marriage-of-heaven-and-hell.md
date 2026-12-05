@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1790s, engraved by Blake himself. A set of aphorisms arguing that energy is eternal delight and that contraries are necessary.
 
 It is short, strange and best read aloud. The plates matter as much as the text.
+
+Why it is here: it is short, strange, and designed to be read as a set of plates rather than a text.

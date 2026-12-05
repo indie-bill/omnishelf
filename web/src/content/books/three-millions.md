@@ -24,3 +24,5 @@ The text is in the public domain. This EPUB is produced and hosted by [Project G
 1881. A temperance novel that sold far more than anyone expected. A young man inherits a fortune and is ruined by drink within a year.
 
 It is propaganda, and as propaganda it is instructive: the plot is engineered to make a single point and the point landed.
+
+Why it is here: it shows how a temperance novel was built to make one point, and how effectively that machinery could work on a large audience.
