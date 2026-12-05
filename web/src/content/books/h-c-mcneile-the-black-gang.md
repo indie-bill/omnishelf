@@ -18,3 +18,7 @@ order: 60
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/h-c-mcneile/the-black-gang), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1922. Drummond returns, this time against a criminal conspiracy. McNeile's formula: a target, a bluff, a fight, a rescue. It is efficient and ugly in the way of its period.

@@ -18,3 +18,9 @@ order: 281
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/34901), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1859. Mill argues that the only justified reason to interfere with a person is to prevent harm to others, and that opinions should be tested by argument rather than suppressed.
+
+The essay is short and the argument is cleaner than its reputation. Mill's exception for children and for those incapable of self-government is where the modern debate starts.

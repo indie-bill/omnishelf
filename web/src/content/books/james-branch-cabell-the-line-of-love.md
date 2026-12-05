@@ -18,3 +18,7 @@ order: 68
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/james-branch-cabell/the-line-of-love), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1907. Cabell's early romance, the first of the Poictesme books. Ironical, artificial and deliberately out of fashion even then.

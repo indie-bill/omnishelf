@@ -18,3 +18,9 @@ order: 75
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/herbert-gorman/the-place-called-dagon), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1927. A New England town with a secret, written in the Lovecraft manner by a writer who knew him.
+
+It is derivative and atmospheric, and a good example of how quickly the genre formed.

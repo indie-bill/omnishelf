@@ -18,3 +18,7 @@ order: 74
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/edgar-saltus/the-perfume-of-eros), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1897. A decadent novella about a poet and a woman he invents. Saltus wrote for a small audience that enjoyed being shocked.

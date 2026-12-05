@@ -18,3 +18,7 @@ order: 299
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78126), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1912. A fantasy in the form of a discovered papyrus, about a wanderer and a sea. Rolfe was a scholar and an inventor of his own persona, and the prose is deliberately odd.

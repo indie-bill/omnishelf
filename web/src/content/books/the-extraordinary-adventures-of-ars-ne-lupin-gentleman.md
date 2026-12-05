@@ -18,3 +18,9 @@ order: 108
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/6133), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1907. Leblanc's gentleman thief, invented to answer Sherlock Holmes and considerably more charming. Nine stories, each a small con.
+
+Lupin is a French answer to a British idea: less method, more style. Read the first two and you will read the rest.

@@ -18,3 +18,7 @@ order: 123
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/40058), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+Volume two of a 1917 biography, covering the Crimea and the reform of army hospitals. The letters are the best part: Nightingale was a formidable administrator and said so.

@@ -18,3 +18,7 @@ order: 192
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78114), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+Belloc's short essays on French history, built around small objects and private letters. His method is to make a period tangible through one detail.

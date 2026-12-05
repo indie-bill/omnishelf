@@ -18,3 +18,9 @@ order: 57
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+Spurgeon on how to preach with images, delivered as lectures to divinity students. It is a manual on metaphor by a man who used a great many.
+
+Useful for anyone who has to explain something to a room.

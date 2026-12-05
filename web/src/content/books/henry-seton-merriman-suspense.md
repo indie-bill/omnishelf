@@ -18,3 +18,7 @@ order: 56
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/henry-seton-merriman/suspense), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+A late Merriman novel about a man returning to a family estate and finding it mortgaged to a stranger. Slow, atmospheric, and typical of his late style.

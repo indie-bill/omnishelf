@@ -24,3 +24,7 @@ come from, privacy in concrete terms, and what to send when something breaks.
 
 Written in the same voice as the rest of this site: what the reader does, and why it does it
 that way. Licensed CC BY 4.0 — copy it, quote it, put it on a shelf.
+
+## About the book
+
+A short guide to the app, published on this site: what the reader does, how the library works, and what it deliberately does not do.

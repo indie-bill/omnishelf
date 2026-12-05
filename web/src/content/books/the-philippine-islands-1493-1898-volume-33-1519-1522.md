@@ -18,3 +18,7 @@ order: 203
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/42884), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+A documentary history volume covering Magellan's arrival. The translations are old and the apparatus is heavy, but the documents themselves are extraordinary: a voyage that killed almost everyone on it.

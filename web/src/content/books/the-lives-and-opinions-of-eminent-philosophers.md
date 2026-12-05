@@ -18,3 +18,9 @@ order: 261
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/57342), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+Third century AD. Diogenes Laertius wrote biographies of the Greek philosophers, mixing doctrine with gossip, letters and invented anecdotes.
+
+It is unreliable and it is the source for most of what we know about their lives. Read it as a collection of stories rather than a history.

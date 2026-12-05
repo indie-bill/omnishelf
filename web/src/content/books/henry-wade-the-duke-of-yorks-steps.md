@@ -18,3 +18,7 @@ order: 64
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+Wade was a lawyer and a bad novelist, and this is a Victorian novel about political ambition in a country house. Dated, but interesting as a period document about how Englishmen wrote about power.

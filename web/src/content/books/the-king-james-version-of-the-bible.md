@@ -18,3 +18,9 @@ order: 287
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/10), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1611, commissioned to replace the Geneva Bible and read in churches for three centuries. The translation was made by committees and the style was deliberately conservative.
+
+Its influence on English prose is beyond calculation. Read the Book of Job and the Gospel of John for the cadence.

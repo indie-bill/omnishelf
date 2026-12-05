@@ -18,3 +18,9 @@ order: 199
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/1), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+The text of 1776, with the list of grievances. Most people know the second paragraph and skip the rest, which is a mistake: the list is the argument, and it is mostly about procedure and jurisdiction rather than principle.
+
+Read it as a legal document and it is more impressive. Read it as rhetoric and the second paragraph is the only part that has worn well.

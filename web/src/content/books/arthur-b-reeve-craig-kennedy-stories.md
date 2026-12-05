@@ -18,3 +18,7 @@ order: 86
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1910s. Reeve's scientific detective, who solves crimes with microscopes and chemistry rather than deduction. The stories are dated and the method is a useful marker of how forensic science entered fiction.

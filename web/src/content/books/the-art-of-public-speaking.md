@@ -18,3 +18,7 @@ order: 185
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/16317), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1915. A textbook by two teachers of elocution, with exercises. It is earnest and occasionally funny, and the advice on structure is still sound.

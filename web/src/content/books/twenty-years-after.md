@@ -18,3 +18,9 @@ order: 112
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/1259), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1845, the sequel to The Three Musketeers. The four friends are twenty years older and the politics are smaller: a regency, a rebellion, two queens.
+
+Dumas is more cynical here and the book is better for it. D'Artagnan has become a professional and the others have become disappointments. The ending is not triumphant.

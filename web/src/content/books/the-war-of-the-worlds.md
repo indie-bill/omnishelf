@@ -18,3 +18,9 @@ order: 24
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1898. Martians land in Surrey, and the most modern empire in the world is defeated in about a week. Wells narrates through an ordinary man who runs, hides and survives by accident.
+
+The book is a critique written in the form of an invasion. The Martians are what the British were to the Tasmanians, and Wells says so. The ending is not a victory but a piece of biology, which annoyed readers then and satisfies them now.

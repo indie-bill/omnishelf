@@ -18,3 +18,9 @@ order: 114
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/58984), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+Volume two of a 1917 biography, drawn from Audubon's own journals. The birds are famous; the business of catching and drawing them is the interesting part.
+
+Audubon was a poor businessman and a great observer, and the biography makes both clear.

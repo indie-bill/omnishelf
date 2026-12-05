@@ -18,3 +18,9 @@ order: 85
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/george-macdonald/within-and-without), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1855, a long dramatic poem, and Macdonald's first book. A soul travels from doubt through death into vision, in rhyming couplets.
+
+It is heavy and it was admired by people whose judgement mattered, including Lewis Carroll and later Tolkien. Read it for the images, which are extraordinary, rather than the argument.

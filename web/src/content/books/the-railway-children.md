@@ -18,3 +18,9 @@ order: 129
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/1874), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1906. Three children move to a cottage near a railway when their father is taken away, and their adventures consist mostly of preventing accidents.
+
+Nesbit's politics are quietly present: the father is in prison for a crime he did not commit. The cheerfulness is how the children cope.

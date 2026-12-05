@@ -18,3 +18,7 @@ order: 128
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78120), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1927. A children's fantasy with a giant and a lost land, read by Tolkien to his children and cited as an influence. It is sweeter than the books it influenced.

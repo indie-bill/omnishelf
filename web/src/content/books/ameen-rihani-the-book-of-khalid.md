@@ -18,3 +18,9 @@ order: 61
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/ameen-rihani/the-book-of-khalid), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1911, an Arab-American novel written in English, and one of the first to take immigrant experience seriously. Two young men arrive in New York and one of them writes letters home about what America does to a person.
+
+Rihani's prose is uneven and the book is more interesting as a document than as a story. Its subject, the double life of the immigrant, is still current.

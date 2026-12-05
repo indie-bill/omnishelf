@@ -18,3 +18,7 @@ order: 81
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/dorothy-m-richardson/the-trap), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+Part of Pilgrimage, 1925. Miriam Henderson in London, working, thinking, and refusing to be summarised. Richardson's method is the accumulation of ordinary moments without plot.

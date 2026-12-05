@@ -18,3 +18,7 @@ order: 150
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78105), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+Akutagawa's stories, including "In a Grove", the source for Rashomon. He rewrote old tales with modern psychology and a cold eye.

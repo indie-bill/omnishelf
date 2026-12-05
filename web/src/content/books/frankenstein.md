@@ -19,3 +19,9 @@ order: 17
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/mary-shelley/frankenstein), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1818, revised 1831. A student assembles a creature from parts and is horrified by what he has made. The creature learns language, reads Paradise Lost, and asks for a companion.
+
+The book is often remembered as a horror story, but most of it is the creature talking. What makes it durable is the argument about responsibility: Victor's real crime is not the assembly, it is the abandonment.

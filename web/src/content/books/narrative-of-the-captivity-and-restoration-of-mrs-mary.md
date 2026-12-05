@@ -18,3 +18,9 @@ order: 193
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/851), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1682. Mary Rowlandson's account of being taken captive during King Philip's War. It is one of the first American bestsellers and the first captivity narrative.
+
+Read it for the detail of the march and for the way she reads her own experience through scripture.

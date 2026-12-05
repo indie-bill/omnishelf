@@ -18,3 +18,9 @@ order: 188
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78039), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1928. Sinclair's novel about Boston radicals, the Sacco and Vanzetti case, and the ways a respectable city protects itself.
+
+Sinclair wrote it as fiction because the facts were being denied. The trial sections are close to the record.

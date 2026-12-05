@@ -18,3 +18,9 @@ order: 63
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1845. Engels describes Manchester's housing, wages and mortality from his own observations and from official reports.
+
+It is journalism with an argument, and the descriptions of the courts and cellars are still the best evidence we have of what industrialisation did to people.

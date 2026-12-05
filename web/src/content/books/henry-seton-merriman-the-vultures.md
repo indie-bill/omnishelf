@@ -18,3 +18,7 @@ order: 82
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/henry-seton-merriman/the-vultures), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1902. A novel of finance and family, set partly in Paris. Merriman wrote about money more seriously than most of his contemporaries.

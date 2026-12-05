@@ -18,3 +18,7 @@ order: 104
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/6761), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1753. Smollett's third novel, about a swindler who narrates his own cons. Colder than Roderick Random and better constructed.

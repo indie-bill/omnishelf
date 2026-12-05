@@ -18,3 +18,9 @@ order: 275
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/45315), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1790s, engraved by Blake himself. A set of aphorisms arguing that energy is eternal delight and that contraries are necessary.
+
+It is short, strange and best read aloud. The plates matter as much as the text.

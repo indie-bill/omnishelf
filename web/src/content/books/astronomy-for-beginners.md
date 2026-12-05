@@ -18,3 +18,7 @@ order: 292
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78112), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1880s primer, written for people who had never used a telescope. The science is obsolete; the explanations are still clear, and the assumption that the reader is intelligent is refreshing.

@@ -18,3 +18,9 @@ order: 263
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/2388), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+The Bhagavad Gita in English verse, translated by Edwin Arnold in 1885. A prince on a battlefield is told by his charioteer that duty is not the same as preference.
+
+Arnold's version is Victorian and beautiful, and it was the text Gandhi read in London. The argument is about action without attachment, which is either the deepest thing in Indian philosophy or a very good excuse, depending on the reader.

@@ -18,3 +18,9 @@ order: 44
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/charles-kingsley/hypatia), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1853. A young monk in Alexandria falls in love with a pagan philosopher and the city tears itself apart over doctrine. Kingsley wrote it as a defence of the Church of England and it reads now as a novel about factions.
+
+The set piece, where Hypatia is killed by a mob, is grim and historically sourced. The theology is dated; the picture of a city arguing itself into violence is not.

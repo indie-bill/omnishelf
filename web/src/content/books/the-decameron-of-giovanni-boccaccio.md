@@ -18,3 +18,9 @@ order: 157
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/23700), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+c. 1353. Ten young people leave plague-stricken Florence for a villa and tell a hundred stories over ten days. The frame is horror; the stories are comedy, romance and farce.
+
+Boccaccio invented the modern short story collection here: a fixed structure, enormous range, and no moral at the end of most of them. Read a story a night.

@@ -18,3 +18,9 @@ order: 126
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/2591), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1812, collected from storytellers by two philologists who were also inventing German studies. The tales are bloodier than the nursery versions and more interesting for it.
+
+Read a dozen and notice the structure: a prohibition, a transgression, a price. The scholarship in the notes is half the book.

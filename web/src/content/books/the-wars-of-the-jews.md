@@ -18,3 +18,9 @@ order: 206
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/2850), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+c. 75. Josephus, a Jewish commander who surrendered to the Romans, wrote the history of the revolt for a Roman patron. It is our main source for the siege of Jerusalem.
+
+Read it knowing who paid for it. The description of the siege is detailed and the politics are careful.

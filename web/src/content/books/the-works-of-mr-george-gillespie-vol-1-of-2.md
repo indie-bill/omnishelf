@@ -18,3 +18,7 @@ order: 288
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/26849), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+Seventeenth-century Scottish theology, collected and reprinted. Dense, argumentative, and a record of what a Presbyterian minister thought his congregation needed.

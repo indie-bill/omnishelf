@@ -18,3 +18,9 @@ order: 152
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78108), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1930. A missionary's wife in China is taken prisoner by a warlord, and the short novel is about what happens between them. Stone was a journalist who knew the country, and the book is a study of attraction and violence rather than adventure.
+
+The film of 1933 is better known and the book is colder.

@@ -18,3 +18,7 @@ order: 205
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78115), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+A Victorian biography for young readers, clear about battles and quiet about the private life. Useful as a sample of how national heroes were taught.

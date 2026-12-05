@@ -18,3 +18,7 @@ order: 45
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1880s sermons and reflections addressed to people who had no father to ask. Macdonald was a minister who lost his faith and kept his vocation.

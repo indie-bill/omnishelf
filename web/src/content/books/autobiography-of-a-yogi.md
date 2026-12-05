@@ -18,3 +18,9 @@ order: 115
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/7452), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1946. Paramahansa Yogananda tells the story of his life and his teachers, and includes a number of miracles related with complete confidence.
+
+Read it as a document of twentieth-century spirituality rather than as history. It is also the book that introduced meditation to a large American readership.

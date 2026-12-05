@@ -18,3 +18,9 @@ order: 136
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/2465), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1845. A soldier tells how he was ruined by a woman who would not be owned. Mérimée had travelled in Spain and the book is precise about place and careless about people.
+
+Bizet's opera softened it. The story is colder and the ending is worse.

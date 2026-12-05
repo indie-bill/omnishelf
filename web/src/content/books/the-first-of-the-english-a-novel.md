@@ -18,3 +18,9 @@ order: 200
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/67804), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1900. A historical novel about the first English settlers, written for a popular audience and long out of print.
+
+It is a document of how the period imagined its own origins: heroic, Protestant and certain.

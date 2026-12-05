@@ -18,3 +18,9 @@ order: 202
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/17450), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+A compilation of Dutch logbook extracts and early maps, published in 1899. Ships hit the west coast of Australia in the seventeenth century and could not work out what they had found.
+
+It is a history of confusion, told through documents. The transcripts are the interesting part.

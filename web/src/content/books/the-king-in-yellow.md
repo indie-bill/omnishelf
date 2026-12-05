@@ -18,3 +18,9 @@ order: 216
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/8492), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1895. A play that drives its readers mad, and stories told by people who have read it. Chambers was a painter and the book is organised by image rather than plot.
+
+The first four stories are the famous ones. The rest is uneven. What survives is the invention of a certain kind of horror: a text that is dangerous to read, which became a genre of its own.

@@ -18,3 +18,9 @@ order: 268
 The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78023), so the download is the edition's own file, not a copy of a copy.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1930. Six movements of a poem about conversion, written by a man who had become an Anglo-Catholic and wished to be understood. Eliot uses the language of the liturgy and of bereavement.
+
+It is short and it resists reading. Listen to a recording if you can: the rhythm is closer to the way it works than the page is.

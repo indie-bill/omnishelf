@@ -18,3 +18,9 @@ order: 91
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/fergus-hume/the-green-mummy), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1908. A mummy, a professor and a murder in a suburban garden. Hume wrote a great many of these and this is the one people remember.
+
+The plot is fair and the tone is cheerful. It is a good introduction to the Edwardian detective novel.

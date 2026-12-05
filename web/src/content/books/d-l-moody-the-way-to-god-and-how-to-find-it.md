@@ -18,3 +18,7 @@ order: 83
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/d-l-moody/the-way-to-god-and-how-to-find-it), so the download is the edition's own file.
 
 > Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).
+
+## About the book
+
+1884, sermons by the American evangelist. Moody wrote down what he said and the result is plain, direct and of its time.
