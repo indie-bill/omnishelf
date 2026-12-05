@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "/books/zh-zengguangxianwen.epub"
 summary: "A Ming-Qing collection of proverbs on money, friendship and patience, arranged as rhyming couplets."
-order: 5
+order: 10
 ---
 
 原文為公有領域作品。電子文本轉錄自維基文庫,轉錄內容依 CC BY-SA 4.0 授權;

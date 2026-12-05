@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "/books/omnishelf-guide.epub"
 summary: "Eight short chapters on getting the most out of the reader: first folder, three settings worth changing, highlights, offline listening, and where books come from."
-order: 0
+order: 87
 ---
 
 **OmniShelf: a reader's guide** is written and owned by the project, so it is the one book on

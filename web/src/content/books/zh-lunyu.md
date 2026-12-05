@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "/books/zh-lunyu.epub"
 summary: "The Analects in twenty books: what Confucius said, recorded by the students who followed him."
-order: 7
+order: 14
 ---
 
 原文為公有領域作品。電子文本轉錄自維基文庫,轉錄內容依 CC BY-SA 4.0 授權;

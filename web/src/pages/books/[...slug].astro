@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import BookCover from '../../components/BookCover.astro';
 import BookCard from '../../components/BookCard.astro';
 import DownloadCta from '../../components/DownloadCta.astro';
+import { playLink } from '../../site';
 
 const SITE_ORIGIN = 'https://omnishelf.cc';
 
@@ -109,7 +110,13 @@ const jsonLd = {
                 ? 'Download the EPUB →'
                 : `Get the EPUB at ${data.source.name} →`}
           </a>
-          <a class="cta cta--secondary" href="/download/">Read it in OmniShelf</a>
+          <a class="cta cta--secondary" href={playLink(`book-${book.id}`, 'library')}>Read it in OmniShelf</a>
+        </p>
+
+        <p class="meta">
+          <a href="/formats/">What this format needs</a> ·
+          <a href="/compare/">How OmniShelf compares</a> ·
+          <a href="/apk/">Install without Google Play</a>
         </p>
 
         <p class="meta">

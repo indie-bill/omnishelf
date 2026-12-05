@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/d-l-moody/the-way-to-god-and-how-to-find-it"
 summary: "A public-domain classics title from Standard Ebooks, free to download as EPUB and read in any reader. By D. L. Moody."
-order: 117
+order: 83
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/d-l-moody/the-way-to-god-and-how-to-find-it), so the download is the edition's own file.

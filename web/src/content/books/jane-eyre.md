@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre"
 summary: "An orphan, a governess, a locked attic: the novel that made the Gothic interior."
-order: 4
+order: 8
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre), so the download is the edition's own file.

@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/mary-shelley/frankenstein"
 summary: "A student assembles a living being, then abandons it; the creature tells the rest."
-order: 10
+order: 17
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/mary-shelley/frankenstein), so the download is the edition's own file.

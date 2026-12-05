@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/jane-austen/persuasion"
 summary: "Anne Elliot meets the man she refused eight years earlier, and has one more chance to be brave."
-order: 3
+order: 5
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/jane-austen/persuasion), so the download is the edition's own file.

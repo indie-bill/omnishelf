@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/fergus-hume/the-green-mummy"
 summary: "A public-domain philosophy title from Standard Ebooks, free to download as EPUB and read in any reader. By Fergus Hume."
-order: 130
+order: 91
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/fergus-hume/the-green-mummy), so the download is the edition's own file.

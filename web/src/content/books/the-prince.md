@@ -14,7 +14,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince"
 summary: "The short, cold manual on how power is actually kept, in Marriott's standard translation."
-order: 25
+order: 32
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince), so the download is the edition's own file.

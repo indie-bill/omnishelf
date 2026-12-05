@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray"
 summary: "A portrait ages so its subject need not; Wilde's sharpest and most dangerous book."
-order: 13
+order: 20
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray), so the download is the edition's own file.

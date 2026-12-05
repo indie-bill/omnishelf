@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/walt-whitman/leaves-of-grass"
 summary: "Whitman's long, loose, democratic poem of the body and the republic, in the deathbed edition."
-order: 28
+order: 35
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/walt-whitman/leaves-of-grass), so the download is the edition's own file.

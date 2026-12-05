@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "/books/zh-qianziwen.epub"
 summary: "A thousand characters, no two repeated: the primer that taught Chinese children to read for fifteen centuries."
-order: 1
+order: 2
 ---
 
 原文為公有領域作品。電子文本轉錄自維基文庫,轉錄內容依 CC BY-SA 4.0 授權;

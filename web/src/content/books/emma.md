@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/jane-austen/emma"
 summary: "A rich, bored matchmaker arranges everyone's marriage but her own, and is wrong about most of it."
-order: 2
+order: 4
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/jane-austen/emma), so the download is the edition's own file.

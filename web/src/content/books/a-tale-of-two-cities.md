@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/charles-dickens/a-tale-of-two-cities"
 summary: "London and Paris on the eve of the Revolution, and the best closing sacrifice in Victorian fiction."
-order: 7
+order: 13
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/charles-dickens/a-tale-of-two-cities), so the download is the edition's own file.

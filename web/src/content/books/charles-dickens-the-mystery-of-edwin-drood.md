@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/charles-dickens/the-mystery-of-edwin-drood"
 summary: "A public-domain classics title from Standard Ebooks, free to download as EPUB and read in any reader. By Charles Dickens."
-order: 113
+order: 72
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/charles-dickens/the-mystery-of-edwin-drood), so the download is the edition's own file.

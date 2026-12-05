@@ -1,0 +1,20 @@
+---
+title: "The Weird of the Wanderer"
+author: "Frederick Rolfe and C. H. Pirie-Gordon"
+genres:
+  - "Science fiction"
+language: "en"
+status: "free-public-domain"
+source:
+  name: "Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/78126"
+download:
+  format: "EPUB"
+  url: "https://www.gutenberg.org/ebooks/78126.epub"
+summary: "Rolfe's weird tale of the wanderer, thinly disguised as a papyrus he claims to have found."
+order: 299
+---
+
+The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78126), so the download is the edition's own file, not a copy of a copy.
+
+> Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).

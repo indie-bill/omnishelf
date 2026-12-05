@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds"
 summary: "Martians land in England; the Empire discovers it is not the strongest thing on the planet."
-order: 17
+order: 24
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds), so the download is the edition's own file.

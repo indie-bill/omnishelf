@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel"
 summary: "A public-domain mystery title from Standard Ebooks, free to download as EPUB and read in any reader. By Arthur Conan Doyle."
-order: 109
+order: 89
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel), so the download is the edition's own file.

@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/confucius/analects/james-legge"
 summary: "A public-domain classics title from Standard Ebooks, free to download as EPUB and read in any reader. By Confucius."
-order: 116
+order: 39
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/confucius/analects/james-legge), so the download is the edition's own file.

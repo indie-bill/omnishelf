@@ -14,7 +14,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/sun-tzu/the-art-of-war"
 summary: "Thirteen chapters on winning without fighting, in Lionel Giles's 1910 translation."
-order: 29
+order: 36
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/sun-tzu/the-art-of-war), so the download is the edition's own file.

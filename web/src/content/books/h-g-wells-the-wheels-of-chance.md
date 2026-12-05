@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/h-g-wells/the-wheels-of-chance"
 summary: "A public-domain science fiction title from Standard Ebooks, free to download as EPUB and read in any reader. By H. G. Wells."
-order: 141
+order: 100
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/h-g-wells/the-wheels-of-chance), so the download is the edition's own file.

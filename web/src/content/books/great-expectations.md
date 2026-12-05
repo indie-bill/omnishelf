@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/charles-dickens/great-expectations"
 summary: "Pip inherits money and loses his bearings; Dickens at his tightest and darkest."
-order: 6
+order: 11
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/charles-dickens/great-expectations), so the download is the edition's own file.

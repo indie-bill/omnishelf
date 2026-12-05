@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo"
 summary: "A sailor is framed, imprisoned, and returns with a fortune and a plan."
-order: 23
+order: 30
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo), so the download is the edition's own file.

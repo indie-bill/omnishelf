@@ -13,9 +13,8 @@ in adjectives.
 
 ## Who runs it
 
-One editor, publishing under the handle **@tt7247129-sys** — the account that owns the
-application's repository and answers mail at
-[hello@omnishelf.cc](mailto:hello@omnishelf.cc). The handle is a pen name; the account, the
+One editor, **Bill**, who owns the application's repository and answers mail at
+[hello@omnishelf.cc](mailto:hello@omnishelf.cc). The name is a pen name; the account, the
 commit history and the mailbox are real and verifiable, and the mailbox reaches a person.
 
 There is a full page about who that is and what they are qualified to say:

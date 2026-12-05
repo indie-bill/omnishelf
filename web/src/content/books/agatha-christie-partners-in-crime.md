@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/agatha-christie/partners-in-crime"
 summary: "A public-domain classics title from Standard Ebooks, free to download as EPUB and read in any reader. By Agatha Christie."
-order: 102
+order: 51
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/agatha-christie/partners-in-crime), so the download is the edition's own file.

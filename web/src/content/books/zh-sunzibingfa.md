@@ -14,7 +14,7 @@ download:
   format: "EPUB"
   url: "/books/zh-sunzibingfa.epub"
 summary: "Thirteen chapters on winning a war before fighting it, written in the fifth century BC."
-order: 4
+order: 7
 ---
 
 原文為公有領域作品。電子文本轉錄自維基文庫,轉錄內容依 CC BY-SA 4.0 授權;

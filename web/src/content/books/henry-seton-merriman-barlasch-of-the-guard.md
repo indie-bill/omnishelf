@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/henry-seton-merriman/barlasch-of-the-guard"
 summary: "A public-domain classics title from Standard Ebooks, free to download as EPUB and read in any reader. By Henry Seton Merriman."
-order: 143
+order: 40
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/henry-seton-merriman/barlasch-of-the-guard), so the download is the edition's own file.

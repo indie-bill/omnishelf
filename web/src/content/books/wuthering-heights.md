@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/emily-bronte/wuthering-heights"
 summary: "Two families, one moor, and a love that behaves like weather."
-order: 5
+order: 9
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/emily-bronte/wuthering-heights), so the download is the edition's own file.

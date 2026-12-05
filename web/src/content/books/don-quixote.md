@@ -14,7 +14,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote"
 summary: "A man reads too many chivalric romances and rides out to become one."
-order: 22
+order: 29
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote), so the download is the edition's own file.

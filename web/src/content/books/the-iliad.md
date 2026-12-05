@@ -14,7 +14,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/homer/the-iliad"
 summary: "A quarrel over a captive woman, and the wrath that follows it to the walls of Troy."
-order: 21
+order: 28
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/homer/the-iliad), so the download is the edition's own file.

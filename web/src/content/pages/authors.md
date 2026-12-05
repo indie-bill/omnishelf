@@ -6,11 +6,10 @@ eyebrow: "Authors"
 
 # The editor
 
-Everything on this site is written by one person, publishing under the handle
-**@tt7247129-sys** — the same account that owns the application's repository and answers
+Everything on this site is written by one person, **Bill** — the same account that owns the application's repository and answers
 the mail at [hello@omnishelf.cc](mailto:hello@omnishelf.cc).
 
-The handle is a pen name in the narrow sense: it is the identity the project has used since
+The name is a pen name in the narrow sense: it is the identity the project has used since
 its first commit, and it is deliberately not a legal name. Publishing a home address next
 to a software project that anyone can download is not a trade worth making. What is
 verifiable is the account, the commit history and the mailbox; if you need to reach a

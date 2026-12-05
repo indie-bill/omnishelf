@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl"
 summary: "A public-domain science fiction title from Standard Ebooks, free to download as EPUB and read in any reader. By Edgar Rice Burroughs."
-order: 126
+order: 98
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl), so the download is the edition's own file.

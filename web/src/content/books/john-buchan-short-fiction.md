@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/john-buchan/short-fiction"
 summary: "A public-domain classics title from Standard Ebooks, free to download as EPUB and read in any reader. By John Buchan."
-order: 156
+order: 55
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/john-buchan/short-fiction), so the download is the edition's own file.

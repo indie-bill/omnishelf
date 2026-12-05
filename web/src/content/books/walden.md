@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/henry-david-thoreau/walden"
 summary: "Two years by a pond, measuring how little a person actually needs."
-order: 27
+order: 34
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/henry-david-thoreau/walden), so the download is the edition's own file.

@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/thomas-more/utopia"
 summary: "More invents an island with no money and a five-hour working day, then hesitates to recommend it."
-order: 26
+order: 33
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/thomas-more/utopia), so the download is the edition's own file.

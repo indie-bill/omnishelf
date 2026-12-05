@@ -14,7 +14,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/homer/the-odyssey"
 summary: "Ten years of trying to get home, told in Bryant's blank-verse translation."
-order: 20
+order: 27
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/homer/the-odyssey), so the download is the edition's own file.

@@ -14,7 +14,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/victor-hugo/les-miserables"
 summary: "A stolen loaf of bread, a relentless inspector, and a barricade in Paris."
-order: 24
+order: 31
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/victor-hugo/les-miserables), so the download is the edition's own file.

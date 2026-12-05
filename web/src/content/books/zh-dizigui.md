@@ -13,7 +13,7 @@ download:
   format: "EPUB"
   url: "/books/zh-dizigui.epub"
 summary: "A Qing primer of household manners, in three-character lines, still quoted at Chinese kitchen tables."
-order: 3
+order: 6
 ---
 
 原文為公有領域作品。電子文本轉錄自維基文庫,轉錄內容依 CC BY-SA 4.0 授權;

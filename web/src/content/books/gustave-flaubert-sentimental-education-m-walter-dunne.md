@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/gustave-flaubert/sentimental-education/m-walter-dunne"
 summary: "A public-domain romance title from Standard Ebooks, free to download as EPUB and read in any reader. By Gustave Flaubert."
-order: 137
+order: 94
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/gustave-flaubert/sentimental-education/m-walter-dunne), so the download is the edition's own file.

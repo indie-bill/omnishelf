@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories"
 summary: "A public-domain fiction title from Standard Ebooks, free to download as EPUB and read in any reader. By Arthur B. Reeve."
-order: 107
+order: 86
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories), so the download is the edition's own file.

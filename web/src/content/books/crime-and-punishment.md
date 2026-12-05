@@ -14,7 +14,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment"
 summary: "A student convinces himself murder is permitted, then spends 500 pages discovering it is not."
-order: 18
+order: 25
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment), so the download is the edition's own file.

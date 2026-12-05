@@ -1,0 +1,20 @@
+---
+title: "The Blue Lagoon: a Romance"
+author: "H. De Vere Stacpoole"
+genres:
+  - "Adventure"
+language: "en"
+status: "free-public-domain"
+source:
+  name: "Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/393"
+download:
+  format: "EPUB"
+  url: "https://www.gutenberg.org/ebooks/393.epub"
+summary: "Two children shipwrecked on a tropical island, written in 1908 and read ever since."
+order: 107
+---
+
+The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/393), so the download is the edition's own file, not a copy of a copy.
+
+> Read it in OmniShelf: the reader opens EPUB files offline, with no account and no ads. [Get the app](/download/).

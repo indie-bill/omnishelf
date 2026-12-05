@@ -12,7 +12,7 @@ download:
   format: "EPUB"
   url: "https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father"
 summary: "A public-domain classics title from Standard Ebooks, free to download as EPUB and read in any reader. By George MacDonald."
-order: 134
+order: 45
 ---
 
 The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father), so the download is the edition's own file.
