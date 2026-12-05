@@ -116,15 +116,15 @@ const jsonLd = {
     <section class="hero">
       <div class="hero__text">
         <p class="meta">OmniShelf for Android · AGPL-3.0 · version {SITE.app.version}</p>
-        <h1 class="hero__title">A reader with no ads, no purchases and nothing to sell you.</h1>
-        <p class="hero__lead">
+        <h1 class="hero__title" data-i18n="hero_title">A reader with no ads, no purchases and nothing to sell you.</h1>
+        <p class="hero__lead" data-i18n="hero_lead">
           OmniShelf reads {SITE.app.formats} formats on Android, including PDF, EPUB, MOBI, AZW3, FB2,
           DJVU, CBZ and CBR. Speech, highlights, notes and quote cards all work with the network off.
           No ads, no in-app purchases, no account. The source code is public.
         </p>
         <div class="hero__actions">
-          <DownloadCta src="home-hero" />
-          <a class="cta cta--secondary" href="/download/">What you get</a>
+          <DownloadCta src="home-hero" variant="xl" i18n="hero_cta" />
+          <a class="cta cta--secondary" href="/download/" data-i18n="hero_secondary">What you get</a>
         </div>
         <p class="hero__note">
           Available on Google Play, or as a signed APK. Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages.
@@ -148,8 +148,16 @@ const jsonLd = {
 
     <TrustStrip />
 
+    <a class="library-band" href="/books/free/">
+      <span>
+        <span class="library-band__count" data-i18n="books_title">All 300 free books</span>
+        <span class="library-band__sub" data-i18n="books_sub">Public domain, no account, no paywall. Download the EPUB or read it in the app.</span>
+      </span>
+      <span class="library-band__arrow" aria-hidden="true">→</span>
+    </a>
+
     <section class="zeros">
-      <h2 class="section-title">Five zeros, and they are the product</h2>
+      <h2 class="section-title" data-i18n="zeros_title">Five zeros, and they are the product</h2>
       <p class="lede">
         Plenty of free readers make their money some other way: an unlock, a subscription, a cloud plan.
         This one does not, so there is nothing standing between you and the page.
@@ -171,7 +179,7 @@ const jsonLd = {
 
     <section class="share">
       <div class="share__text">
-        <h2 class="section-title">A passage, turned into a card</h2>
+        <h2 class="section-title" data-i18n="share_title">A passage, turned into a card</h2>
         <p>
           Select text while reading and OmniShelf will set it as a quote card: five layouts, the date, the
           passage, and a small credit in the corner with a QR code. Light, dark or typographic — the card
@@ -197,7 +205,7 @@ const jsonLd = {
     </section>
 
     <section>
-      <h2 class="section-title">Four kinds of document, one shelf</h2>
+      <h2 class="section-title" data-i18n="kinds_title">Four kinds of document, one shelf</h2>
       <ul class="kinds">
         {kinds.map((kind) => (
           <li>
@@ -214,7 +222,7 @@ const jsonLd = {
     </section>
 
     <section class="cmp-teaser">
-      <h2 class="section-title">Where it sits among the other readers</h2>
+      <h2 class="section-title" data-i18n="compare_title">Where it sits among the other readers</h2>
       <p class="lede">
         Six apps people shortlist for Android, and the one thing that separates them: what they need from
         you. Full comparisons, including where each competitor wins, are linked below.
@@ -242,7 +250,7 @@ const jsonLd = {
     </section>
 
     <section>
-      <h2 class="section-title">Read the way you actually read</h2>
+      <h2 class="section-title" data-i18n="usecases_title">Read the way you actually read</h2>
       <ul class="usecases">
         {useCasesByWeight.map((useCase) => (
           <li><a href={`/for/${useCase.slug}/`}>{useCase.nav}</a></li>
@@ -251,7 +259,7 @@ const jsonLd = {
     </section>
 
     <section>
-      <h2 class="section-title">Questions</h2>
+      <h2 class="section-title" data-i18n="faq_title">Questions</h2>
       <dl class="faq">
         {homeFaqs.map((faq) => (
           <>
@@ -263,7 +271,7 @@ const jsonLd = {
       <p class="meta"><a href="/faq/">All the questions, including what it does not do →</a></p>
     </section>
 
-    <h2 class="section-title">Latest</h2>
+    <h2 class="section-title" data-i18n="latest_title">Latest</h2>
     <ul class="note-list">
       {recent.map((card) => (
         <ArticleCard

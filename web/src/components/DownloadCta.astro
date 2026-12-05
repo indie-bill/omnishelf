@@ -5,11 +5,13 @@ interface Props {
   /** Where on the page this button sits, e.g. "hero", "download-page", "book-1984". */
   src: string;
   label?: string;
-  variant?: 'primary' | 'secondary' | 'sticky';
+  variant?: 'primary' | 'secondary' | 'sticky' | 'xl';
   campaign?: string;
+  /** Key in src/i18n/ui.ts so the label follows the language switcher. */
+  i18n?: string;
 }
 
-const { src, label = PLAY_LABEL, variant = 'primary', campaign = 'site' } = Astro.props;
+const { src, label = PLAY_LABEL, variant = 'primary', campaign = 'site', i18n } = Astro.props;
 ---
 
 <a
@@ -17,6 +19,7 @@ const { src, label = PLAY_LABEL, variant = 'primary', campaign = 'site' } = Astr
   href={playLink(src, campaign)}
   data-track="download_click"
   data-src={src}
+  data-i18n={i18n}
   rel="nofollow"
 >
   {label}

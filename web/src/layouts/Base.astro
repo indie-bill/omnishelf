@@ -2,6 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE } from '../site';
+import { ui } from '../i18n/ui';
 import '@fontsource/literata/400.css';
 import '@fontsource/literata/600.css';
 import '@fontsource/literata/400-italic.css';
@@ -78,6 +79,60 @@ const url = canonical ?? new URL(Astro.url.pathname, Astro.site).href;
           }
         } catch (error) {}
       });
+    </script>
+    <script type="application/json" id="i18n-strings" set:html={JSON.stringify(ui)} />
+    <script is:inline>
+      (function () {
+        var dataEl = document.getElementById('i18n-strings');
+        if (!dataEl) return;
+        var dict = JSON.parse(dataEl.textContent || '{}');
+        var select = document.querySelector('[data-lang-select]');
+        var rtl = ['ar', 'he', 'fa', 'ur'];
+
+        function apply(code) {
+          var table = dict[code] || dict.en;
+          document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            var key = el.getAttribute('data-i18n');
+            if (table[key]) el.textContent = table[key];
+          });
+          document.documentElement.lang = code;
+          document.documentElement.dir = rtl.indexOf(code) > -1 ? 'rtl' : 'ltr';
+          if (select) select.value = code;
+          if (code !== 'en' && table.notice && !sessionStorage.getItem('lang-notice-' + code)) {
+            showNotice(table);
+          }
+        }
+
+        function showNotice(table) {
+          var old = document.getElementById('lang-notice');
+          if (old) old.remove();
+          var bar = document.createElement('div');
+          bar.id = 'lang-notice';
+          bar.className = 'lang-notice';
+          bar.innerHTML =
+            '<span></span><button type="button" aria-label="close">' + table.notice_dismiss + '</button>';
+          bar.firstChild.textContent = table.notice;
+          bar.lastChild.addEventListener('click', function () {
+            sessionStorage.setItem('lang-notice-' + document.documentElement.lang, '1');
+            bar.remove();
+          });
+          document.body.insertBefore(bar, document.body.firstChild);
+        }
+
+        var saved = localStorage.getItem('omnishelf-lang') || 'en';
+        if (select) {
+          select.value = saved;
+          select.addEventListener('change', function () {
+            var code = select.value;
+            localStorage.setItem('omnishelf-lang', code);
+            apply(code);
+            var url = new URL(window.location.href);
+            url.searchParams.set('lang', code);
+            history.replaceState(null, '', url.toString());
+          });
+        }
+        if (saved !== 'en') apply(saved);
+      })();
     </script>
   </body>
 </html>
