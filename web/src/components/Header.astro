@@ -3,12 +3,12 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 
 const items = [
   { href: '/download/', label: 'Download' },
+  { href: '/compare/', label: 'Compare' },
+  { href: '/formats/', label: 'Formats' },
+  { href: '/faq/', label: 'FAQ' },
   { href: '/books/', label: 'Books' },
   { href: '/reading-craft/', label: 'Reading Craft' },
-  { href: '/where-to-read/', label: 'Where to Read' },
-  { href: '/reading-life/', label: 'Reading Life' },
   { href: '/about/', label: 'About' },
-  { href: '/shelf/', label: 'Shelf' },
 ];
 
 const isCurrent = (href: string) => path.startsWith(href.replace(/\/$/, ''));
