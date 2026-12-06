@@ -11,14 +11,20 @@ interface Props {
   otherName: string;
   rows: Row[];
   caption?: string;
+  /** Key for the caption string, with {name} filled from otherName. */
+  captionKey?: string;
+  /** Prefix for row keys: `${prefix}${n}_label` / `_omni` / `_other`, 1-based. */
+  rowKeyPrefix?: string;
 }
 
-const { otherName, rows, caption } = Astro.props;
+const { otherName, rows, caption, captionKey, rowKeyPrefix } = Astro.props;
 ---
 
 <div class="cmp-wrap">
   <table class="cmp">
-    {caption && <caption>{caption}</caption>}
+    {caption && (
+      <caption data-i18n={captionKey} data-i18n-vars={`{"name":"${otherName}"}`}>{caption}</caption>
+    )}
     <thead>
       <tr>
         <th scope="col"> </th>
@@ -28,11 +34,11 @@ const { otherName, rows, caption } = Astro.props;
     </thead>
     <tbody>
       {
-        rows.map((row) => (
+        rows.map((row, index) => (
           <tr class:list={[row.edge && `is-${row.edge}`]}>
-            <th scope="row">{row.label}</th>
-            <td>{row.omni}</td>
-            <td>{row.other}</td>
+            <th scope="row" data-i18n={rowKeyPrefix && `${rowKeyPrefix}${index + 1}_label`}>{row.label}</th>
+            <td data-i18n={rowKeyPrefix && `${rowKeyPrefix}${index + 1}_omni`}>{row.omni}</td>
+            <td data-i18n={rowKeyPrefix && `${rowKeyPrefix}${index + 1}_other`}>{row.other}</td>
           </tr>
         ))
       }

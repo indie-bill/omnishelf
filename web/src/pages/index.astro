@@ -115,7 +115,7 @@ const jsonLd = {
   <div class="shell shell--wide">
     <section class="hero">
       <div class="hero__text">
-        <p class="meta">OmniShelf for Android · AGPL-3.0 · version {SITE.app.version}</p>
+        <p class="meta" data-i18n="hero_meta">OmniShelf for Android · AGPL-3.0 · version {SITE.app.version}</p>
         <h1 class="hero__title" data-i18n="hero_title">A reader with no ads, no purchases and nothing to sell you.</h1>
         <p class="hero__lead" data-i18n="hero_lead">
           OmniShelf reads {SITE.app.formats} formats on Android, including PDF, EPUB, MOBI, AZW3, FB2,
@@ -126,22 +126,22 @@ const jsonLd = {
           <DownloadCta src="home-hero" variant="xl" i18n="hero_cta" />
           <a class="cta cta--secondary" href="/download/" data-i18n="hero_secondary">What you get</a>
         </div>
-        <p class="hero__note">
+        <p class="hero__note" data-i18n="hero_note">
           Available on Google Play, or as a signed APK. Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages.
         </p>
         <p class="meta">
-          <a href="/pdf-reader-android/">PDF</a> ·
-          <a href="/epub-reader-offline/">EPUB</a> ·
-          <a href="/mobi-reader/">MOBI &amp; AZW3</a> ·
-          <a href="/cbz-comic-reader/">CBZ &amp; CBR comics</a> ·
-          <a href="/offline-tts/">Offline text-to-speech</a> ·
-          <a href="/formats/">all 34 formats</a>
+          <a href="/pdf-reader-android/" data-i18n="hero_l_pdf">PDF</a> ·
+          <a href="/epub-reader-offline/" data-i18n="hero_l_epub">EPUB</a> ·
+          <a href="/mobi-reader/" data-i18n="hero_l_mobi">MOBI &amp; AZW3</a> ·
+          <a href="/cbz-comic-reader/" data-i18n="hero_l_cbz">CBZ &amp; CBR comics</a> ·
+          <a href="/offline-tts/" data-i18n="hero_l_tts">Offline text-to-speech</a> ·
+          <a href="/formats/" data-i18n="hero_l_all">all 34 formats</a>
         </p>
       </div>
       <aside class="hero__aside">
         <figure class="shot">
           <img src="/shots/card-date.jpg" width="480" height="640" alt="A quote card exported from OmniShelf: the date, a highlighted passage, and a small credit with a QR code" loading="eager" />
-          <figcaption>Exported from the app. No account, no upload.</figcaption>
+          <figcaption data-i18n="hero_fig_caption">Exported from the app. No account, no upload.</figcaption>
         </figure>
       </aside>
     </section>
@@ -158,20 +158,20 @@ const jsonLd = {
 
     <section class="zeros">
       <h2 class="section-title" data-i18n="zeros_title">Five zeros, and they are the product</h2>
-      <p class="lede">
+      <p class="lede" data-i18n="zeros_lede">
         Plenty of free readers make their money some other way: an unlock, a subscription, a cloud plan.
         This one does not, so there is nothing standing between you and the page.
       </p>
       <ul class="zero-list">
-        {zeros.map((zero) => (
+        {zeros.map((zero, index) => (
           <li>
             <span class="zero-list__value">{zero.value}</span>
-            <span class="zero-list__label">{zero.label}</span>
-            <span class="zero-list__note">{zero.note}</span>
+            <span class="zero-list__label" data-i18n={`zero${index + 1}_label`}>{zero.label}</span>
+            <span class="zero-list__note" data-i18n={`zero${index + 1}_note`}>{zero.note}</span>
           </li>
         ))}
       </ul>
-      <p class="meta">
+      <p class="meta" data-i18n="zeros_meta" data-i18n-html>
         Verifiable rather than promised: the licence is AGPL-3.0, the manifest declares no billing or
         advertising permission, and the source is <a href={SITE.github} rel="nofollow">on GitHub</a>.
       </p>
@@ -180,26 +180,26 @@ const jsonLd = {
     <section class="share">
       <div class="share__text">
         <h2 class="section-title" data-i18n="share_title">A passage, turned into a card</h2>
-        <p>
+        <p data-i18n="share_p1">
           Select text while reading and OmniShelf will set it as a quote card: five layouts, the date, the
           passage, and a small credit in the corner with a QR code. Light, dark or typographic — the card
           follows the theme you were reading in.
         </p>
-        <p>
+        <p data-i18n="share_p2">
           The card is made on the phone, from a file already on the phone. Nothing is uploaded, no account
           is involved, and you can save it or send it. It is the feature readers show each other, so it
           got the most work.
         </p>
-        <p class="meta"><a href="/share/">How quote cards work →</a></p>
+        <p class="meta"><a href="/share/" data-i18n="share_more">How quote cards work →</a></p>
       </div>
       <div class="share__shots">
         <figure class="shot shot--small">
           <img src="/shots/card-date.jpg" width="480" height="640" alt="Light quote card with the date, a passage and an OmniShelf credit" loading="lazy" />
-          <figcaption>Light</figcaption>
+          <figcaption data-i18n="fig_light">Light</figcaption>
         </figure>
         <figure class="shot shot--small">
           <img src="/shots/card-quote.jpg" width="480" height="640" alt="Dark quote card with a red spine, a passage and a QR code credit" loading="lazy" />
-          <figcaption>Dark</figcaption>
+          <figcaption data-i18n="fig_dark">Dark</figcaption>
         </figure>
       </div>
     </section>
@@ -207,53 +207,53 @@ const jsonLd = {
     <section>
       <h2 class="section-title" data-i18n="kinds_title">Four kinds of document, one shelf</h2>
       <ul class="kinds">
-        {kinds.map((kind) => (
+        {kinds.map((kind, index) => (
           <li>
             <a href={kind.href}>
-              <span class="kinds__name">{kind.name}</span>
+              <span class="kinds__name" data-i18n={`kind${index + 1}_name`}>{kind.name}</span>
               <span class="kinds__formats">{kind.formats}</span>
             </a>
           </li>
         ))}
       </ul>
       <p class="meta">
-        <a href="/formats/">Every format, with the caveat attached to each one →</a>
+        <a href="/formats/" data-i18n="kinds_more">Every format, with the caveat attached to each one →</a>
       </p>
     </section>
 
     <section class="cmp-teaser">
       <h2 class="section-title" data-i18n="compare_title">Where it sits among the other readers</h2>
-      <p class="lede">
+      <p class="lede" data-i18n="compare_lede">
         Six apps people shortlist for Android, and the one thing that separates them: what they need from
         you. Full comparisons, including where each competitor wins, are linked below.
       </p>
       <div class="cmp-mini-wrap">
         <table class="cmp-mini">
           <thead>
-            <tr><th scope="col">Reader</th><th scope="col">Ads</th><th scope="col">In-app purchase</th><th scope="col">Account</th><th scope="col">Open source</th></tr>
+            <tr><th scope="col" data-i18n="th_reader">Reader</th><th scope="col" data-i18n="th_ads">Ads</th><th scope="col" data-i18n="th_iap">In-app purchase</th><th scope="col" data-i18n="th_account">Account</th><th scope="col" data-i18n="th_source">Open source</th></tr>
           </thead>
           <tbody>
-            <tr class="is-us"><th scope="row">OmniShelf</th><td>None</td><td>None</td><td>No</td><td>AGPL-3.0</td></tr>
+            <tr class="is-us"><th scope="row">OmniShelf</th><td data-i18n="c_none">None</td><td data-i18n="c_none">None</td><td data-i18n="c_no">No</td><td>AGPL-3.0</td></tr>
             {byWeight.map((c) => (
               <tr>
                 <th scope="row"><a href={`/compare/${c.slug}/`}>{c.name}</a></th>
-                <td>{c.slug === 'readera' || c.slug === 'koreader' || c.slug === 'koodo-reader' || c.slug === 'readest' ? 'None' : 'Yes'}</td>
-                <td>{c.slug === 'koreader' || c.slug === 'koodo-reader' || c.slug === 'readest' ? 'None' : 'One-off'}</td>
-                <td>{c.slug === 'readera' || c.slug === 'librera' || c.slug === 'koreader' ? 'No' : 'Optional'}</td>
-                <td>{c.slug === 'moon-reader' || c.slug === 'readera' ? 'Closed' : 'Yes'}</td>
+                <td data-i18n={c.slug === 'readera' || c.slug === 'koreader' || c.slug === 'koodo-reader' || c.slug === 'readest' ? 'c_none' : 'c_yes'}>{c.slug === 'readera' || c.slug === 'koreader' || c.slug === 'koodo-reader' || c.slug === 'readest' ? 'None' : 'Yes'}</td>
+                <td data-i18n={c.slug === 'koreader' || c.slug === 'koodo-reader' || c.slug === 'readest' ? 'c_none' : 'c_oneoff'}>{c.slug === 'koreader' || c.slug === 'koodo-reader' || c.slug === 'readest' ? 'None' : 'One-off'}</td>
+                <td data-i18n={c.slug === 'readera' || c.slug === 'librera' || c.slug === 'koreader' ? 'c_no' : 'c_optional'}>{c.slug === 'readera' || c.slug === 'librera' || c.slug === 'koreader' ? 'No' : 'Optional'}</td>
+                <td data-i18n={c.slug === 'moon-reader' || c.slug === 'readera' ? 'c_closed' : 'c_yes'}>{c.slug === 'moon-reader' || c.slug === 'readera' ? 'Closed' : 'Yes'}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <p class="meta"><a href="/compare/">All six comparisons →</a></p>
+      <p class="meta"><a href="/compare/" data-i18n="compare_more">All six comparisons →</a></p>
     </section>
 
     <section>
       <h2 class="section-title" data-i18n="usecases_title">Read the way you actually read</h2>
       <ul class="usecases">
         {useCasesByWeight.map((useCase) => (
-          <li><a href={`/for/${useCase.slug}/`}>{useCase.nav}</a></li>
+          <li><a href={`/for/${useCase.slug}/`} data-i18n={`uc_${useCase.slug}_nav`}>{useCase.nav}</a></li>
         ))}
       </ul>
     </section>
@@ -261,14 +261,14 @@ const jsonLd = {
     <section>
       <h2 class="section-title" data-i18n="faq_title">Questions</h2>
       <dl class="faq">
-        {homeFaqs.map((faq) => (
+        {homeFaqs.map((faq, index) => (
           <>
-            <dt>{faq.q}</dt>
-            <dd>{faq.a}</dd>
+            <dt data-i18n={`home_faq${index + 1}_q`}>{faq.q}</dt>
+            <dd data-i18n={`home_faq${index + 1}_a`}>{faq.a}</dd>
           </>
         ))}
       </dl>
-      <p class="meta"><a href="/faq/">All the questions, including what it does not do →</a></p>
+      <p class="meta"><a href="/faq/" data-i18n="faq_more">All the questions, including what it does not do →</a></p>
     </section>
 
     <h2 class="section-title" data-i18n="latest_title">Latest</h2>
@@ -284,9 +284,9 @@ const jsonLd = {
       ))}
     </ul>
     <p class="meta">
-      <a href="/reading-craft/">Reading Craft</a> · <a href="/where-to-read/">Where to Read</a> ·
-      <a href="/reading-life/">Reading Life</a> · <a href="/notes/">Engineering notes</a> ·
-      <a href="/books/">Free books</a>
+      <a href="/reading-craft/" data-i18n="latest_craft">Reading Craft</a> · <a href="/where-to-read/" data-i18n="latest_where">Where to Read</a> ·
+      <a href="/reading-life/" data-i18n="latest_life">Reading Life</a> · <a href="/notes/" data-i18n="latest_notes">Engineering notes</a> ·
+      <a href="/books/" data-i18n="latest_books">Free books</a>
     </p>
 
     <StickyDownload src="home-sticky" />

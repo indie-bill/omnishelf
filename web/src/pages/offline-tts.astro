@@ -38,44 +38,44 @@ const faqJsonLd = {
   <div class="shell shell--wide">
     <section class="page-head">
       <p class="meta">OmniShelf for Android</p>
-      <h1>Listen to your books offline</h1>
-      <p class="page-head__lead">OmniShelf reads your PDF and EPUB files aloud with your device's built-in voice. It works with the screen off, needs no internet connection, and never sends your text anywhere.</p>
+      <h1 data-i18n="land_tts_h1">Listen to your books offline</h1>
+      <p class="page-head__lead" data-i18n="land_tts_lead">OmniShelf reads your PDF and EPUB files aloud with your device's built-in voice. It works with the screen off, needs no internet connection, and never sends your text anywhere.</p>
     </section>
 
     <section class="download">
       <div class="download__action">
         <DownloadCta src="offline-tts-primary" />
-        <p class="download__status">Available on Google Play — version {SITE.app.version}.</p>
-        <p class="meta">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
+        <p class="download__status" data-i18n="land_status">Available on Google Play — version {SITE.app.version}.</p>
+        <p class="meta" data-i18n="meta_specs">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
       </div>
     </section>
 
     <section>
-      <h2 class="section-title">What you get</h2>
+      <h2 class="section-title" data-i18n="uc_what_title">What you get</h2>
       <ul class="check-list">
-        <li>Text-to-speech with the device voice — no cloud service, no account</li>
-        <li>Works with the screen off and while you use other apps</li>
-        <li>Play, pause, skip by sentence, and continue from where you stopped</li>
-        <li>Available in 55 interface languages, following the voice your device provides</li>
-        <li>Combine listening with highlights and notes in the same book</li>
+        <li data-i18n="land_tts_li1">Text-to-speech with the device voice — no cloud service, no account</li>
+        <li data-i18n="land_tts_li2">Works with the screen off and while you use other apps</li>
+        <li data-i18n="land_tts_li3">Play, pause, skip by sentence, and continue from where you stopped</li>
+        <li data-i18n="land_tts_li4">Available in 55 interface languages, following the voice your device provides</li>
+        <li data-i18n="land_tts_li5">Combine listening with highlights and notes in the same book</li>
       </ul>
     </section>
 
     <TrustStrip />
 
     <section>
-      <h2 class="section-title">Questions</h2>
+      <h2 class="section-title" data-i18n="faq_title">Questions</h2>
       <dl class="faq">
-        {faqs.map((item) => (
+        {faqs.map((item, index) => (
           <>
-            <dt>{item.q}</dt>
-            <dd>{item.a}</dd>
+            <dt data-i18n={`land_tts_faq${index + 1}_q`}>{item.q}</dt>
+            <dd data-i18n={`land_tts_faq${index + 1}_a`}>{item.a}</dd>
           </>
         ))}
       </dl>
     </section>
 
-    <p class="meta">
+    <p class="meta" data-i18n="land_more" data-i18n-html>
       More: <a href="/download/">all formats and install steps</a> ·
       <a href="/books/">free public-domain books to read</a> ·
       <a href="/reading-craft/">reading notes</a>

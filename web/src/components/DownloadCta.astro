@@ -19,7 +19,7 @@ const { src, label = PLAY_LABEL, variant = 'primary', campaign = 'site', i18n } 
   href={playLink(src, campaign)}
   data-track="download_click"
   data-src={src}
-  data-i18n={i18n}
+  data-i18n={i18n ?? 'cta_play'}
   rel="nofollow"
 >
   {label}

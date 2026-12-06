@@ -94,7 +94,7 @@ const jsonLd = {
         <p class="book-page__summary">{data.summary}</p>
 
         <p class="book-page__meta">
-          <span class="badge">{isPaid ? 'Licensed store' : 'Free · public domain'}</span>
+          <span class="badge" data-i18n={isPaid ? 'badge_licensed' : 'badge_free_pd'}>{isPaid ? 'Licensed store' : 'Free · public domain'}</span>
           <span class="badge">{data.download.format}</span>
           {data.genres.map((genre) => <span class="badge">{genre}</span>)}
         </p>
@@ -106,6 +106,8 @@ const jsonLd = {
             rel="nofollow noopener"
             data-track="book_download"
             data-src={book.id}
+            data-i18n={isPaid ? 'book_tr_store' : isHosted ? 'book_dl_hosted' : 'book_dl_source'}
+            data-i18n-vars={isPaid || isHosted ? undefined : JSON.stringify({ source: data.source.name })}
           >
             {isPaid
               ? 'Search a licensed store →'
@@ -113,16 +115,16 @@ const jsonLd = {
                 ? 'Download the EPUB →'
                 : `Get the EPUB at ${data.source.name} →`}
           </a>
-          <a class="cta cta--secondary" href={playLink(`book-${book.id}`, 'library')}>Read it in OmniShelf</a>
+          <a class="cta cta--secondary" href={playLink(`book-${book.id}`, 'library')} data-i18n="book_read">Read it in OmniShelf</a>
         </p>
 
         <p class="meta">
-          <a href="/formats/">What this format needs</a> ·
-          <a href="/compare/">How OmniShelf compares</a> ·
-          <a href="/apk/">Install without Google Play</a>
+          <a href="/formats/" data-i18n="book_meta_format">What this format needs</a> ·
+          <a href="/compare/" data-i18n="book_meta_compare">How OmniShelf compares</a> ·
+          <a href="/apk/" data-i18n="book_meta_apk">Install without Google Play</a>
         </p>
 
-        <p class="meta">
+        <p class="meta" data-i18n={isPaid ? 'book_note_paid' : isHosted ? 'book_note_hosted' : 'book_note_source'} data-i18n-vars={isPaid || isHosted ? undefined : JSON.stringify({ source: data.source.name })}>
           {isPaid
             ? 'No file is hosted here: the store sells the book and keeps its own copy.'
             : isHosted
@@ -136,7 +138,7 @@ const jsonLd = {
 
         {bio && (
           <section class="book-author">
-            <h2 class="section-title">About {data.author}</h2>
+            <h2 class="section-title" data-i18n="book_about" data-i18n-vars={`{"author":"${data.author}"}`}>About {data.author}</h2>
             <p class="meta">{bio.years}</p>
             <p>{bio.bio}</p>
           </section>
@@ -146,7 +148,7 @@ const jsonLd = {
 
     {related.length > 0 && (
       <section>
-        <h2 class="section-title">If you liked this</h2>
+        <h2 class="section-title" data-i18n="book_related">If you liked this</h2>
         <div class="book-grid">
           {related.map((other) => (
             <BookCard
@@ -164,8 +166,8 @@ const jsonLd = {
     )}
 
     <section class="book-cta">
-      <h2 class="section-title">More than a download link</h2>
-      <p>
+      <h2 class="section-title" data-i18n="book_cta_title">More than a download link</h2>
+      <p data-i18n="book_cta_p">
         OmniShelf reads the file offline, keeps your highlights and notes, and can read it aloud
         with the device voice. Free, no account, no advertising.
       </p>

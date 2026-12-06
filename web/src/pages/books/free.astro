@@ -20,13 +20,13 @@ const description =
   <div class="shell shell--wide">
     <section class="page-head">
       <p class="meta">Books</p>
-      <h1>Free books, no account</h1>
-      <p class="library-count"><strong>{books.length}</strong> <span>free public-domain books</span></p>
-      <p class="page-head__lead">
+      <h1 data-i18n="bfree_h1">Free books, no account</h1>
+      <p class="library-count"><strong>{books.length}</strong> <span data-i18n="bfree_count" data-i18n-vars={`{"n":"${books.length}"}`}>free public-domain books</span></p>
+      <p class="page-head__lead" data-i18n="bfree_lead">
         Every book here is in the public domain: free to download, free to keep, free to read
         with or without OmniShelf. {books.length} titles to start, grouped by what they are.
       </p>
-      <p class="meta">
+      <p class="meta" data-i18n="bfree_paid_link" data-i18n-html>
         <a href="/books/paid/">Looking for a book still in copyright?</a> — we link to licensed
         stores and host nothing.
       </p>
@@ -63,13 +63,13 @@ const description =
     }
 
     <section class="book-cta">
-      <h2 class="section-title">Keep them somewhere quiet</h2>
-      <p>
+      <h2 class="section-title" data-i18n="bfree_cta_title">Keep them somewhere quiet</h2>
+      <p data-i18n="bfree_cta_p">
         OmniShelf opens EPUB and PDF files offline, keeps highlights and notes, and reads aloud
         with the device voice. It is free, has no account and no advertising.
       </p>
       <DownloadCta src="books-free" />
-      <p class="meta">
+      <p class="meta" data-i18n="bfree_cta_meta" data-i18n-html>
         How the download works: <a href="/download/">download page</a> · Every file here comes
         from <a href="https://standardebooks.org/" rel="noopener">Standard Ebooks</a>, which
         produces and hosts these editions.

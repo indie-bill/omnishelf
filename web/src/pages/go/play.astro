@@ -21,20 +21,20 @@ const target = SITE.play.published
   <meta slot="head" http-equiv="refresh" content={`1;url=${target}`} />
   <div class="shell">
     <section class="page-head">
-      <p class="meta">One moment</p>
-      <h1>Opening Google Play…</h1>
+      <p class="meta" data-i18n="go_moment">One moment</p>
+      <h1 data-i18n="go_h1">Opening Google Play…</h1>
       <p class="page-head__lead">
         {
           SITE.play.published
-            ? 'The Play Store opens in a moment. If it does not, tap the link below.'
-            : 'OmniShelf is in closed testing, so this takes you to the page that explains how to join. If nothing happens, tap the link below.'
+            ? <span data-i18n="go_lead_published">The Play Store opens in a moment. If it does not, tap the link below.</span>
+            : <span data-i18n="go_lead_testing">OmniShelf is in closed testing, so this takes you to the page that explains how to join. If nothing happens, tap the link below.</span>
         }
       </p>
       <p>
-        <a class="cta" href={target} rel="nofollow">Continue →</a>
+        <a class="cta" href={target} rel="nofollow" data-i18n="go_continue">Continue →</a>
       </p>
       <p class="meta">
-        <a href={SITE.play.published ? '/download/' : '/beta/'}>How the install works</a>
+        <a href={SITE.play.published ? '/download/' : '/beta/'} data-i18n="go_how">How the install works</a>
       </p>
     </section>
   </div>

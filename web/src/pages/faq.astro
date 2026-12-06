@@ -159,12 +159,12 @@ const jsonLd = {
 
 <Base title={title} description={description} jsonLd={jsonLd}>
   <div class="shell shell--wide">
-    <nav class="crumbs meta" aria-label="Breadcrumb"><a href="/">Home</a> · <span>FAQ</span></nav>
+    <nav class="crumbs meta" aria-label="Breadcrumb"><a href="/" data-i18n="crumb_home">Home</a> · <span data-i18n="nav_faq">FAQ</span></nav>
 
     <section class="page-head">
-      <p class="meta">Questions · {allFaqs.length} answers</p>
-      <h1>The questions people ask before installing, answered without hedging</h1>
-      <p class="page-head__lead">
+      <p class="meta" data-i18n="faq_meta">Questions · {allFaqs.length} answers</p>
+      <h1 data-i18n="faq_h1">The questions people ask before installing, answered without hedging</h1>
+      <p class="page-head__lead" data-i18n="faq_lead">
         Price, formats, speech, sync, privacy — and the things OmniShelf does not do. If an answer here
         is inconvenient for us, it is still the answer.
       </p>
@@ -173,19 +173,19 @@ const jsonLd = {
     <section class="download">
       <div class="download__action">
         <DownloadCta src="faq" />
-        <p class="download__status">Free · no ads · no in-app purchases · no account · AGPL-3.0</p>
-        <p class="meta">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
+        <p class="download__status" data-i18n="status_free">Free · no ads · no in-app purchases · no account · AGPL-3.0</p>
+        <p class="meta" data-i18n="meta_specs">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
       </div>
     </section>
 
-    {groups.map((group) => (
+    {groups.map((group, groupIndex) => (
       <section>
-        <h2 class="section-title">{group.name}</h2>
+        <h2 class="section-title" data-i18n={`faq_g${groupIndex + 1}_name`}>{group.name}</h2>
         <dl class="faq">
-          {group.items.map((faq) => (
+          {group.items.map((faq, itemIndex) => (
             <>
-              <dt>{faq.q}</dt>
-              <dd>{faq.a}</dd>
+              <dt data-i18n={`faq_g${groupIndex + 1}_${itemIndex + 1}_q`}>{faq.q}</dt>
+              <dd data-i18n={`faq_g${groupIndex + 1}_${itemIndex + 1}_a`}>{faq.a}</dd>
             </>
           ))}
         </dl>
@@ -195,8 +195,8 @@ const jsonLd = {
     <TrustStrip />
 
     <section>
-      <h2 class="section-title">Still unanswered</h2>
-      <p class="meta">
+      <h2 class="section-title" data-i18n="faq_still_title">Still unanswered</h2>
+      <p class="meta" data-i18n="faq_still" data-i18n-html>
         Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> — the same address answers DMCA notices,
         so it is read.
       </p>

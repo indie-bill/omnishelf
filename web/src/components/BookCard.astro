@@ -12,6 +12,12 @@ interface Props {
 }
 
 const { slug, title, author, translator, summary, status, format } = Astro.props;
+const badgeKey =
+  status === 'paid-affiliate'
+    ? 'badge_licensed'
+    : status === 'free-original'
+      ? 'badge_free_original'
+      : 'badge_free_pd';
 const badge =
   status === 'paid-affiliate'
     ? 'Licensed store'
@@ -30,7 +36,7 @@ const badge =
     </p>
     <p class="book-card__summary">{summary}</p>
     <p class="book-card__meta">
-      <span class:list={['badge', status === 'paid-affiliate' && 'badge--paid']}>{badge}</span>
+      <span class:list={['badge', status === 'paid-affiliate' && 'badge--paid']} data-i18n={badgeKey}>{badge}</span>
       <span>{format}</span>
     </p>
   </a>

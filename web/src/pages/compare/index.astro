@@ -11,14 +11,15 @@ const description =
   'Six honest comparisons of Android ebook readers: ReadEra, Moon+ Reader, Librera, KOReader, Koodo Reader and Readest. Which ones show ads, which charge once, which sync, and which are open source.';
 
 const matrix = [
-  { name: 'OmniShelf', price: 'Free', ads: 'None', iap: 'None', account: 'No', sync: 'No', source: 'AGPL-3.0', us: true },
-  { name: 'ReadEra', price: 'Free + Premium', ads: 'None', iap: 'One-off', account: 'No', sync: 'Premium', source: 'Closed' },
-  { name: 'Moon+ Reader', price: 'Free + Pro', ads: 'Yes', iap: 'One-off', account: 'Optional', sync: 'Yes', source: 'Closed' },
-  { name: 'Librera', price: 'Free + PRO', ads: 'Yes', iap: 'One-off', account: 'No', sync: 'PRO', source: 'Open' },
-  { name: 'KOReader', price: 'Free', ads: 'None', iap: 'None', account: 'No', sync: 'Self-hosted', source: 'Open' },
-  { name: 'Koodo Reader', price: 'Free', ads: 'None', iap: 'None', account: 'For sync', sync: 'Yes', source: 'AGPL-3.0' },
-  { name: 'Readest', price: 'Free', ads: 'None', iap: 'None', account: 'Optional', sync: 'Yes', source: 'Open' },
+  { name: 'OmniShelf', us: true, fields: ['Free', 'None', 'None', 'No', 'No', 'AGPL-3.0'] },
+  { name: 'ReadEra', fields: ['Free + Premium', 'None', 'One-off', 'No', 'Premium', 'Closed'] },
+  { name: 'Moon+ Reader', fields: ['Free + Pro', 'Yes', 'One-off', 'Optional', 'Yes', 'Closed'] },
+  { name: 'Librera', fields: ['Free + PRO', 'Yes', 'One-off', 'No', 'PRO', 'Open'] },
+  { name: 'KOReader', fields: ['Free', 'None', 'None', 'No', 'Self-hosted', 'Open'] },
+  { name: 'Koodo Reader', fields: ['Free', 'None', 'None', 'For sync', 'Yes', 'AGPL-3.0'] },
+  { name: 'Readest', fields: ['Free', 'None', 'None', 'Optional', 'Yes', 'Open'] },
 ];
+const cellKeys = ['price', 'ads', 'iap', 'account', 'sync', 'source'];
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -42,12 +43,12 @@ const jsonLd = {
 
 <Base title={title} description={description} jsonLd={jsonLd}>
   <div class="shell shell--wide">
-    <nav class="crumbs meta" aria-label="Breadcrumb"><a href="/">Home</a> · <span>Compare</span></nav>
+    <nav class="crumbs meta" aria-label="Breadcrumb"><a href="/" data-i18n="crumb_home">Home</a> · <span data-i18n="nav_compare">Compare</span></nav>
 
     <section class="page-head">
-      <p class="meta">Comparisons · six readers · updated December 2026</p>
-      <h1>Every Android reader has a business model. Here is what each one costs you.</h1>
-      <p class="page-head__lead">
+      <p class="meta" data-i18n="cmp_hub_meta">Comparisons · six readers · updated December 2026</p>
+      <h1 data-i18n="cmp_hub_h1">Every Android reader has a business model. Here is what each one costs you.</h1>
+      <p class="page-head__lead" data-i18n="cmp_hub_lead">
         There is no “best” ebook reader for Android — there is a reader whose trade-offs match how you
         read. These pages compare OmniShelf with the five apps people most often shortlist, using facts
         taken from each vendor’s own site. Where a competitor is stronger, the page says so.
@@ -57,58 +58,55 @@ const jsonLd = {
     <section class="download">
       <div class="download__action">
         <DownloadCta src="compare-hub" />
-        <p class="download__status">OmniShelf: free, no ads, no in-app purchases, no account, AGPL-3.0</p>
-        <p class="meta">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
+        <p class="download__status" data-i18n="cmp_hub_status">OmniShelf: free, no ads, no in-app purchases, no account, AGPL-3.0</p>
+        <p class="meta" data-i18n="meta_specs">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
       </div>
     </section>
 
     <section>
-      <h2 class="section-title">The whole category in one table</h2>
+      <h2 class="section-title" data-i18n="cmp_hub_table_title">The whole category in one table</h2>
       <div class="matrix-wrap">
         <table class="matrix">
           <thead>
             <tr>
-              <th scope="col">Reader</th>
-              <th scope="col">Price</th>
-              <th scope="col">Ads</th>
-              <th scope="col">In-app purchase</th>
-              <th scope="col">Account</th>
-              <th scope="col">Cross-device sync</th>
-              <th scope="col">Source</th>
+              <th scope="col" data-i18n="th_reader">Reader</th>
+              <th scope="col" data-i18n="cmp_hub_th_price">Price</th>
+              <th scope="col" data-i18n="th_ads">Ads</th>
+              <th scope="col" data-i18n="th_iap">In-app purchase</th>
+              <th scope="col" data-i18n="th_account">Account</th>
+              <th scope="col" data-i18n="cmp_hub_th_sync">Cross-device sync</th>
+              <th scope="col" data-i18n="cmp_hub_th_source">Source</th>
             </tr>
           </thead>
           <tbody>
-            {matrix.map((row) => (
+            {matrix.map((row, rowIndex) => (
               <tr class:list={[{ 'is-us': row.us }]}>
                 <th scope="row">
                   {row.us ? row.name : <a href={`/compare/${byWeight.find((c) => c.name === row.name)?.slug}/`}>{row.name}</a>}
                 </th>
-                <td>{row.price}</td>
-                <td>{row.ads}</td>
-                <td>{row.iap}</td>
-                <td>{row.account}</td>
-                <td>{row.sync}</td>
-                <td>{row.source}</td>
+                {row.fields.map((cell, cellIndex) => (
+                  <td data-i18n={`cmp_hub_m${rowIndex + 1}_${cellKeys[cellIndex]}`}>{cell}</td>
+                ))}
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <p class="meta">
+      <p class="meta" data-i18n="cmp_hub_note">
         Sources: each vendor’s own site and Google Play listing, December 2026. “One-off” means a single
         purchase unlocks a paid tier; “Ads” means advertising appears in the build you get for free.
       </p>
     </section>
 
     <section>
-      <h2 class="section-title">What we are, in one sentence</h2>
-      <p class="lede">
+      <h2 class="section-title" data-i18n="cmp_hub_what_title">What we are, in one sentence</h2>
+      <p class="lede" data-i18n="cmp_hub_what1">
         OmniShelf is a free, open-source Android reader with no advertising, no in-app purchases, no
         account and no monetisation of any kind — no telemetry, no ad SDK, no paid tier, nothing to
         upsell. It reads 34 formats offline, speaks them aloud in 55 languages, and turns a passage into
         a quote card you can share.
       </p>
-      <p>
+      <p data-i18n="cmp_hub_what2">
         That is not a marketing position; it is the reason the comparison table above looks the way it
         does. Every other app on this page has to earn something from you — a purchase, an ad impression,
         a subscription, a cloud plan. We do not, and the cost of that is stated plainly on each page: no
@@ -119,14 +117,14 @@ const jsonLd = {
     <TrustStrip />
 
     <section>
-      <h2 class="section-title">The six comparisons</h2>
+      <h2 class="section-title" data-i18n="cmp_hub_six_title">The six comparisons</h2>
       <ul class="cmp-cards">
         {byWeight.map((item) => (
           <li>
             <a class="cmp-card" href={`/compare/${item.slug}/`}>
-              <span class="cmp-card__name">vs {item.name}</span>
-              <span class="cmp-card__text">{item.summary}</span>
-              <span class="cmp-card__more">Read the comparison →</span>
+              <span class="cmp-card__name" data-i18n="cmp_hub_vs" data-i18n-vars={`{"name":"${item.name}"}`}>vs {item.name}</span>
+              <span class="cmp-card__text" data-i18n={`cmp_${item.slug}_summary`}>{item.summary}</span>
+              <span class="cmp-card__more" data-i18n="cmp_hub_more">Read the comparison →</span>
             </a>
           </li>
         ))}
@@ -134,12 +132,12 @@ const jsonLd = {
     </section>
 
     <section>
-      <h2 class="section-title">Also useful</h2>
+      <h2 class="section-title" data-i18n="cmp_hub_also_title">Also useful</h2>
       <ul class="plain-list">
-        <li><a href="/formats/">All 34 formats</a> — grouped by the four kinds of document, with the caveats.</li>
-        <li><a href="/apk/">Install without Google Play</a> — signed APK and checksums.</li>
-        <li><a href="/faq/">Questions people actually ask</a> — offline, DRM, sync, permissions.</li>
-        <li><a href="/download/">What you get, and what we do not do</a>.</li>
+        <li data-i18n="cmp_hub_also_formats" data-i18n-html><a href="/formats/">All 34 formats</a> — grouped by the four kinds of document, with the caveats.</li>
+        <li data-i18n="cmp_hub_also_apk" data-i18n-html><a href="/apk/">Install without Google Play</a> — signed APK and checksums.</li>
+        <li data-i18n="cmp_hub_also_faq" data-i18n-html><a href="/faq/">Questions people actually ask</a> — offline, DRM, sync, permissions.</li>
+        <li data-i18n="cmp_hub_also_download" data-i18n-html><a href="/download/">What you get, and what we do not do</a>.</li>
       </ul>
     </section>
 

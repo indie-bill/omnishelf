@@ -38,45 +38,45 @@ const faqJsonLd = {
   <div class="shell shell--wide">
     <section class="page-head">
       <p class="meta">OmniShelf for Android</p>
-      <h1>A PDF reader for Android that works offline</h1>
-      <p class="page-head__lead">OmniShelf opens PDF and XPS files straight from your phone, with no account, no advertising and no network connection required. It is a full reader, not a viewer: you can select text, highlight it, take notes and listen to it.</p>
+      <h1 data-i18n="land_pdf_h1">A PDF reader for Android that works offline</h1>
+      <p class="page-head__lead" data-i18n="land_pdf_lead">OmniShelf opens PDF and XPS files straight from your phone, with no account, no advertising and no network connection required. It is a full reader, not a viewer: you can select text, highlight it, take notes and listen to it.</p>
     </section>
 
     <section class="download">
       <div class="download__action">
         <DownloadCta src="pdf-reader-android-primary" />
-        <p class="download__status">Available on Google Play — version {SITE.app.version}.</p>
-        <p class="meta">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
+        <p class="download__status" data-i18n="land_status">Available on Google Play — version {SITE.app.version}.</p>
+        <p class="meta" data-i18n="meta_specs">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
       </div>
     </section>
 
     <section>
-      <h2 class="section-title">What you get</h2>
+      <h2 class="section-title" data-i18n="uc_what_title">What you get</h2>
       <ul class="check-list">
-        <li>Single page, two page and continuous scrolling modes</li>
-        <li>Text selection, highlights, notes and bookmarks with quick navigation</li>
-        <li>Text-to-speech with your device voice — works with the screen off</li>
-        <li>Day, night, sepia and fully custom themes, plus fine control of margins and zoom</li>
-        <li>Reopens exactly where you stopped, even across a restart</li>
-        <li>Opens the rest of your library too: EPUB, MOBI, AZW3, FB2, DJVU, CBZ, CBR and more</li>
+        <li data-i18n="land_pdf_li1">Single page, two page and continuous scrolling modes</li>
+        <li data-i18n="land_pdf_li2">Text selection, highlights, notes and bookmarks with quick navigation</li>
+        <li data-i18n="land_pdf_li3">Text-to-speech with your device voice — works with the screen off</li>
+        <li data-i18n="land_pdf_li4">Day, night, sepia and fully custom themes, plus fine control of margins and zoom</li>
+        <li data-i18n="land_pdf_li5">Reopens exactly where you stopped, even across a restart</li>
+        <li data-i18n="land_pdf_li6">Opens the rest of your library too: EPUB, MOBI, AZW3, FB2, DJVU, CBZ, CBR and more</li>
       </ul>
     </section>
 
     <TrustStrip />
 
     <section>
-      <h2 class="section-title">Questions</h2>
+      <h2 class="section-title" data-i18n="faq_title">Questions</h2>
       <dl class="faq">
-        {faqs.map((item) => (
+        {faqs.map((item, index) => (
           <>
-            <dt>{item.q}</dt>
-            <dd>{item.a}</dd>
+            <dt data-i18n={`land_pdf_faq${index + 1}_q`}>{item.q}</dt>
+            <dd data-i18n={`land_pdf_faq${index + 1}_a`}>{item.a}</dd>
           </>
         ))}
       </dl>
     </section>
 
-    <p class="meta">
+    <p class="meta" data-i18n="land_more" data-i18n-html>
       More: <a href="/download/">all formats and install steps</a> ·
       <a href="/books/">free public-domain books to read</a> ·
       <a href="/reading-craft/">reading notes</a>

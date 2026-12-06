@@ -49,29 +49,29 @@ entries.sort((a, b) => a.title.localeCompare(b.title));
   <div class="shell shell--wide">
     <section class="page-head">
       <p class="meta">Search</p>
-      <h1>Search the site</h1>
-      <p class="page-head__lead">
+      <h1 data-i18n="s_h1">Search the site</h1>
+      <p class="page-head__lead" data-i18n="s_lead">
         Books, reading notes and engineering articles — {entries.length} entries, filtered on this
         device. Nothing you type is sent anywhere.
       </p>
     </section>
 
     <label class="search">
-      <span class="search__label">Find a book, an author or a topic</span>
+      <span class="search__label" data-i18n="s_label">Find a book, an author or a topic</span>
       <input
         class="search__input"
         id="q"
         type="search"
         autocomplete="off"
-        placeholder="e.g. Melville, poetry, highlights"
+        placeholder="e.g. Melville, poetry, highlights" data-i18n="s_placeholder"
         autofocus
       />
     </label>
 
-    <p class="meta" id="count">{entries.length} entries</p>
+    <p class="meta" id="count" data-i18n="s_count" data-i18n-vars={`{"n":"${entries.length}"}`}>{entries.length} entries</p>
     <ul class="search-results" id="results"></ul>
 
-    <p class="meta">
+    <p class="meta" data-i18n="s_none" data-i18n-html>
       Nothing found? Try the <a href="/books/free/">free library</a> or the
       <a href="/reading-craft/">reading notes</a>.
     </p>
@@ -98,7 +98,8 @@ entries.sort((a, b) => a.title.localeCompare(b.title));
       li.append(a, meta, p);
       list.append(li);
     }
-    count.textContent = items.length + (items.length === 1 ? ' entry' : ' entries');
+    var tpl = (window.omniT && window.omniT('s_count')) || '{n} entries';
+    count.textContent = tpl.replace('{n}', items.length);
   };
 
   const search = (query) => {

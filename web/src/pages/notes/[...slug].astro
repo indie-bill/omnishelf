@@ -37,7 +37,7 @@ const jsonLd = {
         Reading Notes · <time datetime={entry.data.date}>{display}</time>
         {` · ${entry.data.readingMinutes} min`}
       </p>
-      <p class="byline">By <a href="/authors/">Bill</a></p>
+      <p class="byline"><span data-i18n="author_by">By</span> <a href="/authors/">Bill</a></p>
       <h1>{entry.data.title}</h1>
       <Content />
     </Prose>
@@ -45,17 +45,17 @@ const jsonLd = {
     <ArticleEndCta src={`note-${entry.id}`} />
 
     <aside class="author-note">
-      <p class="meta">About the author</p>
+      <p class="meta" data-i18n="author_about">About the author</p>
       <p>
         <strong>Bill</strong> builds the reader and writes these notes.
         {entry.data.authorNote ?? 'These are engineering notes: what the reader does, and why it does it that way.'}
-        {' '}<a href="/authors/">More about the author</a>.
+        {' '}<a href="/authors/" data-i18n="author_more">More about the author</a>.
       </p>
     </aside>
 
     {next && (
       <nav class="next-note" aria-label="Next note">
-        <p class="meta">Next note</p>
+        <p class="meta" data-i18n="next_note">Next note</p>
         <a href={`/notes/${next.id}/`}>{next.data.title}</a>
       </nav>
     )}

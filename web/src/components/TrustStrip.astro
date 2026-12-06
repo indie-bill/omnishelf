@@ -2,11 +2,11 @@
 import { SITE } from '../site';
 
 const facts = [
-  { value: `${SITE.app.formats}`, label: 'formats' },
-  { value: `${SITE.app.languages}`, label: 'languages' },
-  { value: '0', label: 'ads' },
-  { value: '0', label: 'accounts' },
-  { value: '0', label: 'trackers' },
+  { value: `${SITE.app.formats}`, label: 'formats', key: 'trust_formats' },
+  { value: `${SITE.app.languages}`, label: 'languages', key: 'trust_languages' },
+  { value: '0', label: 'ads', key: 'trust_ads' },
+  { value: '0', label: 'accounts', key: 'trust_accounts' },
+  { value: '0', label: 'trackers', key: 'trust_trackers' },
 ];
 ---
 
@@ -15,7 +15,7 @@ const facts = [
     facts.map((fact) => (
       <li>
         <strong>{fact.value}</strong>
-        <span>{fact.label}</span>
+        <span data-i18n={fact.key}>{fact.label}</span>
       </li>
     ))
   }

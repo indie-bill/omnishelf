@@ -38,45 +38,45 @@ const faqJsonLd = {
   <div class="shell shell--wide">
     <section class="page-head">
       <p class="meta">OmniShelf for Android</p>
-      <h1>An EPUB reader that works offline</h1>
-      <p class="page-head__lead">OmniShelf reads EPUB files from any folder on your phone — Downloads, an SD card, or a cloud folder you have already synced. No account, no sign-in, no advertising.</p>
+      <h1 data-i18n="land_epub_h1">An EPUB reader that works offline</h1>
+      <p class="page-head__lead" data-i18n="land_epub_lead">OmniShelf reads EPUB files from any folder on your phone — Downloads, an SD card, or a cloud folder you have already synced. No account, no sign-in, no advertising.</p>
     </section>
 
     <section class="download">
       <div class="download__action">
         <DownloadCta src="epub-reader-offline-primary" />
-        <p class="download__status">Available on Google Play — version {SITE.app.version}.</p>
-        <p class="meta">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
+        <p class="download__status" data-i18n="land_status">Available on Google Play — version {SITE.app.version}.</p>
+        <p class="meta" data-i18n="meta_specs">Android {SITE.app.minAndroid}+ · {SITE.app.formats} formats · {SITE.app.languages} languages</p>
       </div>
     </section>
 
     <section>
-      <h2 class="section-title">What you get</h2>
+      <h2 class="section-title" data-i18n="uc_what_title">What you get</h2>
       <ul class="check-list">
-        <li>Reflowable text with full control of font, size, line spacing, margins and alignment</li>
-        <li>Day, night, sepia and custom themes for long reading sessions</li>
-        <li>Highlights, notes, bookmarks and a table of contents with quick navigation</li>
-        <li>Offline text-to-speech using your device's built-in voice</li>
-        <li>Shelves, tags and instant search across your whole library</li>
-        <li>A bundled serif for Chinese, Japanese and Korean text</li>
+        <li data-i18n="land_epub_li1">Reflowable text with full control of font, size, line spacing, margins and alignment</li>
+        <li data-i18n="land_epub_li2">Day, night, sepia and custom themes for long reading sessions</li>
+        <li data-i18n="land_epub_li3">Highlights, notes, bookmarks and a table of contents with quick navigation</li>
+        <li data-i18n="land_epub_li4">Offline text-to-speech using your device's built-in voice</li>
+        <li data-i18n="land_epub_li5">Shelves, tags and instant search across your whole library</li>
+        <li data-i18n="land_epub_li6">A bundled serif for Chinese, Japanese and Korean text</li>
       </ul>
     </section>
 
     <TrustStrip />
 
     <section>
-      <h2 class="section-title">Questions</h2>
+      <h2 class="section-title" data-i18n="faq_title">Questions</h2>
       <dl class="faq">
-        {faqs.map((item) => (
+        {faqs.map((item, index) => (
           <>
-            <dt>{item.q}</dt>
-            <dd>{item.a}</dd>
+            <dt data-i18n={`land_epub_faq${index + 1}_q`}>{item.q}</dt>
+            <dd data-i18n={`land_epub_faq${index + 1}_a`}>{item.a}</dd>
           </>
         ))}
       </dl>
     </section>
 
-    <p class="meta">
+    <p class="meta" data-i18n="land_more" data-i18n-html>
       More: <a href="/download/">all formats and install steps</a> ·
       <a href="/books/">free public-domain books to read</a> ·
       <a href="/reading-craft/">reading notes</a>
