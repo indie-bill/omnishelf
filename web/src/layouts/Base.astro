@@ -197,7 +197,7 @@ const i18nVars = {
         function fetchCopy(code, done) {
           var key = FULL[code] || code;
           if (code === 'en' || !dict[key] || copyLoaded[key]) { done(); return; }
-          fetch('/i18n/' + key + '.json?v=20261206z')
+          fetch('/i18n/' + key + '.json?v=20261207a')
             .then(function (response) { return response.ok ? response.json() : null; })
             .then(function (json) { copyLoaded[key] = json || {}; done(); })
             .catch(function () { copyLoaded[code] = {}; done(); });
