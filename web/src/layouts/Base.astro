@@ -3,6 +3,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE } from '../site';
 import { ui } from '../i18n/ui';
+import { appLanguages } from '../data/appLanguages';
 import '@fontsource/literata/400.css';
 import '@fontsource/literata/600.css';
 import '@fontsource/literata/400-italic.css';
@@ -88,11 +89,13 @@ const i18nVars = {
       });
     </script>
     <script type="application/json" id="i18n-strings" set:html={JSON.stringify(ui)} />
+    <script type="application/json" id="app-languages" set:html={JSON.stringify(appLanguages)} />
     <script is:inline define:vars={{ i18nVars }}>
       (function () {
         // ---------------------------------------------------------------- constants
-        var LOCALES = ['en', 'zh', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'ko', 'ar'];
-        var RTL = ['ar'];
+        var LOCALES = ['en', 'ar', 'be', 'bg', 'bn', 'ca', 'cs', 'de', 'el', 'es', 'eu', 'fa', 'fi', 'fil', 'fr', 'ga', 'gl', 'gu', 'he', 'hi', 'hu', 'id', 'it', 'iw', 'ja', 'kk', 'kn', 'ko', 'la', 'lt', 'ml', 'mr', 'ms', 'my', 'ne', 'nl', 'no', 'pa', 'pl', 'pt', 'ro', 'ru', 'sc', 'sk', 'sv', 'sw', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'uz', 'vi', 'zh-rCN', 'zh-rTW'];
+        var RTL = ['ar', 'fa', 'he', 'iw', 'ur'];
+        var FULL = { 'zh-rCN': 'zh', es: 'es', fr: 'fr', de: 'de', pt: 'pt', ru: 'ru', ja: 'ja', ko: 'ko', ar: 'ar', en: 'en' };
         // Visitor country code -> interface language. Anything not listed falls back to English.
         var CC = {
           zh: ['CN', 'TW', 'HK', 'MO', 'SG'],
@@ -148,8 +151,9 @@ const i18nVars = {
           });
           // Dynamic keys: templates emit placeholders like data-i18n="cmp_{x}_lead".
           // The build replaces these with real keys per element, so nothing to do here.
-          document.documentElement.lang = code;
-          document.documentElement.dir = RTL.indexOf(code) > -1 ? 'rtl' : 'ltr';
+          var app = appData.find(function (item) { return item.code === code; });
+          document.documentElement.lang = app ? app.htmlCode : code;
+          document.documentElement.dir = (app && app.rtl) || RTL.indexOf(code) > -1 ? 'rtl' : 'ltr';
           if (select) select.value = code;
           current = code;
         }
@@ -167,19 +171,33 @@ const i18nVars = {
             host.appendChild(tpl.content.cloneNode(true));
           }
         }
+        function tableFor(code) {
+          var key = FULL[code] || code;
+          if (dict[key]) return dict[key];
+          var app = appData.find(function (item) { return item.code === code; });
+          if (!app) return {};
+          var partial = Object.assign({}, dict.en);
+          partial.nav_download = app.strings.download;
+          partial.nav_books = app.strings.books;
+          partial.lang_label = app.strings.language;
+          partial.hero_cta = app.strings.download + ' · Google Play';
+          return partial;
+        }
         function apply(code) {
-          var table = Object.assign({}, dict.en, dict[code] || {}, copyLoaded[code] || {});
+          var key = FULL[code] || code;
+          var table = Object.assign({}, dict.en, tableFor(code), copyLoaded[key] || {});
           paint(table, code);
-          applyPage(code);
-          if (code !== 'en' && dict[code] && dict[code].notice && !sessionStorage.getItem('lang-notice-' + code)) {
-            showNotice(dict[code]);
+          applyPage(key);
+          if (code !== 'en' && table.notice && !sessionStorage.getItem('lang-notice-' + code)) {
+            showNotice(table);
           }
         }
         function fetchCopy(code, done) {
-          if (code === 'en' || copyLoaded[code]) { done(); return; }
-          fetch('/i18n/' + code + '.json')
+          var key = FULL[code] || code;
+          if (code === 'en' || !dict[key] || copyLoaded[key]) { done(); return; }
+          fetch('/i18n/' + key + '.json')
             .then(function (response) { return response.ok ? response.json() : null; })
-            .then(function (json) { copyLoaded[code] = json || {}; done(); })
+            .then(function (json) { copyLoaded[key] = json || {}; done(); })
             .catch(function () { copyLoaded[code] = {}; done(); });
         }
         function setLang(code) { fetchCopy(code, function () { apply(code); }); }

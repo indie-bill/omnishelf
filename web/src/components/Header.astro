@@ -1,7 +1,7 @@
 ---
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 
-import { locales } from '../i18n/ui';
+import { appLanguages } from '../data/appLanguages';
 
 const items = [
   { href: '/download/', label: 'Download', key: 'download' },
@@ -29,8 +29,9 @@ const isCurrent = (href: string) => path.startsWith(href.replace(/\/$/, ''));
     <label class="lang">
       <span class="lang__label" data-i18n="lang_label">Language</span>
       <select class="lang__select" data-lang-select aria-label="Language">
-        {locales.map((locale) => (
-          <option value={locale.code} lang={locale.code}>{locale.label}</option>
+        <option value="en" lang="en">English</option>
+        {appLanguages.map((language) => (
+          <option value={language.code} lang={language.htmlCode}>{language.label}</option>
         ))}
       </select>
     </label>
