@@ -227,6 +227,8 @@ const i18nVars = {
             fromUrl = (new URLSearchParams(window.location.search).get('lang') || '').toLowerCase();
           } catch (error) { fromUrl = ''; }
           if (LOCALES.indexOf(fromUrl) > -1) return fromUrl;
+          var lowered = LOCALES.filter(function (code) { return code.toLowerCase() === fromUrl; });
+          if (lowered.length) return lowered[0];
           var saved = null;
           try { saved = localStorage.getItem('omnishelf-lang'); } catch (error) {}
           if (saved && LOCALES.indexOf(saved) > -1) return saved;
