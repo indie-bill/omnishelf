@@ -116,6 +116,8 @@ const i18nVars = {
         var dataEl = document.getElementById('i18n-strings');
         if (!dataEl) return;
         var dict = JSON.parse(dataEl.textContent || '{}');
+        var appEl = document.getElementById('app-languages');
+        var appData = appEl ? JSON.parse(appEl.textContent || '[]') : [];
         var select = document.querySelector('[data-lang-select]');
         var copyCache = {};
         var copyLoaded = {};
