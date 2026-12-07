@@ -77,11 +77,11 @@ const books = defineCollection({
 
 
 /**
- * Portuguese book body translations. Kept in a separate collection so the
- * English library list stays clean. File names are `<id>.pt.md`; the glob
+ * Book body translations (pt, es, …). Kept in a separate collection so the
+ * English library list stays clean. File names are `<id>.<locale>.md`; the glob
  * loader strips dots from ids, so lookup is done by concatenation.
  */
-const bookTranslationsPt = defineCollection({
+const bookTranslations = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content-translations/books' }),
   schema: z.object({
     title: z.string(),
@@ -104,5 +104,5 @@ export const collections = {
   whereToRead,
   readingLife,
   books,
-  bookTranslationsPt,
+  bookTranslations,
 };

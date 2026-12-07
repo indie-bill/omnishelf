@@ -6,7 +6,7 @@ import BookCard from '../../components/BookCard.astro';
 import DownloadCta from '../../components/DownloadCta.astro';
 import { playLink } from '../../site';
 import { authorBios, authorAlias } from '../../data/authorBios';
-import { getBookBodyPt } from '../../i18n/bookBody';
+import { getBookBodyVariants } from '../../i18n/bookBody';
 
 const SITE_ORIGIN = 'https://omnishelf.cc';
 
@@ -17,7 +17,7 @@ export async function getStaticPaths() {
 
 const { book } = Astro.props;
 const { Content } = await render(book);
-const PtContent = await getBookBodyPt(book.id);
+const bodyVariants = await getBookBodyVariants(book.id);
 const data = book.data;
 
 const all = await getCollection('books');
@@ -138,11 +138,14 @@ const jsonLd = {
           <div data-page-content>
             <Content />
           </div>
-          {PtContent && (
-            <template data-page-i18n="pt" hidden>
-              <PtContent />
-            </template>
-          )}
+          {bodyVariants.map((variant) => {
+            const VariantContent = variant.Content;
+            return (
+              <template data-page-i18n={variant.locale} hidden>
+                <VariantContent />
+              </template>
+            );
+          })}
         </div>
 
         {bio && (
