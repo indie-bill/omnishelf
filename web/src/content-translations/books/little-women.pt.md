@@ -15,12 +15,12 @@ summary: "Four sisters grow up during a war, and learn what money does and does 
 order: 143
 ---
 
-The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/37106), so the download is the edition's own file, not a copy of a copy.
+O texto é de domínio público. Este EPUB é produzido e hospedado por [Project Gutenberg](https://www.gutenberg.org/ebooks/37106), portanto o download é o arquivo da própria edição, não uma cópia de uma cópia.
 
-Published in two parts in 1868 and 1869, written in a few months because a publisher wanted a girls’ book from a known name. Alcott later said she did not enjoy writing it. It is still the most widely read American novel about growing up poor in a respectable family.
+Publicado em duas partes em 1868 e 1869, escrito em poucos meses porque uma editora queria um livro para meninas de nome conhecido. Alcott disse mais tarde que não gostou de escrevê-lo. Ainda é o romance americano mais lido sobre como crescer pobre em uma família respeitável.
 
-The structure is domestic and episodic: four sisters, one war offstage, a father absent as a chaplain, and money that is always slightly short. Beth’s illness, Amy’s burnt manuscript and Jo’s refusal to sell her hair are small events that the book treats as decisions with consequences.
+A estrutura é doméstica e episódica: quatro irmãs, uma guerra nos bastidores, um pai ausente como capelão e um dinheiro sempre um pouco curto. A doença de Beth, o manuscrito queimado de Amy e a recusa de Jo em vender seu cabelo são pequenos acontecimentos que o livro trata como decisões com consequências.
 
-What dates it is the moralising. What has kept it alive is Jo, who is impatient, rude and ambitious in a way that the book cannot quite discipline, and the sense that the family is a workshop rather than a shrine.
+Que data é a moralização. O que o manteve vivo foi Jo, que é impaciente, rude e ambicioso de uma forma que o livro não consegue disciplinar, e a sensação de que a família é mais uma oficina do que um santuário.
 
 > Leia no OmniShelf: o leitor abre ficheiros EPUB offline, sem conta e sem anúncios. [Descarregar a app](/download/).

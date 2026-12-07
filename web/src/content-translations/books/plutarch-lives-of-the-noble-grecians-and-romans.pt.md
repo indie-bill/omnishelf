@@ -15,10 +15,10 @@ summary: "Greek and Roman lives told in pairs, with Plutarch more interested in 
 order: 195
 ---
 
-The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/674), so the download is the edition's own file, not a copy of a copy.
+O texto é de domínio público. Este EPUB é produzido e hospedado por [Project Gutenberg](https://www.gutenberg.org/ebooks/674), portanto o download é o arquivo da própria edição, não uma cópia de uma cópia.
 
-Parallel biographies of Greek and Roman statesmen, written around 100 AD. Plutarch is interested in character rather than chronology, which is why the book has been read for two thousand years.
+Biografias paralelas de estadistas gregos e romanos, escritas por volta de 100 DC. Plutarco está mais interessado no personagem do que na cronologia, razão pela qual o livro é lido há dois mil anos.
 
-Read a pair rather than a life: the comparison is the argument.
+Leia um par em vez de uma vida: a comparação é o argumento.
 
 > Leia no OmniShelf: o leitor abre ficheiros EPUB offline, sem conta e sem anúncios. [Descarregar a app](/download/).

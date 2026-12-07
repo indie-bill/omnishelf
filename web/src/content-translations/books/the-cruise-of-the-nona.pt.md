@@ -15,10 +15,10 @@ summary: "Belloc sails a small boat from Holyhead to the Channel and argues with
 order: 300
 ---
 
-The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/78020), so the download is the edition's own file, not a copy of a copy.
+O texto é de domínio público. Este EPUB é produzido e hospedado por [Project Gutenberg](https://www.gutenberg.org/ebooks/78020), portanto o download é o arquivo da própria edição, não uma cópia de uma cópia.
 
-1925. Belloc sails a small boat from Holyhead to the Channel and argues with the modern world on the way.
+1925. Belloc navega em um pequeno barco de Holyhead até o Canal da Mancha e discute com o mundo moderno no caminho.
 
-It is a travel book by a man who disliked most of what he saw, and the prose is better than the opinions.
+É um livro de viagens escrito por um homem que não gostou da maior parte do que viu, e a prosa é melhor do que as opiniões.
 
 > Leia no OmniShelf: o leitor abre ficheiros EPUB offline, sem conta e sem anúncios. [Descarregar a app](/download/).

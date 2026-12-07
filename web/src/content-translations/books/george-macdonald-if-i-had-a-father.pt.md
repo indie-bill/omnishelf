@@ -15,10 +15,10 @@ summary: "A public-domain classics title from Standard Ebooks, free to download 
 order: 45
 ---
 
-The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father), so the download is the edition's own file.
+O texto é de domínio público. Este EPUB é produzido e hospedado por [Standard Ebooks](https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father), portanto o download é o arquivo próprio da edição.
 
-1880s sermons and reflections addressed to people who had no father to ask. Macdonald was a minister who lost his faith and kept his vocation.
+Sermões e reflexões da década de 1880 dirigidos a pessoas que não tinham pai a quem perguntar. Macdonald foi um ministro que perdeu a fé e manteve a sua vocação.
 
-Why it is here: it is Macdonald at his most pastoral, addressing people who had no one to ask, and it is short enough to read in a sitting.
+Por que está aqui: é Macdonald em sua forma mais pastoral, dirigindo-se a pessoas que não tinham a quem perguntar, e é curto o suficiente para ser lido de uma só vez.
 
 > Leia no OmniShelf: o leitor abre ficheiros EPUB offline, sem conta e sem anúncios. [Descarregar a app](/download/).
