@@ -4,6 +4,7 @@ summary: "Four stages, each needing a beat the device could not guarantee, and a
 date: "2026-10-27"
 order: 13
 readingMinutes: 6
+language: "ja"
 ---
 
 スモークスイートは約束だ。緑の実行のたびに、これらの経路はまだ動くと告げる。製品ではない理由でチェックが失敗した瞬間、約束は最悪の形で破れる。実行は存在しない不具合を報告し、報告を読む人々はそれを信用しなくなる。

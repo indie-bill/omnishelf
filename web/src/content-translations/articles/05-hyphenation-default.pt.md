@@ -4,6 +4,7 @@ summary: "Justified text in a narrow column needs hyphenation to avoid rivers. A
 date: "2026-10-14"
 order: 5
 readingMinutes: 7
+language: "pt"
 ---
 
 Abra um artigo em PDF rediagramado numa coluna única no telefone e olhe a borda direita. Se o texto estiver justificado e a hifenização estiver desligada, você vai ver o sintoma clássico: várias linhas seguidas com vãos enormes entre as palavras, formando rios diagonais pálidos pelo parágrafo. Parece um erro porque é um.

@@ -16,10 +16,10 @@ summary: "A rich, bored matchmaker arranges everyone's marriage but her own, and
 order: 4
 ---
 
-O texto é de domínio público. Este EPUB é produzido e hospedado por [Standard Ebooks](https://standardebooks.org/ebooks/jane-austen/emma), portanto o download é o arquivo próprio da edição.
+The text is in the public domain. This EPUB is produced and hosted by [Standard Ebooks](https://standardebooks.org/ebooks/jane-austen/emma), so the download is the edition's own file.
 
-1815. Uma jovem rica, sem nada para fazer, decide arranjar o casamento de outras pessoas e se engana em relação a cada um deles. Austen disse que estava escrevendo uma heroína que ninguém além dela gostaria muito, e então a tornou irresistível.
+1815. A rich young woman with nothing to do decides to arrange other people's marriages, and is wrong about every one of them. Austen said she was writing a heroine nobody but herself would much like, and then made her irresistible.
 
-A estrutura é uma série de mal-entendidos que o leitor pode ver primeiro, o que transforma o livro em uma comédia sobre ver alguém ser esperto na direção errada. A repreensão do Sr. Knightley na colina é o centro moral e dói.
+The structure is a series of misunderstandings that the reader is allowed to see first, which turns the book into a comedy of watching someone be clever in the wrong direction. Mr Knightley's rebuke on the hill is the moral centre and it stings.
 
 > Leia no OmniShelf: o leitor abre ficheiros EPUB offline, sem conta e sem anúncios. [Descarregar a app](/download/).

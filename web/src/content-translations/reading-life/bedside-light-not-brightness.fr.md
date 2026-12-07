@@ -6,6 +6,7 @@ pubDate: "2026-11-12"
 authorNote: "Measured three bedside lamps with a cheap lux meter for a fortnight — not science, but enough to see where the trade-offs sit."
 readingMinutes: 7
 related: ["a-stand-solves-page-spring-back"]
+language: "fr"
 ---
 
 L'erreur est d'acheter de la luminosité. Une lampe de lecture de chevet trop faible est gênante ; une lampe forte, large et blanc froid est un autre genre de problème, parce qu'elle réveille l'autre personne et dit à votre corps qu'il est midi.

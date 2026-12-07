@@ -4,6 +4,7 @@ summary: "For weeks every text-to-speech test failed with the same error, and ev
 date: "2026-10-30"
 order: 15
 readingMinutes: 5
+language: "pt"
 ---
 
 O erro dizia *Áudio Bluetooth desconectado*, no idioma da localidade em que o aparelho por acaso estava configurado. Ele aparecia toda vez que a leitura em voz alta do leitor tentava tocar, e estava errado de um jeito específico e instrutivo: nada tinha se desconectado, porque nada nunca tinha se conectado. O emulador em que os testes rodavam tinha sido inicializado com o subsistema de áudio desligado, e a mensagem de erro era a coisa mais próxima que o aplicativo conseguia dizer sobre um dispositivo de áudio que não existia.

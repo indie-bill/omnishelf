@@ -6,6 +6,7 @@ pubDate: "2026-11-04"
 authorNote: "Read trade paperbacks in bed for a month with three different page holders and kept exactly one."
 readingMinutes: 7
 related: ["bedside-light-not-brightness"]
+language: "id"
 ---
 
 Penopang buku dipasarkan sebagai solusi untuk lengan lelah. Itu bukan yang mereka lakukan. Menahan buku itu melelahkan, tetapi alasan Anda tidak bisa membaca dengan satu tangan di tempat tidur bukan beratnya — melainkan buku saku menutup begitu Anda melepasnya.

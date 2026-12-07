@@ -4,6 +4,7 @@ summary: "Text-to-speech on Android 14 stopped being a matter of calling a synth
 date: "2026-10-15"
 order: 6
 readingMinutes: 8
+language: "ja"
 ---
 
 音声合成は小さな機能に聞こえる。文字列をシステムの声に渡し、終わるのを待ち、次の文字列を渡す。面白い問題は声ではない。九十秒後に、読者がスマートフォンをポケットに入れたときに起きることだ。

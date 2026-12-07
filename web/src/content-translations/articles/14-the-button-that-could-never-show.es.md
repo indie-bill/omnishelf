@@ -4,6 +4,7 @@ summary: "A row promising to turn off ads in exchange for a video survived the f
 date: "2026-10-28"
 order: 14
 readingMinutes: 6
+language: "es"
 ---
 
 Un lector gratuito sin anuncios hace una promesa, y un código la hace miles de veces: cada fila que podría mostrar un anuncio, cada enganche que podría contar un clic, cada trozo de código que una vez esperó una red. La mayoría están muertos cuando ocurre el fork, protegidos por una bandera que siempre evalúa a falso. El código muerto no aparece en la interfaz, así que durante mucho tiempo nadie lo miró.

@@ -4,6 +4,7 @@ summary: "Four stages, each needing a beat the device could not guarantee, and a
 date: "2026-10-27"
 order: 13
 readingMinutes: 6
+language: "es"
 ---
 
 Una batería de pruebas de humo es una promesa: cada ejecución en verde dice que estos caminos siguen funcionando. En el momento en que una comprobación falla por motivos que no son del producto, la promesa se rompe del peor modo: la ejecución informa de un error donde no lo hay, y la gente que lee el informe aprende a desconfiar de él.

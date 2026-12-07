@@ -4,6 +4,7 @@ summary: "Justified text in a narrow column needs hyphenation to avoid rivers. A
 date: "2026-10-14"
 order: 5
 readingMinutes: 7
+language: "fr"
 ---
 
 Ouvrez un article PDF recomposé sur une colonne et regardez le bord droit. Si le texte est justifié et que la césure est désactivée, vous verrez le symptôme classique : plusieurs lignes d'affilée avec des trous énormes entre les mots, formant des rivières diagonales pâles dans le paragraphe. Cela ressemble à une erreur parce que c'en est une.

@@ -4,6 +4,7 @@ summary: "A project is done when the remaining work is someone else's: a real de
 date: "2026-11-02"
 order: 16
 readingMinutes: 6
+language: "id"
 ---
 
 Setiap proyek perangkat lunak mencapai momen ketika kode berhenti menjadi hambatan. Fiturnya berfungsi, ujinya lulus, dokumennya tertulis — dan yang tersisa adalah daftar hal yang tidak bisa dilakukan dari terminal: mendengar teks-ke-ucapan lewat pengeras suara sungguhan, melihat PDF berbahasa Tionghoa dengan mata manusia, mendapatkan dua belas penguji yang memasang build tertutup selama dua minggu, menekan tombol kirim di akun milik orang lain.

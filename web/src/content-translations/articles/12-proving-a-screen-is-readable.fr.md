@@ -4,6 +4,7 @@ summary: "A hierarchy dump tells you what is on the screen, never what it looks 
 date: "2026-10-26"
 order: 12
 readingMinutes: 6
+language: "fr"
 ---
 
 Tester l'interface d'un lecteur sans une paire d'yeux, c'est résoudre, encore et encore, la question de ce qu'une capture d'écran peut et ne peut pas vous dire. Pendant longtemps la réponse ici était simple : le vidage de hiérarchie porte tout texte, tout contrôle, toute description. Ce qu'il ne porte pas, c'est la couleur.

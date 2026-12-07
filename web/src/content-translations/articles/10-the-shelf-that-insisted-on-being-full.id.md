@@ -4,6 +4,7 @@ summary: "A fresh install, an empty Downloads folder, and the library still show
 date: "2026-10-22"
 order: 10
 readingMinutes: 6
+language: "id"
 ---
 
 Aplikasi pembaca harus punya jawaban untuk hari ia bertemu orang yang tidak punya buku. Semua orang merancang jawaban itu: ilustrasi, kalimat, tombol. Punya kami ada di kode selama berminggu-minggu sebelum kami bisa melihatnya. Raknya tidak pernah cukup lama kosong untuk merendernya.

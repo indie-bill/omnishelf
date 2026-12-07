@@ -4,6 +4,7 @@ summary: "A hierarchy dump tells you what is on the screen, never what it looks 
 date: "2026-10-26"
 order: 12
 readingMinutes: 6
+language: "es"
 ---
 
 Probar la interfaz de un lector sin un par de ojos significa resolver, una y otra vez, la pregunta de qué puede y qué no puede decirte una captura de pantalla. Durante mucho tiempo la respuesta aquí era simple: el volcado de jerarquía lleva todo texto, todo control, toda descripción. Lo que no lleva es color.

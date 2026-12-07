@@ -4,6 +4,7 @@ summary: "A PDF knows its pages. An EPUB does not know its pages until the scree
 date: "2026-10-09"
 order: 2
 readingMinutes: 8
+language: "pt"
 ---
 
 Coloque um romance e um artigo escaneado na mesma estante e você herda um problema que não tem nada a ver com nenhum dos dois arquivos: os dois documentos não concordam sobre o que é uma posição.

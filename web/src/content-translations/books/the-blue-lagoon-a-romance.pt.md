@@ -15,12 +15,12 @@ summary: "Two children shipwrecked on a tropical island, written in 1908 and rea
 order: 107
 ---
 
-O texto é de domínio público. Este EPUB é produzido e hospedado por [Project Gutenberg](https://www.gutenberg.org/ebooks/393), portanto o download é o arquivo da própria edição, não uma cópia de uma cópia.
+The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/393), so the download is the edition's own file, not a copy of a copy.
 
-1908. Duas crianças naufragam em uma ilha e ali crescem, e o livro as acompanha até a adolescência. O problema de Stacpoole, que ele trata com mais cuidado do que sua reputação sugere, é o que acontece quando não há ninguém que lhes diga o que é proibido.
+1908. Two children are shipwrecked on an island and grow up there, and the book follows them into adolescence. Stacpoole's problem, which he handles with more care than his reputation suggests, is what happens when there is nobody to tell them what is forbidden.
 
-Foi um best-seller e foi lido pelos motivos errados. Como um estudo de isolamento, é mais cuidadoso do que o esperado.
+It was a bestseller and was read for the wrong reasons. As a study of isolation it is more thoughtful than expected.
 
-Por que está aqui: lido como um documento daquilo que os leitores eduardianos queriam, é mais revelador do que uma história.
+Why it is here: read as a document of what Edwardian readers wanted, it is more revealing than as a story.
 
 > Leia no OmniShelf: o leitor abre ficheiros EPUB offline, sem conta e sem anúncios. [Descarregar a app](/download/).

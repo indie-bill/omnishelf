@@ -4,6 +4,7 @@ summary: "A format list is usually read as a score. It is better read as a state
 date: "2026-10-20"
 order: 8
 readingMinutes: 8
+language: "id"
 ---
 
 Setiap aplikasi pembaca menerbitkan daftar format yang didukung, dan setiap daftar dibaca dengan cara yang sama: makin panjang makin baik. Angkanya diperlakukan sebagai skor kemampuan, seolah membuka empat puluh format berbeda secara berarti dari membuka tiga puluh.

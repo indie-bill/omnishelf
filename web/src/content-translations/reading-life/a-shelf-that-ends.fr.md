@@ -6,6 +6,7 @@ pubDate: "2026-11-18"
 readingMinutes: 5
 related: ["a-stand-solves-page-spring-back"]
 authorNote: "Written after watching a digital shelf grow to four hundred unread books and realising the shelf was the hobby."
+language: "fr"
 ---
 
 Une étagère de livres non lus n'est pas un plan ; c'est une humeur. La version numérique est pire, parce qu'il n'y a ni limite physique ni culpabilité à la porte : une liste d'envies peut grandir pendant des années sans que personne n'ait à lui trouver de la place.

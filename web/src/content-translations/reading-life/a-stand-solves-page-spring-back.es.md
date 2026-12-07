@@ -6,6 +6,7 @@ pubDate: "2026-11-04"
 authorNote: "Read trade paperbacks in bed for a month with three different page holders and kept exactly one."
 readingMinutes: 7
 related: ["bedside-light-not-brightness"]
+language: "es"
 ---
 
 Los atriles se venden como solución a los brazos cansados. No es eso lo que hacen. Sostener un libro cansa, pero la razón por la que no puedes leer con una mano en la cama no es el peso: es que un libro de bolsillo se cierra en el momento en que lo sueltas.

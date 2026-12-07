@@ -4,6 +4,7 @@ summary: "A format list is usually read as a score. It is better read as a state
 date: "2026-10-20"
 order: 8
 readingMinutes: 8
+language: "fr"
 ---
 
 Chaque application de lecture publie une liste de formats pris en charge, et chaque liste se lit de la même façon : plus longue, c'est mieux. Le nombre est traité comme un score de capacité, comme si ouvrir quarante formats était sensiblement différent d'en ouvrir trente.

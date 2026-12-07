@@ -4,6 +4,7 @@ summary: "Page-turn zones are designed on a tablet and used on a phone. At 360dp
 date: "2026-10-13"
 order: 4
 readingMinutes: 7
+language: "fr"
 ---
 
 Les zones tactiles semblent la fonction la plus simple d'un lecteur : la bande de gauche recule, celle de droite avance, le milieu ouvre le menu. Puis vous l'utilisez sur un téléphone, d'une main, dans un bus, et vous découvrez que la géométrie a été conçue pour un appareil que personne ne tient comme ça.

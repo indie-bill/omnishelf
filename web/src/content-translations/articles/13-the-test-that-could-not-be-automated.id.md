@@ -4,6 +4,7 @@ summary: "Four stages, each needing a beat the device could not guarantee, and a
 date: "2026-10-27"
 order: 13
 readingMinutes: 6
+language: "id"
 ---
 
 Suite asap adalah janji: setiap jalannya hijau mengatakan jalur ini masih berfungsi. Begitu sebuah pemeriksaan gagal karena alasan yang bukan produknya, janjinya pecah dengan cara terburuk — jalannya melaporkan bug di tempat yang tak ada, dan orang yang membaca laporannya belajar tidak memercayainya.

@@ -4,6 +4,7 @@ summary: "A row promising to turn off ads in exchange for a video survived the f
 date: "2026-10-28"
 order: 14
 readingMinutes: 6
+language: "id"
 ---
 
 Pembaca gratis tanpa iklan membuat satu janji, dan basis kode membuatnya ribuan kali: setiap baris yang bisa menampilkan iklan, setiap kait yang bisa menghitung klik, setiap stub yang pernah menunggu jaringan. Sebagian besar sudah mati saat fork terjadi — dijaga bendera yang selalu bernilai salah. Kode mati tidak muncul di antarmuka, jadi lama tak ada yang melihatnya.

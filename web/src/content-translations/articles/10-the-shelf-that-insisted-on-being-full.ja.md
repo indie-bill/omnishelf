@@ -4,6 +4,7 @@ summary: "A fresh install, an empty Downloads folder, and the library still show
 date: "2026-10-22"
 order: 10
 readingMinutes: 6
+language: "ja"
 ---
 
 読書アプリには、本を一冊も持たない人に出会う日のための答えがあるべきだ。誰もがその答えを設計する。イラスト、一文、ボタン。私たちのものは、見えるようになるまで何週間もコードの中に存在した。本棚が空のままで、それを描画できるほど長くいなかったのだ。

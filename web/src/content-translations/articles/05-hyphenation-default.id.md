@@ -4,6 +4,7 @@ summary: "Justified text in a narrow column needs hyphenation to avoid rivers. A
 date: "2026-10-14"
 order: 5
 readingMinutes: 7
+language: "id"
 ---
 
 Buka artikel PDF yang ditata ulang menjadi satu kolom di ponsel dan lihat tepi kanannya. Jika teksnya rata kanan-kiri dan pemisahan kata mati, Anda akan melihat gejala klasik: beberapa baris berurutan dengan celah besar antar kata, membentuk sungai diagonal pucat di paragraf. Itu terlihat seperti kesalahan karena memang begitu.

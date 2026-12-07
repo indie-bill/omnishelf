@@ -4,6 +4,7 @@ summary: "A hierarchy dump tells you what is on the screen, never what it looks 
 date: "2026-10-26"
 order: 12
 readingMinutes: 6
+language: "id"
 ---
 
 Menguji antarmuka pembaca tanpa sepasang mata berarti memecahkan, berulang kali, pertanyaan tentang apa yang bisa dan tidak bisa diceritakan tangkapan layar. Lama jawabannya di sini sederhana: dump hierarki membawa setiap teks, setiap kontrol, setiap deskripsi. Yang tidak dibawanya adalah warna.

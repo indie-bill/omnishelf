@@ -6,6 +6,7 @@ pubDate: "2026-12-03"
 readingMinutes: 5
 related: ["a-shelf-that-ends", "listening-is-not-reading"]
 authorNote: "The reader keeps two books open in separate tabs; the rule below is what those tabs are for."
+language: "fr"
 ---
 
 Deux livres à la fois est normal ; deux livres à la fois dans la même heure ne l'est pas. La version utile de la lecture parallèle apparie des livres qui vous demandent des choses différentes, de sorte que l'un n'entre jamais en concurrence avec l'autre pour la même attention.

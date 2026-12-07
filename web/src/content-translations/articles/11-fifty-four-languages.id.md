@@ -4,6 +4,7 @@ summary: "Adding a language to this app is not adding a directory. It is transla
 date: "2026-10-23"
 order: 11
 readingMinutes: 6
+language: "id"
 ---
 
 Setiap alur lokalisasi punya momen ketika seseorang bertanya apakah aplikasi bisa "sekadar jatuh ke bahasa Inggris" untuk bahasa yang tidak dikenalnya. Punya kami tidak bisa, dan alasannya jumlah baris.

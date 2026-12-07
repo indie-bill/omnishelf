@@ -15,10 +15,10 @@ summary: "Peter Pan loses his shadow, Wendy sews it back on, and nobody agrees t
 order: 127
 ---
 
-O texto é de domínio público. Este EPUB é produzido e hospedado por [Project Gutenberg](https://www.gutenberg.org/ebooks/16), portanto o download é o arquivo da própria edição, não uma cópia de uma cópia.
+The text is in the public domain. This EPUB is produced and hosted by [Project Gutenberg](https://www.gutenberg.org/ebooks/16), so the download is the edition's own file, not a copy of a copy.
 
-1911, ampliado a partir da peça de 1904. As crianças Darling voam para uma ilha onde os meninos nunca crescem e um pirata está sem uma mão. As direções de palco de Barrie sempre foram melhores do que sua prosa, e isso é o mais próximo que a prosa chega.
+1911, expanded from the play of 1904. The Darling children fly to a island where boys never grow up and a pirate is missing a hand. Barrie's stage directions were always better than his prose, and this is the closest the prose gets.
 
-O tom é a parte interessante: piadas para adultos, uma fada que xinga e uma escuridão que as adaptações cortam. Peter esquece as pessoas, e o livro diz isso claramente.
+The tone is the interesting part: jokes for adults, a fairy who swears, and a darkness that the adaptations cut. Peter forgets people, and the book says so plainly.
 
 > Leia no OmniShelf: o leitor abre ficheiros EPUB offline, sem conta e sem anúncios. [Descarregar a app](/download/).

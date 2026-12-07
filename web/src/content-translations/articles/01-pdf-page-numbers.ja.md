@@ -4,6 +4,7 @@ summary: "Reflow makes a two-column paper readable on a six-inch screen and quie
 date: "2026-10-07"
 order: 1
 readingMinutes: 9
+language: "ja"
 ---
 
 どのリーダーアプリもリフローを謳っている。理屈は単純で正しい。PDF は紙向けに組まれており、スマートフォンは紙ではない。だからテキストを画面に収まる一列へ組み直す。二段組の学術論文なら、その差は劇的だ。リフローがなければ、A4 向けに設計されたページをつまんで動かすことになる。リフローがあれば、普通に何かを読むのと同じように読める。

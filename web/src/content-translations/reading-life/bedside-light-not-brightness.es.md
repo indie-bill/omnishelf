@@ -6,6 +6,7 @@ pubDate: "2026-11-12"
 authorNote: "Measured three bedside lamps with a cheap lux meter for a fortnight — not science, but enough to see where the trade-offs sit."
 readingMinutes: 7
 related: ["a-stand-solves-page-spring-back"]
+language: "es"
 ---
 
 El error es comprar luminosidad. Una luz de lectura de cabecera demasiado débil es molesta; una luz fuerte, ancha y de blanco frío es otro tipo de problema, porque despierta a la otra persona y le dice a tu cuerpo que es mediodía.

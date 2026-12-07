@@ -4,6 +4,7 @@ summary: "A project is done when the remaining work is someone else's: a real de
 date: "2026-11-02"
 order: 16
 readingMinutes: 6
+language: "ja"
 ---
 
 どのソフトウェアプロジェクトも、コードがもはやボトルネックでなくなる瞬間に達する。機能は動き、テストは通り、文書は書かれ、残るのは端末からできないことのリストだ。実際のスピーカーで音声合成を聴く、中国語の PDF を人の目で見る、閉じたビルドを二週間インストールする十二人のテスターを確保する、他人のアカウントで送信ボタンを押す。

@@ -4,6 +4,7 @@ summary: "Reflow makes a two-column paper readable on a six-inch screen and quie
 date: "2026-10-07"
 order: 1
 readingMinutes: 9
+language: "es"
 ---
 
 Toda aplicación de lectura anuncia el reflow. El argumento es simple y verdadero: un PDF está maquetado para papel, un teléfono no es papel, así que el texto se vuelve a componer en una sola columna que cabe en la pantalla. En un artículo de revista a dos columnas, la diferencia es enorme. Sin él estás pellizcando y arrastrando una página diseñada para A4; con él lees igual que lees cualquier otra cosa.

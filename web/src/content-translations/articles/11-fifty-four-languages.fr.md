@@ -4,6 +4,7 @@ summary: "Adding a language to this app is not adding a directory. It is transla
 date: "2026-10-23"
 order: 11
 readingMinutes: 6
+language: "fr"
 ---
 
 Tout flux de localisation a un moment où quelqu'un demande si l'application pourrait « simplement retomber sur l'anglais » pour les langues qu'elle ne connaît pas. La nôtre ne peut pas, et la raison est un nombre de lignes.

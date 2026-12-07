@@ -6,6 +6,7 @@ pubDate: "2026-11-18"
 readingMinutes: 5
 related: ["a-stand-solves-page-spring-back"]
 authorNote: "Written after watching a digital shelf grow to four hundred unread books and realising the shelf was the hobby."
+language: "es"
 ---
 
 Una estantería de libros sin leer no es un plan; es un estado de ánimo. La versión digital es peor, porque no hay límite físico ni culpa en la puerta: una lista de deseos puede crecer durante años sin que nadie tenga que encontrarle sitio.

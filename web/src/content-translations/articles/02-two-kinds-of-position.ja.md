@@ -4,6 +4,7 @@ summary: "A PDF knows its pages. An EPUB does not know its pages until the scree
 date: "2026-10-09"
 order: 2
 readingMinutes: 8
+language: "ja"
 ---
 
 小説とスキャンした論文を同じ本棚に置くと、どちらのファイルとも関係のない問題を引き継ぐ。二つの文書は「位置」とは何かで一致しないのだ。

@@ -6,6 +6,7 @@ pubDate: "2026-11-25"
 readingMinutes: 6
 related: ["a-shelf-that-ends", "bedside-light-not-brightness"]
 authorNote: "The reader's text-to-speech runs on the device with no network. This note is about when to use it, not how it was built."
+language: "id"
 ---
 
 Mendengar dan membaca adalah instrumen berbeda. Memperlakukan keduanya sebagai bisa dipertukarkan adalah bagaimana orang berakhir kecewa dengan salah satunya dan curiga pada yang lain.

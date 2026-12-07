@@ -4,6 +4,7 @@ summary: "A format list is usually read as a score. It is better read as a state
 date: "2026-10-20"
 order: 8
 readingMinutes: 8
+language: "ja"
 ---
 
 どのリーダーアプリも対応形式のリストを公開し、どのリストも同じように読まれる。長いほど良い。数は能力のスコアとして扱われる。四十の形式を開くのが三十を開くのと意味のある形で違うかのように。

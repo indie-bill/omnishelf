@@ -6,6 +6,7 @@ pubDate: "2026-11-04"
 authorNote: "Read trade paperbacks in bed for a month with three different page holders and kept exactly one."
 readingMinutes: 7
 related: ["bedside-light-not-brightness"]
+language: "fr"
 ---
 
 Les pupitres de lecture sont vendus comme une solution aux bras fatigués. Ce n'est pas ce qu'ils font. Tenir un livre fatigue, mais la raison pour laquelle vous ne pouvez pas lire d'une main au lit n'est pas le poids — c'est qu'un livre de poche se ferme dès que vous le lâchez.

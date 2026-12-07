@@ -4,6 +4,7 @@ summary: "Justified text in a narrow column needs hyphenation to avoid rivers. A
 date: "2026-10-14"
 order: 5
 readingMinutes: 7
+language: "es"
 ---
 
 Abre un artículo en PDF recompuesto a una columna en el teléfono y mira el borde derecho. Si el texto está justificado y la partición de palabras está apagada, verás el síntoma clásico: varias líneas seguidas con huecos enormes entre palabras, formando ríos diagonales pálidos por el párrafo. Parece un error porque lo es.

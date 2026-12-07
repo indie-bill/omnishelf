@@ -4,6 +4,7 @@ summary: "Adding a language to this app is not adding a directory. It is transla
 date: "2026-10-23"
 order: 11
 readingMinutes: 6
+language: "ja"
 ---
 
 どのローカライゼーションの流れにも、知らない言語については「単に英語にフォールバックすればいいのでは」と誰かが尋ねる瞬間がある。私たちのものはそれができない。理由は行数だ。

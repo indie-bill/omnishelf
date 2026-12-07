@@ -4,6 +4,7 @@ summary: "A project is done when the remaining work is someone else's: a real de
 date: "2026-11-02"
 order: 16
 readingMinutes: 6
+language: "pt"
 ---
 
 Todo projeto de software chega a um momento em que o código deixa de ser o gargalo. Os recursos funcionam, os testes passam, os documentos estão escritos — e o que resta é uma lista de coisas que não podem ser feitas de um terminal: ouvir a leitura em voz alta por um alto-falante de verdade, olhar um PDF chinês com olhos humanos, conseguir doze testadores que instalem a build fechada por duas semanas, apertar o botão de enviar numa conta que pertence a outra pessoa.

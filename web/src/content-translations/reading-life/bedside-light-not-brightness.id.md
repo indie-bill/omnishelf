@@ -6,6 +6,7 @@ pubDate: "2026-11-12"
 authorNote: "Measured three bedside lamps with a cheap lux meter for a fortnight — not science, but enough to see where the trade-offs sit."
 readingMinutes: 7
 related: ["a-stand-solves-page-spring-back"]
+language: "id"
 ---
 
 Kesalahannya adalah berbelanja untuk kecerahan. Lampu baca samping tempat tidur yang terlalu redup itu menjengkelkan; lampu yang terang, lebar, dan putih sejuk adalah masalah jenis lain, karena ia membangunkan orang lain dan memberi tahu tubuh Anda bahwa ini tengah hari.

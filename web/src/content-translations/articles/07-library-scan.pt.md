@@ -4,6 +4,7 @@ summary: "A reader has to index files it did not create, in folders it did not c
 date: "2026-10-19"
 order: 7
 readingMinutes: 9
+language: "pt"
 ---
 
 A primeira tela de um leitor é uma mentira até estar povoada. Antes de a biblioteca ter alguma coisa, o aplicativo é uma casca com um menu. Tudo o que o leitor veio buscar depende de uma operação — encontrar os livros que já estão no aparelho — e essa operação é a coisa mais difícil de fazer corretamente no aplicativo.

@@ -4,6 +4,7 @@ summary: "Page-turn zones are designed on a tablet and used on a phone. At 360dp
 date: "2026-10-13"
 order: 4
 readingMinutes: 7
+language: "ja"
 ---
 
 タップ領域はリーダーで最も単純な機能に見える。左端の帯で戻り、右端の帯で進み、中央でメニューが開く。ところがバスの中で片手でスマートフォンを使ってみると、その幾何学が誰もそんな持ち方をしない端末向けに設計されていたことに気づく。

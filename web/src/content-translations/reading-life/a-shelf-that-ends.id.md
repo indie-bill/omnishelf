@@ -6,6 +6,7 @@ pubDate: "2026-11-18"
 readingMinutes: 5
 related: ["a-stand-solves-page-spring-back"]
 authorNote: "Written after watching a digital shelf grow to four hundred unread books and realising the shelf was the hobby."
+language: "id"
 ---
 
 Rak buku yang belum dibaca bukan rencana; itu suasana hati. Versi digitalnya lebih buruk, karena tak ada batas fisik dan tak ada rasa bersalah di pintu: daftar keinginan bisa tumbuh bertahun-tahun tanpa siapa pun harus mencari tempat untuknya.

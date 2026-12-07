@@ -4,6 +4,7 @@ summary: "A row promising to turn off ads in exchange for a video survived the f
 date: "2026-10-28"
 order: 14
 readingMinutes: 6
+language: "ja"
 ---
 
 広告のない無料リーダーは一つの約束をし、コードベースはそれを何千回もする。広告を表示しうるすべての行、クリックを数えうるすべてのフック、かつてネットワークを待ったすべてのスタブ。フォークの時点で大半は死んでいる。常に偽と評価されるフラグで守られている。死んだコードは UI に現れないので、長い間誰も見なかった。

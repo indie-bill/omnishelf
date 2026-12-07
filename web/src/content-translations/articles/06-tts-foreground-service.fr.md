@@ -4,6 +4,7 @@ summary: "Text-to-speech on Android 14 stopped being a matter of calling a synth
 date: "2026-10-15"
 order: 6
 readingMinutes: 8
+language: "fr"
 ---
 
 La synthèse vocale ressemble à une petite fonction : on passe une chaîne à la voix du système, on attend la fin, on passe la suivante. Le problème intéressant n'est pas la voix. C'est ce qui se passe quatre-vingt-dix secondes plus tard, quand le lecteur met le téléphone dans sa poche.

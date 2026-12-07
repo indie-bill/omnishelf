@@ -4,6 +4,7 @@ summary: "A row promising to turn off ads in exchange for a video survived the f
 date: "2026-10-28"
 order: 14
 readingMinutes: 6
+language: "pt"
 ---
 
 Um leitor gratuito sem anúncios faz uma promessa, e um código faz isso milhares de vezes: toda linha que poderia mostrar um anúncio, todo gancho que poderia contar um clique, todo stub que já esperou por uma rede. A maioria deles está morta no momento em que o fork acontece — protegida por uma flag que sempre resulta em falso. Código morto não aparece na interface, então por muito tempo ninguém olhou para ele.

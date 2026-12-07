@@ -4,6 +4,7 @@ summary: "A fresh install, an empty Downloads folder, and the library still show
 date: "2026-10-22"
 order: 10
 readingMinutes: 6
+language: "es"
 ---
 
 Una aplicación de lectura debería tener una respuesta para el día en que se encuentra con una persona que no tiene ningún libro. Todo el mundo diseña esa respuesta: una ilustración, una frase, un botón. La nuestra existió en el código durante semanas antes de que pudiéramos verla. La estantería no se quedaba vacía el tiempo suficiente para dibujarla.

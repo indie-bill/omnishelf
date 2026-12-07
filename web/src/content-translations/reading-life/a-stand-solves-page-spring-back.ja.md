@@ -6,6 +6,7 @@ pubDate: "2026-11-04"
 authorNote: "Read trade paperbacks in bed for a month with three different page holders and kept exactly one."
 readingMinutes: 7
 related: ["bedside-light-not-brightness"]
+language: "ja"
 ---
 
 書見台は疲れた腕への解決策として売られる。それは書見台がすることではない。本を支えるのは疲れるが、ベッドで片手で読めない理由は重さではない。文庫本が手を離した瞬間に閉じるからだ。

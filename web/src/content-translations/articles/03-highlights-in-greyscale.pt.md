@@ -4,6 +4,7 @@ summary: "Colour highlighters are chosen on a colour screen and read on a greysc
 date: "2026-10-12"
 order: 3
 readingMinutes: 8
+language: "pt"
 ---
 
 As cores de destaque são escolhidas num editor, num monitor brilhante, ao lado de texto branco numa página branca. Elas são lidas num telefone à luz do dia, num telefone à noite com o brilho em quatro por cento e — para um número significativo de leitores — numa tela de tinta eletrônica que não tem cor alguma.

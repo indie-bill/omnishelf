@@ -4,6 +4,7 @@ summary: "A hierarchy dump tells you what is on the screen, never what it looks 
 date: "2026-10-26"
 order: 12
 readingMinutes: 6
+language: "ja"
 ---
 
 目を使わずにリーダーのインターフェースをテストすることは、スクリーンショットが何を語り、何を語れないかという問いを、何度も何度も解くことだ。ここでの答えは長い間単純だった。階層ダンプはすべてのテキスト、すべてのコントロール、すべての説明を運ぶ。運ばないのは色だ。

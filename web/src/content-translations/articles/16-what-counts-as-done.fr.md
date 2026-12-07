@@ -4,6 +4,7 @@ summary: "A project is done when the remaining work is someone else's: a real de
 date: "2026-11-02"
 order: 16
 readingMinutes: 6
+language: "fr"
 ---
 
 Tout projet logiciel atteint un moment où le code cesse d'être le goulot d'étranglement. Les fonctions marchent, les tests passent, les documents sont écrits — et ce qui reste est une liste de choses qui ne peuvent pas être faites depuis un terminal : entendre la synthèse vocale par un vrai haut-parleur, regarder un PDF chinois avec des yeux humains, obtenir douze testeurs qui installent la compilation fermée pendant deux semaines, appuyer sur le bouton envoyer d'un compte qui appartient à quelqu'un d'autre.

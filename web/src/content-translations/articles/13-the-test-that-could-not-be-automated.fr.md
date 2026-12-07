@@ -4,6 +4,7 @@ summary: "Four stages, each needing a beat the device could not guarantee, and a
 date: "2026-10-27"
 order: 13
 readingMinutes: 6
+language: "fr"
 ---
 
 Une suite de tests de fumée est une promesse : chaque exécution verte dit que ces chemins fonctionnent encore. Dès qu'une vérification échoue pour des raisons qui ne sont pas celles du produit, la promesse se casse de la pire façon — l'exécution signale un bug là où il n'y en a pas, et les gens qui lisent le rapport apprennent à s'en méfier.

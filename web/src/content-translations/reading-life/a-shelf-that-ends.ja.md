@@ -6,6 +6,7 @@ pubDate: "2026-11-18"
 readingMinutes: 5
 related: ["a-stand-solves-page-spring-back"]
 authorNote: "Written after watching a digital shelf grow to four hundred unread books and realising the shelf was the hobby."
+language: "ja"
 ---
 
 読まない本の本棚は計画ではなく気分だ。デジタルの版はもっと悪い。物理的な限界もなく、玄関での罪悪感もない。ほしい物リストは、誰かが場所を確保しなくても何年も育つ。

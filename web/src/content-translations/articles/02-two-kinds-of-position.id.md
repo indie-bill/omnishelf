@@ -4,6 +4,7 @@ summary: "A PDF knows its pages. An EPUB does not know its pages until the scree
 date: "2026-10-09"
 order: 2
 readingMinutes: 8
+language: "id"
 ---
 
 Taruh novel dan artikel pindaian di rak yang sama dan Anda mewarisi masalah yang tidak ada hubungannya dengan salah satu file: kedua dokumen tidak sepakat tentang apa itu posisi.

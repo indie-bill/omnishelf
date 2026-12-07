@@ -4,6 +4,7 @@ summary: "Colour highlighters are chosen on a colour screen and read on a greysc
 date: "2026-10-12"
 order: 3
 readingMinutes: 8
+language: "fr"
 ---
 
 Les couleurs de surlignage se choisissent dans un éditeur, sur un écran lumineux, à côté de texte blanc sur une page blanche. Elles se lisent sur un téléphone en plein jour, sur un téléphone la nuit avec la luminosité à quatre pour cent et — pour un nombre significatif de lecteurs — sur un écran e-ink qui n'a aucune couleur.

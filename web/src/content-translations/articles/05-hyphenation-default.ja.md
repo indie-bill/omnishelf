@@ -4,6 +4,7 @@ summary: "Justified text in a narrow column needs hyphenation to avoid rivers. A
 date: "2026-10-14"
 order: 5
 readingMinutes: 7
+language: "ja"
 ---
 
 PDF の論文を一列に組み直してスマートフォンで開き、右端を見てほしい。テキストが両端揃えでハイフネーションが切ってあると、古典的な症状が見える。単語間の隙間が巨大な行が何行も続き、段落に淡い斜めの川ができる。それは誤りに見える。実際に誤りだからだ。

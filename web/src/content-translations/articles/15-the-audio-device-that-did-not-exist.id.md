@@ -4,6 +4,7 @@ summary: "For weeks every text-to-speech test failed with the same error, and ev
 date: "2026-10-30"
 order: 15
 readingMinutes: 5
+language: "id"
 ---
 
 Kesalahannya berbunyi *Audio Bluetooth terputus*, dalam bahasa lokal apa pun yang kebetulan diatur di perangkat. Ia muncul setiap kali teks-ke-ucapan pembaca mencoba memutar, dan ia salah dengan cara tertentu dan instruktif: tidak ada yang terputus, karena tidak ada yang pernah tersambung. Emulator yang menjalankan ujinya telah dinyalakan dengan subsistem audionya dimatikan, dan pesan kesalahannya adalah hal terdekat yang bisa dikatakan aplikasi tentang perangkat audio yang tidak ada.

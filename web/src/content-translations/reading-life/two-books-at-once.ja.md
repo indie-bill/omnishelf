@@ -6,6 +6,7 @@ pubDate: "2026-12-03"
 readingMinutes: 5
 related: ["a-shelf-that-ends", "listening-is-not-reading"]
 authorNote: "The reader keeps two books open in separate tabs; the rule below is what those tabs are for."
+language: "ja"
 ---
 
 同時に二冊は普通だ。同じ一時間に同時に二冊は普通ではない。並行読書の役に立つ版は、あなたに違うことを求める本を組にして、一方が同じ注意をめぐって他方と競わないようにする。

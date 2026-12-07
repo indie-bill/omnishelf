@@ -4,6 +4,7 @@ summary: "Text-to-speech on Android 14 stopped being a matter of calling a synth
 date: "2026-10-15"
 order: 6
 readingMinutes: 8
+language: "id"
 ---
 
 Teks-ke-ucapan terdengar seperti fitur kecil: serahkan string ke suara sistem, tunggu selesai, serahkan string berikutnya. Masalah menariknya bukan suaranya. Melainkan apa yang terjadi sembilan puluh detik kemudian, saat pembaca memasukkan ponsel ke saku.

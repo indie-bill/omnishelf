@@ -4,6 +4,7 @@ summary: "A reader has to index files it did not create, in folders it did not c
 date: "2026-10-19"
 order: 7
 readingMinutes: 9
+language: "id"
 ---
 
 Layar pertama sebuah pembaca adalah dusta sampai ia terisi. Sebelum pustaka berisi apa pun, aplikasinya adalah cangkang dengan menu. Semua yang pembaca datang untuk cari bergantung pada satu operasi — menemukan buku yang sudah ada di perangkat — dan operasi itulah yang paling sulit dilakukan dengan benar di aplikasi.

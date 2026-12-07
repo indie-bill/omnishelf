@@ -4,6 +4,7 @@ summary: "A hierarchy dump tells you what is on the screen, never what it looks 
 date: "2026-10-26"
 order: 12
 readingMinutes: 6
+language: "pt"
 ---
 
 Testar a interface de um leitor sem um par de olhos significa resolver, repetidas vezes, a pergunta do que um screenshot pode e não pode dizer. Por muito tempo a resposta aqui era simples: o dump da hierarquia carrega todo texto, todo controle, toda descrição. O que ele não carrega é cor.

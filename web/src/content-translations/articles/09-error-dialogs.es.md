@@ -4,6 +4,7 @@ summary: "An inherited error dialog offered to hand the book to a different app 
 date: "2026-10-21"
 order: 9
 readingMinutes: 7
+language: "es"
 ---
 
 Todo lector tiene un diálogo para el archivo que no puede abrir. Es la pantalla menos diseñada de la aplicación y la que la gente ve en su peor momento: acaba de intentar leer algo y ha fallado.

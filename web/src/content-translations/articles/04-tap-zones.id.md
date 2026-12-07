@@ -4,6 +4,7 @@ summary: "Page-turn zones are designed on a tablet and used on a phone. At 360dp
 date: "2026-10-13"
 order: 4
 readingMinutes: 7
+language: "id"
 ---
 
 Zona ketuk tampak seperti fitur paling sederhana di sebuah pembaca: strip kiri mundur, strip kanan maju, tengah membuka menu. Lalu Anda memakainya di ponsel, dengan satu tangan, di dalam bus, dan menemukan bahwa geometrinya dirancang untuk perangkat yang tidak dipegang siapa pun seperti itu.

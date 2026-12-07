@@ -6,6 +6,7 @@ pubDate: "2026-11-12"
 authorNote: "Measured three bedside lamps with a cheap lux meter for a fortnight — not science, but enough to see where the trade-offs sit."
 readingMinutes: 7
 related: ["a-stand-solves-page-spring-back"]
+language: "pt"
 ---
 
 O erro é comprar luminosidade. Uma luz de leitura de cabeceira fraca demais é incômoda; uma luz forte, larga e branca-fria é outro tipo de problema, porque acorda a outra pessoa e avisa ao seu corpo que é meio-dia.

@@ -6,6 +6,7 @@ pubDate: "2026-11-25"
 readingMinutes: 6
 related: ["a-shelf-that-ends", "bedside-light-not-brightness"]
 authorNote: "The reader's text-to-speech runs on the device with no network. This note is about when to use it, not how it was built."
+language: "ja"
 ---
 
 聴くことと読むことは別の楽器だ。それらを交換可能として扱うと、人は一方に失望し、他方を疑うようになる。

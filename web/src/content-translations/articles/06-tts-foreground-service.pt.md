@@ -4,6 +4,7 @@ summary: "Text-to-speech on Android 14 stopped being a matter of calling a synth
 date: "2026-10-15"
 order: 6
 readingMinutes: 8
+language: "pt"
 ---
 
 A leitura em voz alta parece um recurso pequeno: entregue uma string à voz do sistema, espere ela terminar, entregue a próxima string. O problema interessante não é a voz. É o que acontece noventa segundos depois, quando o leitor guarda o telefone no bolso.

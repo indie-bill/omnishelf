@@ -4,6 +4,7 @@ summary: "A PDF knows its pages. An EPUB does not know its pages until the scree
 date: "2026-10-09"
 order: 2
 readingMinutes: 8
+language: "fr"
 ---
 
 Mettez un roman et un article numérisé sur la même étagère et vous héritez d'un problème qui n'a rien à voir avec l'un ou l'autre fichier : les deux documents ne s'accordent pas sur ce qu'est une position.

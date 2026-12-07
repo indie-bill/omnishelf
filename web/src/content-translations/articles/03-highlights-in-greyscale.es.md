@@ -4,6 +4,7 @@ summary: "Colour highlighters are chosen on a colour screen and read on a greysc
 date: "2026-10-12"
 order: 3
 readingMinutes: 8
+language: "es"
 ---
 
 Los colores de subrayado se eligen en un editor, en un monitor luminoso, junto a texto blanco sobre una página blanca. Se leen en un teléfono a la luz del día, en un teléfono de noche con el brillo al cuatro por ciento y —para un número significativo de lectores— en una pantalla de tinta electrónica que no tiene color alguno.

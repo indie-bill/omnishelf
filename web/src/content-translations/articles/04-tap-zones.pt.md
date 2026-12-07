@@ -4,6 +4,7 @@ summary: "Page-turn zones are designed on a tablet and used on a phone. At 360dp
 date: "2026-10-13"
 order: 4
 readingMinutes: 7
+language: "pt"
 ---
 
 Zonas de toque parecem o recurso mais simples de um leitor: a faixa da esquerda volta, a da direita avança, o meio abre o menu. Aí você usa isso num telefone, com uma mão, num ônibus, e descobre que a geometria foi projetada para um aparelho que ninguém segura desse jeito.

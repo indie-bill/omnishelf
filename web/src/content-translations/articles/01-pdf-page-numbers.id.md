@@ -4,6 +4,7 @@ summary: "Reflow makes a two-column paper readable on a six-inch screen and quie
 date: "2026-10-07"
 order: 1
 readingMinutes: 9
+language: "id"
 ---
 
 Setiap aplikasi pembaca mengiklankan reflow. Argumennya sederhana dan benar: PDF ditata untuk kertas, ponsel bukan kertas, jadi teksnya ditata ulang menjadi satu kolom yang pas di layar. Pada artikel jurnal dua kolom, bedanya dramatis. Tanpa reflow, Anda mencubit dan menggeser halaman yang dirancang untuk A4; dengan reflow, Anda membaca seperti membaca hal lain.

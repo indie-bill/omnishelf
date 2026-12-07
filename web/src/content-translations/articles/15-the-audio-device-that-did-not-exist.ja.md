@@ -4,6 +4,7 @@ summary: "For weeks every text-to-speech test failed with the same error, and ev
 date: "2026-10-30"
 order: 15
 readingMinutes: 5
+language: "ja"
 ---
 
 エラーは*Bluetooth オーディオが切断されました*と、端末がたまたま設定されているロケールの言語で言った。リーダーの音声合成が再生しようとするたびに現れ、特有の、示唆に富む形で間違っていた。何も切断されていない。何も接続されたことがないからだ。テストが走るエミュレータはオーディオサブシステムを切って起動されており、エラーメッセージは、存在しないオーディオデバイスについてアプリが言える最も近いものだった。

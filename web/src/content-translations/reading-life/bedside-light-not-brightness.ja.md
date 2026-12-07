@@ -6,6 +6,7 @@ pubDate: "2026-11-12"
 authorNote: "Measured three bedside lamps with a cheap lux meter for a fortnight — not science, but enough to see where the trade-offs sit."
 readingMinutes: 7
 related: ["a-stand-solves-page-spring-back"]
+language: "ja"
 ---
 
 間違いは明るさを買うことだ。暗すぎる読書灯は煩わしく、明るく広く寒色白の光は別種の問題だ。隣の人を起こし、あなたの体に正午だと告げる。

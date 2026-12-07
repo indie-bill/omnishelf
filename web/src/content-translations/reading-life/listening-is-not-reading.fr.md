@@ -6,6 +6,7 @@ pubDate: "2026-11-25"
 readingMinutes: 6
 related: ["a-shelf-that-ends", "bedside-light-not-brightness"]
 authorNote: "The reader's text-to-speech runs on the device with no network. This note is about when to use it, not how it was built."
+language: "fr"
 ---
 
 Écouter et lire sont des instruments différents. Les traiter comme interchangeables, c'est ainsi que les gens finissent déçus par l'un et méfiants envers l'autre.

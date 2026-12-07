@@ -4,6 +4,7 @@ summary: "A reader has to index files it did not create, in folders it did not c
 date: "2026-10-19"
 order: 7
 readingMinutes: 9
+language: "ja"
 ---
 
 リーダーの最初の画面は、埋まるまでは嘘だ。ライブラリに何も入る前、アプリはメニューのある抜け殻だ。読者が来たものすべては一つの操作に依存する。端末にすでにある本を見つけること。そしてその操作が、アプリで最も正しく行うのが難しいものだ。

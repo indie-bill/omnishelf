@@ -6,6 +6,7 @@ pubDate: "2026-11-18"
 readingMinutes: 5
 related: ["a-stand-solves-page-spring-back"]
 authorNote: "Written after watching a digital shelf grow to four hundred unread books and realising the shelf was the hobby."
+language: "pt"
 ---
 
 Uma estante de livros não lidos não é um plano; é um humor. A versão digital é pior, porque não há limite físico nem culpa na porta: uma lista de desejos pode crescer por anos sem que ninguém precise achar espaço para ela.

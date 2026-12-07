@@ -4,6 +4,7 @@ summary: "Colour highlighters are chosen on a colour screen and read on a greysc
 date: "2026-10-12"
 order: 3
 readingMinutes: 8
+language: "id"
 ---
 
 Warna sorotan dipilih di editor, di monitor terang, di samping teks putih di halaman putih. Warna itu dibaca di ponsel saat siang, di ponsel saat malam dengan kecerahan empat persen, dan — bagi sejumlah pembaca yang berarti — di layar tinta elektronik yang tidak punya warna sama sekali.

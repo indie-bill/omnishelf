@@ -6,6 +6,7 @@ pubDate: "2026-11-04"
 authorNote: "Read trade paperbacks in bed for a month with three different page holders and kept exactly one."
 readingMinutes: 7
 related: ["bedside-light-not-brightness"]
+language: "pt"
 ---
 
 Suportes de livro são vendidos como solução para braços cansados. Não é isso que eles fazem. Levantar um livro cansa, mas a razão de você não conseguir ler com uma mão na cama não é o peso — é que um livro de bolso se fecha no momento em que você solta.

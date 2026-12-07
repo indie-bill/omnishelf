@@ -4,6 +4,7 @@ summary: "An inherited error dialog offered to hand the book to a different app 
 date: "2026-10-21"
 order: 9
 readingMinutes: 7
+language: "ja"
 ---
 
 どのリーダーにも、開けないファイルのためのダイアログがある。アプリで最も設計されていない画面で、人が最悪の瞬間に見る画面だ。何かを読もうとして、失敗したばかりなのだ。

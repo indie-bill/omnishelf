@@ -4,6 +4,7 @@ summary: "Text-to-speech on Android 14 stopped being a matter of calling a synth
 date: "2026-10-15"
 order: 6
 readingMinutes: 8
+language: "es"
 ---
 
 El texto a voz parece una función pequeña: le pasas una cadena a la voz del sistema, esperas a que termine, le pasas la siguiente. El problema interesante no es la voz. Es lo que pasa noventa segundos después, cuando el lector se guarda el teléfono en el bolsillo.

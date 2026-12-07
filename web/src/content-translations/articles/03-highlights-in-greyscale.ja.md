@@ -4,6 +4,7 @@ summary: "Colour highlighters are chosen on a colour screen and read on a greysc
 date: "2026-10-12"
 order: 3
 readingMinutes: 8
+language: "ja"
 ---
 
 ハイライトの色は、明るいディスプレイ上で、白いページに白いテキストがある横のエディタで選ばれる。実際には、日中のスマートフォンで読まれ、夜のスマートフォンで輝度 4 パーセントで読まれ、そして相当数の読者にとっては、色が一切ない電子ペーパー画面で読まれる。

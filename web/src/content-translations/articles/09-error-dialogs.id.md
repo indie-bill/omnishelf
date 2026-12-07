@@ -4,6 +4,7 @@ summary: "An inherited error dialog offered to hand the book to a different app 
 date: "2026-10-21"
 order: 9
 readingMinutes: 7
+language: "id"
 ---
 
 Setiap pembaca punya dialog untuk file yang tidak bisa dibukanya. Itu layar yang paling sedikit dirancang di aplikasi dan yang dilihat orang di saat terburuk mereka: mereka baru saja mencoba membaca sesuatu dan gagal.

@@ -4,6 +4,7 @@ summary: "A project is done when the remaining work is someone else's: a real de
 date: "2026-11-02"
 order: 16
 readingMinutes: 6
+language: "es"
 ---
 
 Todo proyecto de software llega a un momento en que el código deja de ser el cuello de botella. Las funciones funcionan, las pruebas pasan, los documentos están escritos, y lo que queda es una lista de cosas que no se pueden hacer desde un terminal: oír el texto a voz por un altavoz de verdad, mirar un PDF chino con ojos humanos, conseguir doce probadores que instalen la compilación cerrada durante dos semanas, pulsar el botón de enviar en una cuenta que es de otra persona.

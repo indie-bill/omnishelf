@@ -4,6 +4,7 @@ summary: "Four stages, each needing a beat the device could not guarantee, and a
 date: "2026-10-27"
 order: 13
 readingMinutes: 6
+language: "pt"
 ---
 
 Uma suíte de fumaça é uma promessa: toda execução verde diz que estes caminhos ainda funcionam. No momento em que uma verificação falha por motivos que não são do produto, a promessa quebra do pior jeito — a execução reporta um bug onde não há nenhum, e as pessoas que leem o relatório aprendem a desconfiar dele.
