@@ -91,7 +91,7 @@ const jsonLd = {
           {data.author}
           {data.translator && <span> · translated by {data.translator}</span>}
         </p>
-        <p class="book-page__summary">{data.summary}</p>
+        <p class="book-page__summary" data-i18n={`bs_${book.id}`}>{data.summary}</p>
 
         <p class="book-page__meta">
           <span class="badge" data-i18n={isPaid ? 'badge_licensed' : 'badge_free_pd'}>{isPaid ? 'Licensed store' : 'Free · public domain'}</span>

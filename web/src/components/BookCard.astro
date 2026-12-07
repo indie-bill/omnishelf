@@ -34,7 +34,7 @@ const badge =
       {author}
       {translator && <span> · tr. {translator}</span>}
     </p>
-    <p class="book-card__summary">{summary}</p>
+    <p class="book-card__summary" data-i18n={`bs_${slug}`}>{summary}</p>
     <p class="book-card__meta">
       <span class:list={['badge', status === 'paid-affiliate' && 'badge--paid']} data-i18n={badgeKey}>{badge}</span>
       <span>{format}</span>
