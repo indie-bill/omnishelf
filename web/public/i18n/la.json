@@ -792,7 +792,7 @@
   "apk_spec_version": "Versio",
   "apk_spec_arch": "Architectura",
   "apk_spec_size": "Magnitudo",
-  "apk_spec_min": "Minimum Android",
+  "apk_spec_min": "Minima versio Androidis",
   "apk_spec_licence": "Licentia",
   "apk_spec_sha": "SHA-256",
   "apk_arch": "arm64-v8a (plerique telephoni ab anno 2018 facti)",
