@@ -97,6 +97,38 @@ const bookTranslations = defineCollection({
   }),
 });
 
+/**
+ * Column body translations. Same schemas as the English collections; files are
+ * named `<id>.<locale>.md` and live in content-translations so the English
+ * column lists stay clean.
+ */
+const articleTranslations = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content-translations/articles' }),
+  schema: z.object({
+    title: z.string(),
+    summary: z.string(),
+    date: z.string(),
+    order: z.number(),
+    readingMinutes: z.number(),
+    authorNote: z.string().optional(),
+  }),
+});
+
+const readingCraftTranslations = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content-translations/reading-craft' }),
+  schema: columnArticle,
+});
+
+const whereToReadTranslations = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content-translations/where-to-read' }),
+  schema: columnArticle,
+});
+
+const readingLifeTranslations = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content-translations/reading-life' }),
+  schema: columnArticle,
+});
+
 export const collections = {
   articles,
   pages,
@@ -105,4 +137,8 @@ export const collections = {
   readingLife,
   books,
   bookTranslations,
+  articleTranslations,
+  readingCraftTranslations,
+  whereToReadTranslations,
+  readingLifeTranslations,
 };

@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import Base from './Base.astro';
 import Prose from '../components/Prose.astro';
 import ArticleEndCta from '../components/ArticleEndCta.astro';
+import { getColumnBodyVariants } from '../i18n/columnBody';
 
 interface Props {
   entry: any;
@@ -11,6 +12,7 @@ interface Props {
 
 const { entry, collection } = Astro.props;
 const { Content } = await render(entry);
+const bodyVariants = await getColumnBodyVariants(collection, entry.id);
 
 const categoryPath = {
   readingCraft: '/reading-craft/',
@@ -70,7 +72,17 @@ const jsonLd = {
       </p>
       <p class="byline"><span data-i18n="author_by">By</span> <a href="/authors/">Bill</a></p>
       <h1>{entry.data.title}</h1>
-      <Content />
+      <div data-page-content>
+        <Content />
+      </div>
+      {bodyVariants.map((variant) => {
+        const VariantContent = variant.Content;
+        return (
+          <template data-page-i18n={variant.locale} hidden>
+            <VariantContent />
+          </template>
+        );
+      })}
     </Prose>
 
     <ArticleEndCta src={`article-${collection}-${entry.id}`} />
