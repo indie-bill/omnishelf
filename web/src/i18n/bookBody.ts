@@ -7,7 +7,7 @@
 import { getCollection, render } from 'astro:content';
 
 /** Locales that have complete book bodies. Add one only when the whole set is ready. */
-export const BOOK_BODY_LOCALES = ['pt', 'es'] as const;
+export const BOOK_BODY_LOCALES = ['pt', 'es', 'fr', 'ja', 'id'] as const;
 
 export interface BookBodyVariant {
   locale: string;
