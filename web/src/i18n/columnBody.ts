@@ -6,7 +6,7 @@
 import { getCollection, render } from 'astro:content';
 
 /** Locales with complete column bodies. Add one only when every piece is ready. */
-export const COLUMN_LOCALES = ['pt', 'es', 'fr'] as const;
+export const COLUMN_LOCALES = ['pt', 'es', 'fr', 'ja'] as const;
 
 export interface ColumnVariant {
   locale: string;
