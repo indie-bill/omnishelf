@@ -75,6 +75,28 @@ const books = defineCollection({
   }),
 });
 
+
+/**
+ * Portuguese book body translations. Kept in a separate collection so the
+ * English library list stays clean. File names are `<id>.pt.md`; the glob
+ * loader strips dots from ids, so lookup is done by concatenation.
+ */
+const bookTranslationsPt = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content-translations/books' }),
+  schema: z.object({
+    title: z.string(),
+    author: z.string(),
+    translator: z.string().optional(),
+    genres: z.array(z.string()).default([]),
+    language: z.string().default('en'),
+    status: z.enum(['free-public-domain', 'free-original', 'paid-affiliate']),
+    source: z.object({ name: z.string(), url: z.string() }),
+    download: z.object({ format: z.string(), url: z.string() }),
+    summary: z.string(),
+    order: z.number().default(100),
+  }),
+});
+
 export const collections = {
   articles,
   pages,
@@ -82,4 +104,5 @@ export const collections = {
   whereToRead,
   readingLife,
   books,
+  bookTranslationsPt,
 };
