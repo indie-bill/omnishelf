@@ -9,7 +9,7 @@
 
 <img src="docs/store/hero-library.png" width="240" alt="Library"> <img src="docs/store/hero-panel.png" width="240" alt="Reading with the panel open"> <img src="docs/store/hero-night.png" width="240" alt="Night theme">
 
-**Download:** [Google Play](https://play.google.com/store/apps/details?id=cc.omnishelf.reader) · [APK from Releases](https://github.com/tt7247129-sys/omnishelf/releases) · [Website](https://omnishelf.cc)
+**Download:** [Google Play](https://play.google.com/store/apps/details?id=cc.omnishelf.reader) · [APK from Releases](https://github.com/indie-bill/omnishelf/releases) · [Website](https://omnishelf.cc)
 
 ---
 
@@ -142,4 +142,4 @@ Upstream's original notice is preserved verbatim in
 
 - Website: https://omnishelf.cc
 - Privacy policy: https://omnishelf.cc/privacy
-- Issues: https://github.com/tt7247129-sys/omnishelf/issues
+- Issues: https://github.com/indie-bill/omnishelf/issues
