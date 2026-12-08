@@ -133,13 +133,24 @@ android {
     }
 
     flavorDimensions.add("version")
+    /**
+     * Every applicationId below belongs to this project. They used to carry upstream
+     * Librera's identifiers (com.foobnix.*) and Librera's display names, which meant a
+     * build of any of those flavours presented itself as another publisher's app: Play
+     * rejects the upload because the package already exists, and the listing is an
+     * impersonation on top of that.
+     *
+     * Only "pro" is published to Google Play. F-Droid takes "fdroid". Every other
+     * flavour exists for local builds and must never be uploaded: publishing more than
+     * one of them is the keyword-spray pattern Play treats as spam at account level.
+     */
     productFlavors {
         fdroid {
             minSdk = libs.versions.minSdk.get().toInteger()
             dimension = "version"
-            applicationId = "com.foobnix.pro.pdf.reader"
+            applicationId = "cc.omnishelf.reader.fdroid"
             manifestPlaceholders = [
-                    appName      : "Librera FD",
+                    appName      : "OmniShelf",
                     appIcon      : "@mipmap/icon_pdf_pro",
                     appRoundIcon : "@mipmap/icon_pdf_pro",
                     appWebClientId: "",
@@ -167,9 +178,9 @@ android {
         fdroidJS {
             minSdk = libs.versions.minSdk.get().toInteger()
             dimension = "version"
-            applicationId = "com.foobnix.pro.pdf.reader"
+            applicationId = "cc.omnishelf.reader.fdroidjs"
             manifestPlaceholders = [
-                    appName      : "Librera FD-JS",
+                    appName      : "OmniShelf JS",
                     appIcon      : "@mipmap/icon_pdf_pro",
                     appRoundIcon : "@mipmap/icon_pdf_pro",
                     appWebClientId: "",
@@ -184,9 +195,9 @@ android {
         }
         proJS {
             dimension = "version"
-            applicationId = "com.foobnix.pro.pdf.reader"
+            applicationId = "cc.omnishelf.reader.js"
             manifestPlaceholders = [
-                    appName      : "Librera PRO-JS",
+                    appName      : "OmniShelf JS",
                     appIcon      : "@mipmap/icon_pdf_pro",
                     appRoundIcon : "@mipmap/icon_pdf_pro",
                     appWebClientId: project.findProperty("appWebClientId") ?: "",
@@ -201,9 +212,9 @@ android {
         }
         librera {
             dimension = "version"
-            applicationId = "com.foobnix.pdf.reader"
+            applicationId = "cc.omnishelf.reader.legacy"
             manifestPlaceholders = [
-                    appName      : "Librera",
+                    appName      : "OmniShelf Legacy",
                     appIcon      : "@mipmap/icon_pdf_reader",
                     appRoundIcon : "@mipmap/icon_pdf_reader",
                     appWebClientId: project.findProperty("appWebClientId") ?: "",
@@ -234,9 +245,9 @@ android {
         }
         pdf_classic {
             dimension = "version"
-            applicationId = "classic.pdf.reader.viewer.djvu.epub.fb2.txt.mobi.book.reader.lirbi.libri"
+            applicationId = "cc.omnishelf.reader.classic"
             manifestPlaceholders = [
-                    appName      : "PDF Reader",
+                    appName      : "OmniShelf Classic",
                     appIcon      : "@mipmap/icon_pdf_classic",
                     appRoundIcon : "@mipmap/launcher_classic",
                     appWebClientId: project.findProperty("appWebClientId") ?: "",
@@ -250,9 +261,9 @@ android {
         }
         ebooka {
             dimension = "version"
-            applicationId = "droid.reader.book.epub.mobi.pdf.djvu.fb2.txt.azw.azw3"
+            applicationId = "cc.omnishelf.reader.books"
             manifestPlaceholders = [
-                    appName      : "Book Reader",
+                    appName      : "OmniShelf Books",
                     appIcon      : "@mipmap/icon_pdf_droid",
                     appRoundIcon : "@mipmap/launcher_droid",
                     appWebClientId: project.findProperty("appWebClientId") ?: "",
@@ -266,9 +277,9 @@ android {
         }
         pdf_v2 {
             dimension = "version"
-            applicationId = "pdf.pdf.reader"
+            applicationId = "cc.omnishelf.reader.pdf"
             manifestPlaceholders = [
-                    appName      : "PDF Reader",
+                    appName      : "OmniShelf PDF",
                     appIcon      : "@mipmap/icon_pdf_2",
                     appRoundIcon : "@mipmap/launcher_pdf_v2",
                     appWebClientId: project.findProperty("appWebClientId") ?: "",
@@ -282,9 +293,9 @@ android {
         }
         tts_reader {
             dimension = "version"
-            applicationId = "tts.reader"
+            applicationId = "cc.omnishelf.reader.tts"
             manifestPlaceholders = [
-                    appName      : "TTS Reader",
+                    appName      : "OmniShelf TTS",
                     appIcon      : "@mipmap/icon_tts_reader_app",
                     appRoundIcon : "@mipmap/launcher_tts_reader_app",
                     appWebClientId: project.findProperty("appWebClientId") ?: "",
@@ -298,9 +309,9 @@ android {
         }
         epub_reader {
             dimension = "version"
-            applicationId = "epub.reader"
+            applicationId = "cc.omnishelf.reader.epub"
             manifestPlaceholders = [
-                    appName      : "Epub Reader",
+                    appName      : "OmniShelf EPUB",
                     appIcon      : "@mipmap/icon_epub_reader",
                     appRoundIcon : "@mipmap/launcher_epub_reader",
                     appWebClientId: project.findProperty("appWebClientId") ?: "",
@@ -568,7 +579,7 @@ tasks.register("copyApks") {
                 def flavor = productFlavor.name
                 // Both F-Droid flavours carry the F-Droid version; a build of either of them sets
                 // versionNumber to it anyway, since the task name holds "Fdroid".
-                def appName = "Librera ${flavor.capitalize()}-${flavor.startsWith('fdroid') ? FDroidVersionNumber : versionNumber}${mupdfSuffixFor(flavor)}"
+                def appName = "OmniShelf ${flavor.capitalize()}-${flavor.startsWith('fdroid') ? FDroidVersionNumber : versionNumber}${mupdfSuffixFor(flavor)}"
 
                 //println "====  " + variant.buildType.name + " " +  flavor
 
