@@ -413,12 +413,12 @@
    <string name="application_cannot_open_the_book">Unable to open book</string>
    <string name="musician">Musician\'s</string>
    <string name="banner_slogan_LIRBI_READER">A reliable and feature-rich application for reading all e-book formats</string>
-   <string name="banner_slogan_PRO_LIRBI_READER_1">A paid version of the best e-book reader for Android devices</string>
+   <string name="banner_slogan_PRO_LIRBI_READER_1">The full version of the e-book reader for Android</string>
    <string name="banner_slogan_EPUB_READER">The most customizable and versatile reader for e-books</string>
    <string name="banner_slogan_PDF_READER">The most comfortable reader for PDF and DjVu documents</string>
    <string name="books">Books</string>
    <string name="reading_out_loud">TTS Reading</string>
-   <string name="librera_pro_no_ads_leading_book_reader_and_pdf">OmniShelf (ad-free): A Leading ePUB and PDF Reader</string>
+   <string name="librera_pro_no_ads_leading_book_reader_and_pdf">OmniShelf: an ad-free ePUB and PDF reader</string>
    <string name="custom_text">Title</string>
    <string name="cd_search_books_in_the_library">Search books in Library</string>
    <string name="cd_clear_search_reasult">Clear search results</string>
